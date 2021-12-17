@@ -1,0 +1,613 @@
+html {
+    font-size: 16px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Home section styling starts */
+
+.home {
+    height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url("images/home.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+
+.navbar {
+    width: 100%;
+    padding: 1.25rem 0;
+    backdrop-filter: blur(.5rem);
+    border-bottom: 1px solid #fff;
+    position: relative;
+    z-index: 1000;
+}
+
+.navbar .navbar-brand {
+    display: inline-block;
+    width: 10.9375rem;
+    height: 3.125rem;
+    background-color: #C4E0FF;
+    margin-left: 5rem;
+}
+
+.navbar .navbar-nav .nav-item {
+    margin-right: .625rem;
+}
+
+.navbar .navbar-nav .nav-item:last-child {
+    margin-right: 0;
+}
+
+.navbar .navbar-nav .nav-item .nav-link {
+    text-decoration: none;
+    color: #fff;
+    font-size: 1.25rem;
+    font-weight: 400;
+    text-transform: capitalize;
+}
+
+.navbar .contact {
+    display: flex;
+    align-items: center;
+    margin-right: 5rem;
+}
+
+.navbar .contact .icon-border {
+    display: inline-block;
+    width: 3.375rem;
+    height: 3.375rem;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    text-align: center;
+    position: relative;
+    margin-right: .625rem;
+}
+
+.navbar .contact i {
+    color: #fff;
+    font-size: 1.25rem;
+    width: 2.8125rem;
+    height: 2.8125rem;
+    background-color: #0C97FF;
+    line-height: 2.8125rem;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.navbar .contact .contact-info span {
+    display: block;
+    color: #fff;
+    font-size: 1.125rem;
+}
+
+.navbar .contact .contact-info span:nth-child(1) {
+    line-height: 18px;
+}
+
+.home .home-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.home .home-content h1 {
+    color: #fff;
+    font-size: 3.125rem;
+    font-weight: 400;
+    line-height: 3.125rem;
+}
+
+.home .home-content p {
+    color: #fff;
+    font-size: 1.125rem;
+    font-weight: 400;
+    margin: 1.5625rem 0;
+}
+
+.home .home-content .home-btn {
+    outline: none;
+    border: none;
+    width: 16.875rem;
+    height: 2.8125rem;
+    cursor: pointer;
+    text-transform: capitalize;
+    font-size: 1.0625rem;
+    border-radius: 3px;
+    color: #fff;
+}
+
+.home .home-content .btn-1 {
+    background: #0C97FF;
+    margin-right: .75rem;
+}
+
+.home .home-content .btn-2 {
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid #fff;
+    backdrop-filter: blur(.25rem);
+}
+
+
+/* Home section styling ends */
+
+
+/* about section styling starts */
+
+.about {
+    width: 100%;
+    height: auto;
+    padding: 5rem 0;
+}
+
+.about .about-title h2,
+.media .media-title h2 {
+    font-size: 2.5rem;
+    font-weight: 500;
+}
+
+.about .about-title h2 span,
+.media .media-title h2 span {
+    position: relative;
+    padding: .75rem 0;
+}
+
+.about .about-title h2 span::after,
+.media .media-title h2 span::after {
+    content: '';
+    display: inline-block;
+    background: #0C97FF;
+    width: 90%;
+    height: .1875rem;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.about .about-content h3 {
+    font-size: 1.5625rem;
+    font-weight: 400;
+}
+
+.about .about-content p {
+    font-size: 1.125rem;
+    margin: 1.5rem 0;
+    font-weight: 400;
+}
+
+.about .about-btn {
+    width: 18.75rem;
+    height: 3.125rem;
+    font-size: 1.125rem;
+    outline: none;
+    border: 2px solid #0C97FF;
+    color: #0C97FF;
+    text-transform: capitalize;
+    background: transparent;
+    border-radius: 4px;
+}
+
+.about .about-cards-container {
+    margin-top: 5rem;
+}
+
+.about .about-card img {
+    max-width: 100%;
+    height: 100%;
+}
+
+.about .about-card {
+    position: relative;
+}
+
+.about .about-card .about-card-overlay {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.about-card .about-card-overlay .about-card-overlay-content {
+    padding: 6.25rem 2.5rem 3.75rem 1.875rem;
+}
+
+.about-card-overlay .about-card-overlay-content .about-card-icon {
+    width: 4.0625rem;
+    height: 4.0625rem;
+    background-color: #707070;
+    text-align: center;
+    padding: .5625rem;
+    border-radius: 50%;
+    position: relative;
+}
+
+.about-card-overlay .about-card-overlay-content .blur {
+    background-color: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(.125rem);
+}
+
+.about-card-overlay .about-card-overlay-content .about-card-icon img {
+    width: 2.0625rem;
+    height: auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.about-card-overlay .about-card-overlay-content .about-card-icon .about-img {
+    width: 3.125rem;
+    height: auto;
+}
+
+.about-card-overlay .about-card-overlay-content h3 {
+    color: #fff;
+    margin: 1.125rem 0 .75rem 0;
+    font-size: 1.625rem;
+    line-height: 1.75rem;
+}
+
+.about-card-overlay .about-card-overlay-content p {
+    color: #fff;
+    font-size: 1.25rem;
+    line-height: 1.8125rem;
+    font-weight: 400;
+}
+
+.about .about-card-btn,
+.media .media-btn {
+    width: 100%;
+    height: 3.125rem;
+    display: block;
+    font-size: 1.125rem;
+    color: #0C97FF;
+    border: 2px solid #0C97FF;
+    border-radius: 4px;
+    outline: none;
+    margin-top: 3.125rem;
+    background-color: transparent;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+
+
+/* about section styling starts */
+
+
+/* Our media section styling starts */
+
+.media .media-title h2 span::after {
+    width: 80%;
+}
+
+.media {
+    width: 100%;
+    height: auto;
+    padding-bottom: 3.125rem;
+}
+
+.media .carousel {
+    display: none;
+}
+
+.media .media-container {
+    margin-top: 3rem;
+}
+
+.media .media-card img {
+    max-width: 100%;
+    height: 100%;
+}
+
+.media-card .media-card-content {
+    padding: 1.0625rem 1rem 0 1.0625rem;
+    border: 1px solid #CBCDCF;
+}
+
+.media-card .media-card-content p:nth-child(1) {
+    font-size: 1.125rem;
+    color: #CBCDCF;
+    font-weight: 400;
+}
+
+.media-card .media-card-content h3 {
+    font-size: 1.125rem;
+    font-weight: bold;
+    margin-top: 1.5rem;
+}
+
+.media-card .media-card-content p:nth-child(3) {
+    font-size: 1.125rem;
+    font-weight: 400;
+}
+
+.media .media-title h2 {
+    font-weight: 600;
+}
+
+.small-media-btn {
+    display: none;
+}
+
+.media .media-card-icon {
+    text-align: right;
+}
+
+
+/* footer styling start */
+
+footer {
+    width: 100%;
+    height: auto;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("images/footer.webp");
+    background-size: cover;
+    background-position: center;
+    padding: 5.625rem 0 5rem 0;
+}
+
+.footer-logo {
+    width: 13.75rem;
+    height: 2.5rem;
+    background-color: #C4E0FF;
+}
+
+footer .footer-icons a {
+    text-decoration: none;
+    color: #000;
+}
+
+footer .footer-icons i {
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: #fff;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 2.625rem;
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+footer .footer-icons a:nth-child(2) {
+    margin: 0 1.875rem;
+}
+
+footer .footer-info {
+    margin-top: 3.375rem;
+}
+
+footer ul li {
+    list-style: none;
+    padding: 0;
+}
+
+footer ul li a {
+    text-decoration: none;
+}
+
+footer .footer-contact-info {
+    padding: 0;
+}
+
+footer .footer-contact-info li,
+footer .footer-contact-info li a {
+    color: #fff;
+    font-size: 1.125rem;
+    font-weight: 400;
+}
+
+footer .footer-contact-info li {
+    line-height: 1.25rem;
+}
+
+footer .footer-contact-info li:nth-child(2) a {
+    color: #047BFF;
+}
+
+footer .footer-links li:nth-child(2) {
+    margin: .5rem 0;
+}
+
+footer .footer-links li a {
+    color: #fff;
+    font-size: 1.125rem;
+    font-weight: 400;
+}
+
+footer .footer-searchbox li:nth-child(1) {
+    font-size: 1.125rem;
+    font-weight: 400;
+    color: #fff;
+}
+
+footer .footer-searchbox li:nth-child(2) {
+    display: flex;
+}
+
+footer .footer-searchbox li:nth-child(2) input[type="email"] {
+    border: none;
+    outline: none;
+    height: 2.8125rem;
+    border-radius: .25rem 0 0 .25rem;
+    padding: 0 1rem;
+}
+
+footer .footer-searchbox li:nth-child(2) i {
+    color: #fff;
+    width: 3.125rem;
+    height: 2.8125rem;
+    background-color: #6BC1FF;
+    line-height: 2.8125rem;
+    text-align: center;
+    border-radius: 0 .25rem .25rem 0;
+}
+
+
+/* Media query for tablets ipads portrait mode */
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    html {
+        font-size: 12px;
+    }
+    .about-card-overlay .about-card-overlay-content h3 {
+        font-size: 1.25rem;
+        margin: .5rem 0 .5rem 0;
+        line-height: 1.5625rem;
+    }
+    .about-card-overlay .about-card-overlay-content p {
+        font-size: 1rem;
+        line-height: 1.25rem;
+    }
+    .about-card-overlay .about-card-overlay-content .about-card-icon img {
+        width: 1.75rem;
+        height: auto;
+    }
+    .about-card-overlay .about-card-overlay-content .about-card-icon .about-img {
+        width: 2.5rem;
+        height: auto;
+    }
+    .about-card-overlay .about-card-overlay-content .about-card-icon {
+        width: 3.4375rem;
+        height: 3.4375rem;
+    }
+}
+
+
+/* Media Query for mobile devices */
+
+@media (max-width: 600px) {
+    html {
+        font-size: 8px;
+    }
+    .navbar {
+        padding: 1.875rem 0;
+    }
+    .navbar .navbar-brand {
+        width: 7.5rem;
+        height: 2.1875rem;
+        margin-left: 2rem;
+    }
+    .navbar .navbar-toggler {
+        border: none;
+        margin-right: 1rem;
+    }
+    .navbar-toggler:focus,
+    .navbar-toggler:active {
+        box-shadow: none;
+    }
+    .navbar .navbar-toggler i {
+        color: #fff;
+        font-size: 2.5rem;
+    }
+    .middle-container {
+        padding: 0 4.375rem;
+    }
+    .about-card-overlay .about-card-overlay-content h3 {
+        font-size: 2.25rem;
+        line-height: 2.5rem;
+    }
+    .about-card-overlay .about-card-overlay-content p {
+        font-size: 1.875rem;
+        font-weight: 400;
+        line-height: 2.1875rem;
+    }
+    .about-card .about-card-overlay .about-card-overlay-content {
+        padding: 20% 4% 5% 10%;
+    }
+    .media .carousel {
+        display: block;
+    }
+    .media .media-container {
+        display: none;
+    }
+    .carousel-indicators [data-bs-target] {
+        width: 10px;
+        height: 10px;
+        background-color: #C4E0FF;
+        border-radius: 50%;
+    }
+    .carousel-indicators {
+        position: absolute;
+        bottom: -45px;
+    }
+    .carousel-indicators .active {
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background-color: #047BFF;
+    }
+    .media .media-carousel-content {
+        border: 1px solid #CBCECF;
+        padding-left: 1rem;
+        position: relative;
+    }
+    .media .media-carousel-content img {
+        position: absolute;
+        right: 5%;
+        bottom: 3%;
+    }
+    .about .about-title {
+        margin-bottom: 2.5rem;
+    }
+    .slider-container {
+        margin-top: 2.1875rem;
+    }
+    .media .media-carousel-content {
+        padding: 1.25rem;
+    }
+    .media .media-carousel-content p:nth-child(1) {
+        font-size: 1.875rem;
+        margin-bottom: 1.5rem;
+        color: #CBCDCF;
+    }
+    .media .media-carousel-content p:nth-child(3) {
+        font-size: 1.875rem;
+        font-weight: 400;
+        margin-bottom: 1.875rem;
+    }
+    .media .media-carousel-content h3 {
+        font-size: 1.875rem;
+        font-weight: 500;
+        margin-bottom: 1.25rem;
+    }
+    .small-media-btn {
+        display: block;
+    }
+    .small-media-btn .mobile-media-btn {
+        display: block;
+        width: 100%;
+        color: #0C97FF;
+        border: 2px solid #0C97FF;
+        border-radius: 4px;
+        background-color: transparent;
+        font-size: 1.5rem;
+        font-weight: 400;
+        margin-top: 5rem;
+        padding: 0;
+        height: 3.125rem;
+        line-height: 2.6rem;
+    }
+    footer {
+        padding: 2.5rem;
+    }
+    .footer-logo {
+        width: 10.125rem;
+        height: 2.8rem;
+        background-color: #C4E0FF;
+    }
+    footer .footer-icons {
+        margin-top: 1.25rem;
+    }
+}
