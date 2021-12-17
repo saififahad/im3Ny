@@ -12,8 +12,8 @@ html {
 /* Home section styling starts */
 
 .home {
-    height: 100vh;
     width: 100%;
+    height: 100vh;
     background-image: linear-gradient(to right, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url("images/home.webp");
     background-size: cover;
     background-repeat: no-repeat;
@@ -85,10 +85,12 @@ html {
     transform: translate(-50%, -50%);
 }
 
-.navbar .contact .contact-info span {
+.navbar .contact .contact-info a {
     display: block;
-    color: #fff;
     font-size: 1.125rem;
+    color: #fff;
+    text-decoration: none;
+    line-height: 18px;
 }
 
 .navbar .contact .contact-info span:nth-child(1) {
@@ -146,9 +148,7 @@ html {
 /* about section styling starts */
 
 .about {
-    width: 100%;
-    height: auto;
-    padding: 5rem 0;
+    margin: 5rem 0;
 }
 
 .about .about-title h2,
@@ -221,7 +221,11 @@ html {
 }
 
 .about-card .about-card-overlay .about-card-overlay-content {
-    padding: 6.25rem 2.5rem 3.75rem 1.875rem;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0 1.25rem .3125rem 1.25rem;
 }
 
 .about-card-overlay .about-card-overlay-content .about-card-icon {
@@ -271,7 +275,6 @@ html {
 .media .media-btn {
     width: 100%;
     height: 3.125rem;
-    display: block;
     font-size: 1.125rem;
     color: #0C97FF;
     border: 2px solid #0C97FF;
@@ -289,14 +292,14 @@ html {
 
 /* Our media section styling starts */
 
-.media .media-title h2 span::after {
-    width: 80%;
-}
-
 .media {
     width: 100%;
     height: auto;
     padding-bottom: 3.125rem;
+}
+
+.media .media-title h2 span::after {
+    width: 80%;
 }
 
 .media .carousel {
@@ -305,6 +308,10 @@ html {
 
 .media .media-container {
     margin-top: 3rem;
+}
+
+.media .media-card {
+    cursor: pointer;
 }
 
 .media .media-card img {
@@ -344,7 +351,11 @@ html {
 
 .media .media-card-icon {
     text-align: right;
+    padding: .625rem 0;
 }
+
+
+/* Our media section styling ends */
 
 
 /* footer styling start */
@@ -455,6 +466,9 @@ footer .footer-searchbox li:nth-child(2) i {
 }
 
 
+/* footer styling ends */
+
+
 /* Media query for tablets ipads portrait mode */
 
 @media (min-width: 768px) and (max-width: 1024px) {
@@ -511,6 +525,10 @@ footer .footer-searchbox li:nth-child(2) i {
         color: #fff;
         font-size: 2.5rem;
     }
+    .navbar .contact {
+        justify-content: center;
+        margin-right: unset;
+    }
     .middle-container {
         padding: 0 4.375rem;
     }
@@ -522,9 +540,6 @@ footer .footer-searchbox li:nth-child(2) i {
         font-size: 1.875rem;
         font-weight: 400;
         line-height: 2.1875rem;
-    }
-    .about-card .about-card-overlay .about-card-overlay-content {
-        padding: 20% 4% 5% 10%;
     }
     .media .carousel {
         display: block;
@@ -543,8 +558,8 @@ footer .footer-searchbox li:nth-child(2) i {
         bottom: -45px;
     }
     .carousel-indicators .active {
-        width: 12px;
-        height: 12px;
+        width: 10px;
+        height: 10px;
         border-radius: 50%;
         background-color: #047BFF;
     }
