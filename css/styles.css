@@ -14,7 +14,7 @@ html {
 .home {
     width: 100%;
     height: 100vh;
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url("images/home.webp");
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url('/images/home.webp');
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -24,10 +24,14 @@ html {
 .navbar {
     width: 100%;
     padding: 1.25rem 0;
-    backdrop-filter: blur(.5rem);
+    backdrop-filter: blur(.6rem);
     border-bottom: 1px solid #fff;
-    position: relative;
-    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+.navbar.sticky {
+    backdrop-filter: blur(2px);
+    background-color: rgba(0, 0, 0, 0.3);
 }
 
 .navbar .navbar-brand {
@@ -61,28 +65,25 @@ html {
 }
 
 .navbar .contact .icon-border {
-    display: inline-block;
     width: 3.375rem;
     height: 3.375rem;
     border: 2px solid #fff;
     border-radius: 50%;
-    text-align: center;
-    position: relative;
     margin-right: .625rem;
+    cursor: pointer;
+    padding: 3px;
 }
 
 .navbar .contact i {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
     color: #fff;
-    font-size: 1.25rem;
-    width: 2.8125rem;
-    height: 2.8125rem;
     background-color: #0C97FF;
-    line-height: 2.8125rem;
     border-radius: 50%;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
 }
 
 .navbar .contact .contact-info a {
@@ -90,12 +91,10 @@ html {
     font-size: 1.125rem;
     color: #fff;
     text-decoration: none;
-    line-height: 18px;
 }
 
-.navbar .contact .contact-info span:nth-child(1) {
-    line-height: 18px;
-}
+
+/* Home section styling starts */
 
 .home .home-content {
     position: absolute;
@@ -126,7 +125,7 @@ html {
     cursor: pointer;
     text-transform: capitalize;
     font-size: 1.0625rem;
-    border-radius: 3px;
+    border-radius: .25rem;
     color: #fff;
 }
 
@@ -137,7 +136,7 @@ html {
 
 .home .home-content .btn-2 {
     background: rgba(255, 255, 255, 0.2);
-    border: 2px solid #fff;
+    border: .125rem solid #fff;
     backdrop-filter: blur(.25rem);
 }
 
@@ -151,16 +150,12 @@ html {
     margin: 5rem 0;
 }
 
-.about .about-title h2,
-.media .media-title h2 {
-    font-size: 2.5rem;
-    font-weight: 500;
-}
-
 .about .about-title h2 span,
 .media .media-title h2 span {
-    position: relative;
+    font-size: 2.5rem;
+    font-weight: 600;
     padding: .75rem 0;
+    position: relative;
 }
 
 .about .about-title h2 span::after,
@@ -169,7 +164,7 @@ html {
     display: inline-block;
     background: #0C97FF;
     width: 90%;
-    height: .1875rem;
+    height: 2px;
     position: absolute;
     bottom: 0;
     left: 0;
@@ -191,11 +186,11 @@ html {
     height: 3.125rem;
     font-size: 1.125rem;
     outline: none;
-    border: 2px solid #0C97FF;
+    border: .125rem solid #0C97FF;
     color: #0C97FF;
     text-transform: capitalize;
     background: transparent;
-    border-radius: 4px;
+    border-radius: .25rem;
 }
 
 .about .about-cards-container {
@@ -252,7 +247,7 @@ html {
     transform: translate(-50%, -50%);
 }
 
-.about-card-overlay .about-card-overlay-content .about-card-icon .about-img {
+.about-card-overlay .about-card-overlay-content .about-card-icon .about-icon-img {
     width: 3.125rem;
     height: auto;
 }
@@ -267,7 +262,7 @@ html {
 .about-card-overlay .about-card-overlay-content p {
     color: #fff;
     font-size: 1.25rem;
-    line-height: 1.8125rem;
+    line-height: 1.5rem;
     font-weight: 400;
 }
 
@@ -277,7 +272,7 @@ html {
     height: 3.125rem;
     font-size: 1.125rem;
     color: #0C97FF;
-    border: 2px solid #0C97FF;
+    border: .125rem solid #0C97FF;
     border-radius: 4px;
     outline: none;
     margin-top: 3.125rem;
@@ -312,6 +307,11 @@ html {
 
 .media .media-card {
     cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.media .media-card:hover {
+    box-shadow: 0 0 14px rgba(0, 0, 0, 0.25);
 }
 
 .media .media-card img {
@@ -341,10 +341,6 @@ html {
     font-weight: 400;
 }
 
-.media .media-title h2 {
-    font-weight: 600;
-}
-
 .small-media-btn {
     display: none;
 }
@@ -352,6 +348,15 @@ html {
 .media .media-card-icon {
     text-align: right;
     padding: .625rem 0;
+}
+
+.media .media-card-icon i {
+    color: #CBCDCF;
+    transition: all 0.4s ease;
+}
+
+.media .media-card:hover .media-card-icon i {
+    color: #0C97FF;
 }
 
 
@@ -363,7 +368,7 @@ html {
 footer {
     width: 100%;
     height: auto;
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("images/footer.webp");
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("/images/footer.webp");
     background-size: cover;
     background-position: center;
     padding: 5.625rem 0 5rem 0;
@@ -392,7 +397,7 @@ footer .footer-icons i {
 }
 
 footer .footer-icons a:nth-child(2) {
-    margin: 0 1.875rem;
+    margin: 0 1.25rem;
 }
 
 footer .footer-info {
@@ -447,6 +452,13 @@ footer .footer-searchbox li:nth-child(2) {
     display: flex;
 }
 
+footer .footer-searchbox li:nth-child(2) button {
+    border: none;
+    outline: none;
+    border-radius: 0 .25rem .25rem 0;
+    overflow: hidden;
+}
+
 footer .footer-searchbox li:nth-child(2) input[type="email"] {
     border: none;
     outline: none;
@@ -462,7 +474,7 @@ footer .footer-searchbox li:nth-child(2) i {
     background-color: #6BC1FF;
     line-height: 2.8125rem;
     text-align: center;
-    border-radius: 0 .25rem .25rem 0;
+    cursor: pointer;
 }
 
 
@@ -499,9 +511,54 @@ footer .footer-searchbox li:nth-child(2) i {
 }
 
 
+/* Media query for low resolution tablets */
+
+@media (min-width: 576px) and (max-width: 767px) {
+    html {
+        font-size: 10px;
+    }
+    .navbar {
+        padding: 10px 0;
+    }
+    .navbar .navbar-brand {
+        width: 9rem;
+        height: 2.5rem;
+        margin-left: 1.5rem;
+    }
+    .navbar .contact {
+        margin-right: 1.5rem;
+    }
+    .navbar .contact .icon-border {
+        padding: 2px;
+    }
+    .about-card-overlay .about-card-overlay-content h3 {
+        font-size: 1.8rem;
+        line-height: 2rem;
+    }
+    .about-card-overlay .about-card-overlay-content p {
+        font-size: 1.4rem;
+        font-weight: 400;
+        line-height: 1.7rem;
+    }
+    .about-card-overlay .about-card-overlay-content h3 {
+        font-size: 1.26rem;
+        margin: .5rem 0 .5rem 0;
+        line-height: 1.5625rem;
+    }
+    .about-card-overlay .about-card-overlay-content p {
+        font-size: 1.05rem;
+        line-height: 1.25rem;
+    }
+    .footer-logo {
+        width: 11.4rem;
+        height: 2.8rem;
+    }
+}
+
+
 /* Media Query for mobile devices */
 
-@media (max-width: 600px) {
+@media (max-width: 575px) {
     html {
         font-size: 8px;
     }
@@ -529,8 +586,14 @@ footer .footer-searchbox li:nth-child(2) i {
         justify-content: center;
         margin-right: unset;
     }
+    .navbar .contact .icon-border {
+        padding: 2px;
+    }
     .middle-container {
         padding: 0 4.375rem;
+    }
+    .about-card.middle-card {
+        margin: 1.625rem 0;
     }
     .about-card-overlay .about-card-overlay-content h3 {
         font-size: 2.25rem;
@@ -568,10 +631,11 @@ footer .footer-searchbox li:nth-child(2) i {
         padding-left: 1rem;
         position: relative;
     }
-    .media .media-carousel-content img {
-        position: absolute;
-        right: 5%;
-        bottom: 3%;
+    .media .media-card-icon {
+        padding: 0;
+    }
+    .media .media-carousel-content i {
+        font-size: 14px;
     }
     .about .about-title {
         margin-bottom: 2.5rem;
