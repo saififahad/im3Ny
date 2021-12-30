@@ -1,7 +1,3 @@
-html {
-    font-size: 16px;
-}
-
 * {
     margin: 0;
     padding: 0;
@@ -14,7 +10,7 @@ html {
 .home {
     width: 100%;
     height: 100vh;
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url('../images/home.webp');
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)), url("/assets/images/home.webp");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -368,7 +364,7 @@ html {
 footer {
     width: 100%;
     height: auto;
-    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("/images/footer.webp");
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("/assets/images/footer.webp");
     background-size: cover;
     background-position: center;
     padding: 5.625rem 0 5rem 0;

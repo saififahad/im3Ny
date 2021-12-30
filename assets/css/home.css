@@ -2,22 +2,22 @@
     
     @font-face {
         font-family: gentona-bold;
-        src: url("/fonts/Gentona\ Bold.otf");
+        src: url("/assets/fonts/Gentona\ Bold.otf");
     }
     
     @font-face {
         font-family: gentona-medium;
-        src: url("/fonts/Gentona\ Medium.otf");
+        src: url("/assets/fonts/Gentona\ Medium.otf");
     }
     
     @font-face {
         font-family: gentona-thin;
-        src: url("/fonts/Gentona\ Thin.otf");
+        src: url("/assets/fonts/Gentona\ Thin.otf");
     }
     
     @font-face {
         font-family: gentona-book;
-        src: url("/fonts/Gentona\ Book.otf");
+        src: url("/assets/fonts/Gentona\ Book.otf");
     }
     
     html {
@@ -34,7 +34,7 @@
     .homepage {
         width: 100%;
         height: 100vh;
-        background-image: url("/images/home2.webp");
+        background-image: url("/assets/images/home2.webp");
         background-position: center;
         background-size: cover;
         background-repeat: no-repeat;
@@ -323,6 +323,10 @@
         margin-top: .625rem;
     }
     
+    .carosuel-wrapper {
+        display: none;
+    }
+    
     .solutions .solution-btn {
         margin-top: 2.5rem;
     }
@@ -386,11 +390,11 @@
         color: #0C97FF;
     }
     /* news section styling ends */
-    /* footer styling ends */
+    /* footer styling starts*/
     
     footer {
         margin-top: 6.25rem;
-        background-image: linear-gradient(to right, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("/images/footer.webp");
+        background-image: linear-gradient(to right, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("/assets/images/footer.webp");
         background-size: cover;
         background-position: center;
         padding: 5rem 2.5rem 5rem 2.5rem;
@@ -468,9 +472,8 @@
         display: flex;
     }
     
-    footer .footer-mailbox li:nth-child(2) button {
+    footer .footer-mailbox li:nth-child(2) button[type="submit"] {
         border: none;
-        outline: none;
         border-radius: 0 .25rem .25rem 0;
         overflow: hidden;
     }
@@ -478,8 +481,8 @@
     footer .footer-mailbox li:nth-child(2) input[type="email"] {
         border: none;
         outline: none;
-        height: 2.8125rem;
         border-radius: .25rem 0 0 .25rem;
+        height: 2.8125rem;
         padding: 0 1rem;
     }
     
@@ -552,11 +555,76 @@
             margin-right: 1.3rem;
             border: none;
         }
+        .navbar .navbar-nav .nav-item .nav-link {
+            font-family: gentona-book;
+        }
         .navbar .navbar-toggler:active,
         .navbar .navbar-toggler:focus {
             box-shadow: none;
         }
         .navbar .nav-contact .icon-border {
             padding: .125rem;
+        }
+        .wrapper {
+            padding: 0 4rem;
+        }
+        .products .products-content {
+            padding-left: unset;
+        }
+        .about-us .title {
+            margin-bottom: 2rem;
+        }
+        .product-img img {
+            max-width: 200px;
+            width: 100%;
+        }
+        .products-content-2 {
+            padding: 0 4.375rem;
+        }
+        .products .products-btn {
+            margin: unset;
+        }
+        .products-content-wrapper {
+            margin-top: 4rem;
+        }
+        .solutions {
+            margin-bottom: 5rem;
+        }
+        .solutions .title h2 span::after {
+            width: 60%;
+        }
+        .solutions-wrapper {
+            display: none;
+        }
+        .carosuel-wrapper {
+            display: flex;
+            align-items: center;
+        }
+        .prev_btn button,
+        .next_btn button {
+            border: none;
+            background: transparent;
+            padding: 0 8px;
+        }
+        .carousel-control-next-icon,
+        .carousel-control-prev-icon {
+            width: 3rem;
+            height: 3rem;
+            border: none;
+            outline: none;
+            box-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
+            border-radius: 50%;
+            background-color: #fff;
+        }
+        .carousel-control-prev-icon {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3e%3c/svg%3e");
+            background-size: 18px;
+        }
+        .carousel-control-next-icon {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+            background-size: 18px;
+        }
+        .footer-logo {
+            width: 11rem;
         }
     }
