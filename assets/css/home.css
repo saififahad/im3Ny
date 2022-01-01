@@ -20,10 +20,6 @@
         src: url("/assets/fonts/Gentona\ Book.otf");
     }
     
-    html {
-        font-size: 16px;
-    }
-    
     * {
         margin: 0;
         padding: 0;
@@ -76,12 +72,14 @@
     }
     
     .navbar .nav-contact .icon-border {
+        display: inline-block;
         width: 3.375rem;
         height: 3.375rem;
         border: 2px solid #fff;
         border-radius: 50%;
         margin-right: .625rem;
         cursor: pointer;
+        box-sizing: content-box;
         padding: .1875rem;
     }
     
@@ -99,6 +97,18 @@
     .navbar .nav-contact .nav-contact-info a {
         display: block;
         font: 1.125rem gentona-medium;
+    }
+    
+    .navbar .navbar-toggler {
+        font-size: 2.6rem;
+        color: #fff;
+        margin-right: 1.3rem;
+        border: none;
+    }
+    
+    .navbar .navbar-toggler:active,
+    .navbar .navbar-toggler:focus {
+        box-shadow: none;
     }
     
     .home-content-container {
@@ -327,6 +337,34 @@
         display: none;
     }
     
+    .prev_btn button,
+    .next_btn button {
+        border: none;
+        background: transparent;
+        padding: 0 8px;
+    }
+    
+    .carousel-control-next-icon,
+    .carousel-control-prev-icon {
+        width: 3rem;
+        height: 3rem;
+        border: none;
+        outline: none;
+        box-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
+        border-radius: 50%;
+        background-color: #fff;
+    }
+    
+    .carousel-control-prev-icon {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3e%3c/svg%3e");
+        background-size: 18px;
+    }
+    
+    .carousel-control-next-icon {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+        background-size: 18px;
+    }
+    
     .solutions .solution-btn {
         margin-top: 2.5rem;
     }
@@ -549,18 +587,8 @@
             justify-content: center;
             margin-right: unset;
         }
-        .navbar .navbar-toggler {
-            font-size: 2.6rem;
-            color: #fff;
-            margin-right: 1.3rem;
-            border: none;
-        }
         .navbar .navbar-nav .nav-item .nav-link {
             font-family: gentona-book;
-        }
-        .navbar .navbar-toggler:active,
-        .navbar .navbar-toggler:focus {
-            box-shadow: none;
         }
         .navbar .nav-contact .icon-border {
             padding: .125rem;
@@ -599,30 +627,6 @@
         .carosuel-wrapper {
             display: flex;
             align-items: center;
-        }
-        .prev_btn button,
-        .next_btn button {
-            border: none;
-            background: transparent;
-            padding: 0 8px;
-        }
-        .carousel-control-next-icon,
-        .carousel-control-prev-icon {
-            width: 3rem;
-            height: 3rem;
-            border: none;
-            outline: none;
-            box-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
-            border-radius: 50%;
-            background-color: #fff;
-        }
-        .carousel-control-prev-icon {
-            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z'/%3e%3c/svg%3e");
-            background-size: 18px;
-        }
-        .carousel-control-next-icon {
-            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23000'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
-            background-size: 18px;
         }
         .footer-logo {
             width: 11rem;
