@@ -26,7 +26,7 @@
     
     .our-products-section {
         width: 100%;
-        height: 70vh;
+        height: 75vh;
         background-image: url("/assets/images/8R80prwA.png");
         background-size: cover;
         position: relative;
@@ -34,7 +34,7 @@
     
     .navbar {
         padding: 1rem 0;
-        background-color: rgba(0, 0, 0, 0.3);
+        background-color: rgba(0, 0, 0, 0.2);
         backdrop-filter: blur(.625rem);
         border-bottom: .125rem solid #fff;
         z-index: 1000;
@@ -67,12 +67,14 @@
     }
     
     .navbar .nav-contact .icon-border {
+        display: inline-block;
         width: 3.375rem;
         height: 3.375rem;
         border: 2px solid #fff;
         border-radius: 50%;
         margin-right: .625rem;
         cursor: pointer;
+        box-sizing: content-box;
         padding: .1875rem;
     }
     
@@ -90,6 +92,18 @@
     .navbar .nav-contact .nav-contact-info a {
         display: block;
         font: 1.125rem gentona-medium;
+    }
+    
+    .navbar .navbar-toggler {
+        font-size: 2.6rem;
+        color: #fff;
+        margin-right: 1.3rem;
+        border: none;
+    }
+    
+    .navbar .navbar-toggler:active,
+    .navbar .navbar-toggler:focus {
+        box-shadow: none;
     }
     
     j .products-carousel {
@@ -123,9 +137,6 @@
     
     .products-content .content {
         width: 100%;
-        display: flex;
-        justify-content: space-between;
-        align-items: flex-end;
         position: absolute;
         bottom: 0;
         right: 0;
@@ -133,9 +144,7 @@
     }
     
     .products-content .content img {
-        max-width: 29rem;
-        width: 100%;
-        margin-bottom: -3.125rem;
+        margin-bottom: -3rem!important;
     }
     
     .nav-pills {
@@ -258,6 +267,12 @@
         color: #0C97FF;
     }
     /* Carousel styling ends */
+    /* mobile carousel styling starts */
+    
+    .mobile-carousel-wrapper {
+        display: none;
+    }
+    /* mobile carousel styling ends */
     /* our products styling starts*/
     
     .products {
@@ -316,7 +331,7 @@
     }
     
     .footer-logo {
-        width: 13.75rem;
+        width: 11.75rem;
         height: 2.5rem;
         background-color: #C4E0FF;
     }
@@ -462,8 +477,8 @@
         .navbar .nav-contact {
             margin-right: 1.5rem;
         }
-        .footer-logo {
-            width: 11.75rem;
+        .products {
+            display: block;
         }
         .carousel-indicators {
             bottom: -4.75rem;
@@ -479,7 +494,7 @@
     
     @media (max-width: 575px) {
         html {
-            font-size: 9px;
+            font-size: 9.5px;
         }
         .our-products-section {
             height: 30vh;
@@ -491,40 +506,14 @@
             justify-content: center;
             margin-right: unset;
         }
-        .navbar .navbar-toggler {
-            font-size: 2.6rem;
-            color: #fff;
-            margin-right: 1.3rem;
-            border: none;
-        }
-        .navbar .navbar-nav .nav-item .nav-link {
-            font-family: gentona-book;
-        }
-        .navbar .navbar-toggler:active,
-        .navbar .navbar-toggler:focus {
-            box-shadow: none;
-        }
-        .navbar .nav-contact .icon-border {
-            padding: .1rem;
+        .navbar .navbar-nav .nav-item {
+            margin-right: 0;
         }
         .products-content .content {
             padding: 0 2.5rem;
         }
-        .products-content .content img {
-            max-width: 18rem;
-            width: 100%;
-            margin-bottom: -4.125rem;
-        }
         .products-content .content h1 span::after {
             width: 60%;
-        }
-        .carousel-wrapper {
-            display: flex;
-            align-items: unset;
-        }
-        .caraousel-prev-btn button,
-        .carousel-next-btn button {
-            margin-top: 10rem;
         }
         .carousel-indicators {
             bottom: -5.4rem;

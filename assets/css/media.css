@@ -31,6 +31,14 @@
     position: relative;
 }
 
+.landing-section-img {
+    height: 70vh;
+}
+
+.landing-section-img img {
+    height: 100%;
+}
+
 .landing-section-img::after {
     content: '';
     width: 100%;
@@ -43,7 +51,7 @@
 
 .navbar {
     padding: 1rem 0;
-    background-color: rgba(0, 0, 0, 0.3);
+    background-color: rgba(0, 0, 0, .25);
     backdrop-filter: blur(.3rem);
     border-bottom: .125rem solid #fff;
     z-index: 1000;
@@ -76,12 +84,14 @@
 }
 
 .navbar .nav-contact .icon-border {
+    display: inline-block;
     width: 3.375rem;
     height: 3.375rem;
     border: 2px solid #fff;
     border-radius: 50%;
     margin-right: .625rem;
     cursor: pointer;
+    box-sizing: content-box;
     padding: .1875rem;
 }
 
@@ -183,6 +193,14 @@
     cursor: pointer;
 }
 
+.card-img {
+    height: 100%;
+}
+
+.card-img img {
+    height: 100%;
+}
+
 .media-cards-container .media-card-content h2:nth-child(1) {
     font: 1.4rem gentona-medium;
     color: #CBCDCF;
@@ -242,9 +260,7 @@
 .carousel-next-btn button i {
     width: 3rem;
     height: 3rem;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    line-height: 3.125rem;
     font-size: 1.25rem;
     box-shadow: 0 0 .855rem rgba(0, 0, 0, 0.4);
     background: #fff;
@@ -266,7 +282,7 @@ footer {
 }
 
 .footer-logo {
-    width: 13.75rem;
+    width: 11.75rem;
     height: 2.5rem;
     background-color: #C4E0FF;
 }
@@ -380,6 +396,9 @@ footer .footer-mailbox li:nth-child(2) i {
     .navbar .nav-contact .icon-border {
         padding: .18rem;
     }
+    .landing-section-img {
+        height: unset;
+    }
 }
 
 
@@ -387,7 +406,7 @@ footer .footer-mailbox li:nth-child(2) i {
 
 @media (min-width: 576px) and (max-width: 767px) {
     html {
-        font-size: 9px;
+        font-size: 10px;
     }
     .navbar .navbar-brand {
         margin-left: 1.5rem;
@@ -398,8 +417,8 @@ footer .footer-mailbox li:nth-child(2) i {
     .navbar .nav-contact .icon-border {
         padding: .1rem;
     }
-    .footer-logo {
-        width: 11.75rem;
+    .landing-section-img {
+        height: unset;
     }
 }
 
@@ -408,14 +427,17 @@ footer .footer-mailbox li:nth-child(2) i {
 
 @media (max-width: 575px) {
     html {
-        font-size: 8px;
+        font-size: 10px;
     }
     .navbar .nav-contact {
         justify-content: center;
         margin-right: unset;
     }
-    .navbar .navbar-nav .nav-item .nav-link {
-        font-family: gentona-book;
+    .landing-section-img {
+        height: unset;
+    }
+    .navbar .navbar-nav .nav-item {
+        margin-right: 0;
     }
     .navbar .nav-contact .icon-border {
         padding: .1rem;
@@ -438,8 +460,5 @@ footer .footer-mailbox li:nth-child(2) i {
     }
     .media-cards-container {
         padding: 0 1.25rem;
-    }
-    .footer-logo {
-        width: 10.75rem;
     }
 }

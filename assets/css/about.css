@@ -29,9 +29,17 @@
      position: relative;
  }
  
+ .landing-section-img {
+     height: 70vh;
+ }
+ 
+ .landing-section-img img {
+     height: 100%;
+ }
+ 
  .navbar {
      padding: 1rem 0;
-     background-color: rgba(0, 0, 0, 0.3);
+     background-color: rgba(0, 0, 0, 0.25);
      backdrop-filter: blur(.3rem);
      border-bottom: .125rem solid #fff;
      z-index: 1000;
@@ -64,12 +72,14 @@
  }
  
  .navbar .nav-contact .icon-border {
+     display: inline-block;
      width: 3.375rem;
      height: 3.375rem;
      border: 2px solid #fff;
      border-radius: 50%;
      margin-right: .625rem;
      cursor: pointer;
+     box-sizing: content-box;
      padding: .1875rem;
  }
  
@@ -132,7 +142,7 @@
  /* cell section styling starts */
  
  .cell-section {
-     margin-top: 8.25rem;
+     margin-top: 7.25rem;
  }
  
  .cell-img img {
@@ -184,6 +194,7 @@
  
  .our-team-card {
      position: relative;
+     cursor: pointer;
  }
  
  .our-team-card::after {
@@ -194,26 +205,62 @@
      height: 100%;
      width: 100%;
      background-image: linear-gradient(to top, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0) 50%);
+     transition: 0.2s ease;
  }
  
- .our-team-card-content {
+ .our-team-cards-wrapper .our-team-card:hover::after {
+     background-image: unset;
+     background-color: rgba(0, 0, 0, 0.4);
+ }
+ 
+ .our-team-card-content,
+ .our-team-card-overlay-content {
      padding: 0 0 1.875rem 1.6rem;
      position: absolute;
      left: 0;
      bottom: 0;
      z-index: 10;
+     transition: 0.2s ease;
  }
  
- .our-team-card-content h3 {
+ .our-team-card-overlay-content {
+     height: 100%;
+     padding: 1rem;
+     opacity: 0;
+     text-align: center;
+ }
+ 
+ .our-team-cards-wrapper .our-team-card:hover .our-team-card-content {
+     opacity: 0;
+ }
+ 
+ .our-team-card:hover .our-team-card-overlay-content {
+     opacity: 1;
+ }
+ 
+ .our-team-card-content h3,
+ .our-team-card-overlay-content h3 {
      font: 2.25rem gentona-medium;
      text-transform: capitalize;
      color: #fff;
  }
  
- .our-team-card-content p {
+ .our-team-card-content p,
+ .our-team-card-overlay-content p {
      font: 1.2rem gentona-book;
      text-transform: capitalize;
      color: #fff;
+ }
+ 
+ .our-team-card-overlay-content a {
+     display: inline-block;
+     color: #fff;
+     text-decoration: none;
+     margin-top: 1.25rem;
+ }
+ 
+ .our-team-card-overlay-content a i {
+     font-size: 2rem;
  }
  
  .carosuel-wrapper {
@@ -251,7 +298,8 @@
  }
  
  .footer-logo {
-     width: 13.75rem;
+     display: inline-block;
+     width: 11.75rem;
      height: 2.5rem;
      background-color: #C4E0FF;
  }
@@ -361,6 +409,9 @@
      .navbar .navbar-nav .nav-item {
          margin-right: 0.3rem;
      }
+     .landing-section-img {
+         height: unset;
+     }
  }
  /* Media query for tablets lanscape mode */
  
@@ -379,9 +430,6 @@
      .navbar .navbar-nav .nav-item {
          margin-right: 0.1rem;
      }
-     .footer-logo {
-         width: 12rem;
-     }
  }
  /* Media query for small devices(Mobile devices) */
  
@@ -396,11 +444,17 @@
          justify-content: center;
          margin-right: unset;
      }
+     .navbar .navbar-nav .nav-item {
+         margin-right: unset;
+     }
      .navbar .nav-contact .icon-border {
          padding: .125rem;
      }
      .wrapper {
          padding: 0 2.8rem;
+     }
+     .landing-section-img {
+         height: unset;
      }
      .our-team-cards-wrapper {
          display: none;
@@ -409,8 +463,5 @@
          display: flex;
          align-items: center;
          margin-top: 4rem;
-     }
-     .footer-logo {
-         width: 11rem;
      }
  }

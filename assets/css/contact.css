@@ -29,9 +29,17 @@
      position: relative;
  }
  
+ .landing-section-img {
+     height: 70vh;
+ }
+ 
+ .landing-section-img img {
+     height: 100%;
+ }
+ 
  .navbar {
      padding: 1rem 0;
-     background-color: rgba(0, 0, 0, 0.3);
+     background-color: rgba(0, 0, 0, 0.25);
      backdrop-filter: blur(.625rem);
      border-bottom: .125rem solid #fff;
      z-index: 1000;
@@ -65,13 +73,14 @@
  
  .navbar .nav-contact .icon-border {
      display: inline-block;
-     width: 3rem;
-     height: 3rem;
-     padding: .1875rem;
-     border: .125rem solid #fff;
+     width: 3.375rem;
+     height: 3.375rem;
+     border: 2px solid #fff;
      border-radius: 50%;
-     margin-right: .5rem;
-     position: relative;
+     margin-right: .625rem;
+     cursor: pointer;
+     box-sizing: content-box;
+     padding: .1875rem;
  }
  
  .navbar .nav-contact i {
@@ -304,6 +313,9 @@
      .navbar .nav-contact {
          margin-right: 2rem;
      }
+     .landing-section-img {
+         height: unset;
+     }
  }
  /* Media query for tablets lanscape mode */
  
@@ -320,6 +332,9 @@
      .navbar .nav-contact i {
          font-size: 0.8rem;
      }
+     .landing-section-img {
+         height: unset;
+     }
  }
  /* Media query for small devices(Mobile devices) */
  
@@ -333,6 +348,12 @@
      .navbar .nav-contact {
          justify-content: center;
          margin-right: unset;
+     }
+     .navbar .navbar-nav .nav-item {
+         margin-right: unset;
+     }
+     .landing-section-img {
+         height: unset;
      }
      .contact-form-wrapper .input-field-row.middle {
          margin: unset;
