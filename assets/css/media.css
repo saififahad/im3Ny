@@ -427,11 +427,22 @@ footer .footer-mailbox li:nth-child(2) i {
 
 @media (max-width: 575px) {
     html {
-        font-size: 10px;
+        font-size: 8px;
     }
     .navbar .nav-contact {
         justify-content: center;
         margin-right: unset;
+    }
+    .navbar .navbar-nav .nav-item .nav-link {
+        font-size: 2rem;
+    }
+    .navbar .nav-contact .icon-border {
+        width: 4rem;
+        height: 4rem;
+        padding: .125rem;
+    }
+    .navbar .nav-contact .nav-contact-info a {
+        font-size: 2rem;
     }
     .landing-section-img {
         height: unset;

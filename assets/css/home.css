@@ -573,6 +573,9 @@
         .navbar .navbar-brand {
             margin-left: 1.3rem;
         }
+        .navbar .navbar-nav .nav-item .nav-link {
+            font: 2rem gentona-bold;
+        }
         .navbar .navbar-nav .nav-item {
             margin-right: 0;
         }
@@ -580,11 +583,13 @@
             justify-content: center;
             margin-right: unset;
         }
-        .navbar .navbar-nav .nav-item .nav-link {
-            font-family: gentona-book;
-        }
         .navbar .nav-contact .icon-border {
+            width: 4rem;
+            height: 4rem;
             padding: .125rem;
+        }
+        .navbar .nav-contact .nav-contact-info a {
+            font-size: 2rem;
         }
         .wrapper {
             padding: 0 4rem;

@@ -158,15 +158,15 @@
     }
     
     .nav-pills .nav-link {
-        font: 1.25rem gentona-book;
+        font: 2rem gentona-book;
         color: #000;
-        line-height: 10px!important;
+        line-height: .625rem;
         transition: 0.2s ease;
         text-transform: capitalize;
     }
     
     .nav-pills .nav-link.active {
-        font: 1.25rem gentona-bold;
+        font-family: gentona-bold;
         color: #000;
         background: transparent;
     }
@@ -196,17 +196,18 @@
     }
     
     .carousel-content p:nth-child(1) {
-        font: 1.4rem gentona-book;
+        font: 1.5rem gentona-book;
+        text-transform: capitalize;
         margin: 0;
     }
     
     .carousel-content h2 {
-        font: 2.15rem gentona-bold;
+        font: 2rem gentona-bold;
         margin: 1rem 0 .5rem 0;
     }
     
     .carousel-content p:nth-child(3) {
-        font: 1.25rem gentona-book;
+        font: 1.5rem gentona-book;
         margin: 0;
     }
     
@@ -267,12 +268,6 @@
         color: #0C97FF;
     }
     /* Carousel styling ends */
-    /* mobile carousel styling starts */
-    
-    .mobile-carousel-wrapper {
-        display: none;
-    }
-    /* mobile carousel styling ends */
     /* our products styling starts*/
     
     .products {
@@ -317,7 +312,7 @@
     }
     
     .product-middle-content p {
-        font: 1.25rem gentona-book;
+        font: 1.58rem gentona-book;
     }
     /* products middle section styling ends */
     /* footer styling starts*/
@@ -377,7 +372,7 @@
     footer .footer-contact li,
     footer .footer-contact li a {
         color: #fff;
-        font: 1.2rem gentona-book;
+        font: 1.4rem gentona-book;
     }
     
     footer .footer-contact-info li {
@@ -394,7 +389,7 @@
     
     footer .footer-links li a,
     footer .footer-mailbox li:nth-child(1) {
-        font: 1.2rem gentona-bold;
+        font: 1.3rem gentona-bold;
         color: #fff;
     }
     
@@ -494,7 +489,7 @@
     
     @media (max-width: 575px) {
         html {
-            font-size: 9.5px;
+            font-size: 8px;
         }
         .our-products-section {
             height: 30vh;
@@ -506,6 +501,17 @@
             justify-content: center;
             margin-right: unset;
         }
+        .navbar .navbar-nav .nav-item .nav-link {
+            font-size: 2rem;
+        }
+        .navbar .nav-contact .icon-border {
+            width: 4rem;
+            height: 4rem;
+            padding: .125rem;
+        }
+        .navbar .nav-contact .nav-contact-info a {
+            font-size: 2rem;
+        }
         .navbar .navbar-nav .nav-item {
             margin-right: 0;
         }
@@ -515,8 +521,22 @@
         .products-content .content h1 span::after {
             width: 60%;
         }
+        .carousel-content {
+            margin-top: 2.5rem;
+        }
+        .carousel-img {
+            margin-bottom: 2rem;
+        }
+        .caraousel-prev-btn button,
+        .carousel-next-btn button {
+            margin-top: 100px;
+        }
         .carousel-indicators {
-            bottom: -5.4rem;
+            bottom: -5rem;
+        }
+        .carousel-wrapper {
+            padding: 0 2rem;
+            align-items: unset;
         }
         .product-middle-content {
             padding: 0 5rem;

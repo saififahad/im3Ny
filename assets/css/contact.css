@@ -340,10 +340,21 @@
  
  @media (max-width: 575px) {
      html {
-         font-size: 10px;
+         font-size: 8px;
      }
      .navbar .navbar-brand {
          margin-left: 1.3rem;
+     }
+     .navbar .navbar-nav .nav-item .nav-link {
+         font-size: 2rem;
+     }
+     .navbar .nav-contact .icon-border {
+         width: 4rem;
+         height: 4rem;
+         padding: .125rem;
+     }
+     .navbar .nav-contact .nav-contact-info a {
+         font-size: 2rem;
      }
      .navbar .nav-contact {
          justify-content: center;

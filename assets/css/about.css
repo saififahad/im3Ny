@@ -115,7 +115,7 @@
      position: absolute;
      left: 0;
      bottom: 0;
-     padding: 0 0 2.5rem 6.5rem;
+     padding: 0 0 2rem 5rem;
  }
  
  .landing-section-title h1 span,
@@ -147,8 +147,7 @@
  
  .cell-img img {
      max-width: 11.625rem;
-     width: auto;
-     height: auto;
+     width: 100%;
  }
  
  .cell-section-content p {
@@ -398,19 +397,31 @@
  
  @media (min-width: 768px) and (max-width: 1024px) {
      html {
-         font-size: 12px;
+         font-size: 13px;
      }
      .navbar .navbar-brand {
-         margin-left: 2rem;
+         margin-left: 1rem;
      }
      .navbar .nav-contact {
-         margin-right: 2rem;
+         margin-right: 1rem;
      }
      .navbar .navbar-nav .nav-item {
          margin-right: 0.3rem;
      }
      .landing-section-img {
          height: unset;
+     }
+     .cell-section-content p::before {
+         width: 13%;
+     }
+     .our-team-card-overlay-content h3 {
+         font-size: 1.8rem;
+     }
+     .our-team-card-overlay-content p {
+         font-size: 0.9rem;
+     }
+     .our-team-card-overlay-content a {
+         margin-top: .4rem;
      }
  }
  /* Media query for tablets lanscape mode */
@@ -420,8 +431,6 @@
          font-size: 10px;
      }
      .navbar .navbar-brand {
-         width: 9rem;
-         height: 3rem;
          margin-left: 2rem;
      }
      .navbar .nav-contact {
@@ -430,15 +439,39 @@
      .navbar .navbar-nav .nav-item {
          margin-right: 0.1rem;
      }
+     .cell-section-content p {
+         margin-top: 3rem;
+         font-size: 1.1rem;
+     }
+     .cell-section-content p::before {
+         width: 8%;
+     }
+     .our-team-card-overlay-content p {
+         font-size: .9rem;
+     }
+     .our-team-card-overlay-content a {
+         margin-top: .6rem;
+     }
  }
  /* Media query for small devices(Mobile devices) */
  
  @media (max-width: 575px) {
      html {
-         font-size: 8px;
+         font-size: 11px;
      }
      .navbar .navbar-brand {
          margin-left: 1.3rem;
+     }
+     .navbar .navbar-nav .nav-item .nav-link {
+         font-size: 1.4rem;
+     }
+     .navbar .nav-contact .icon-border {
+         width: 4rem;
+         height: 4rem;
+         padding: .125rem;
+     }
+     .navbar .nav-contact .nav-contact-info a {
+         font-size: 1.4rem;
      }
      .navbar .nav-contact {
          justify-content: center;
@@ -447,11 +480,11 @@
      .navbar .navbar-nav .nav-item {
          margin-right: unset;
      }
-     .navbar .nav-contact .icon-border {
-         padding: .125rem;
-     }
      .wrapper {
          padding: 0 2.8rem;
+     }
+     .cell-img img {
+         width: 19.625rem;
      }
      .landing-section-img {
          height: unset;
@@ -465,3 +498,89 @@
          margin-top: 4rem;
      }
  }
+ /***************************************************************/
+ 
+ @media (max-width: 320px) {
+     .cell-img img {
+         width: 7.625rem;
+         margin-left: -30px;
+     }
+     .cell-section-content p {
+         font-size: 1rem;
+         margin: 10px -38px 0 20px;
+     }
+     .cell-section-content p::before {
+         width: 15%;
+     }
+ }
+ 
+ @media (min-width: 321px) and (max-width: 420px) {
+     .cell-img img {
+         width: 7.625rem;
+         margin-left: -30px;
+     }
+     .cell-section-content p {
+         font-size: 1.2rem;
+         margin: 8px -40px 0 0px;
+     }
+     .cell-section-content p::before {
+         width: 10%;
+     }
+ }
+ 
+ @media (min-width: 321px) and (max-width: 420px) {
+     .cell-img img {
+         width: 7.625rem;
+         margin-left: -30px;
+     }
+     .cell-section-content p {
+         font-size: 1.2rem;
+         margin: 8px -40px 0 0px;
+     }
+     .cell-section-content p::before {
+         width: 13%;
+     }
+ }
+ 
+ @media (min-width: 416px) and (max-width: 470px) {
+     .cell-img img {
+         width: 7.625rem;
+         margin-left: -20px;
+     }
+     .cell-section-content p {
+         font-size: 1.26rem;
+         margin: 8px -20px 0 0px;
+     }
+     .cell-section-content p::before {
+         width: 11%;
+     }
+ }
+ 
+ @media (min-width: 471px) and (max-width: 500px) {
+     .cell-img img {
+         width: 7.625rem;
+         margin-left: -30px;
+     }
+     .cell-section-content p {
+         font-size: 1.32rem;
+         margin: 8px -20px 0 0px;
+     }
+     .cell-section-content p::before {
+         width: 14%;
+     }
+ }
+ 
+ @media (min-width: 500px) and (max-width: 575px) {
+     .cell-img img {
+         width: 7.625rem;
+         margin-left: -30px;
+     }
+     .cell-section-content p {
+         font-size: 1.5rem;
+         margin: 8px -20px 0 0px;
+     }
+     .cell-section-content p::before {
+         width: 20%;
+     }
+ }
+ /***************************************************************/
