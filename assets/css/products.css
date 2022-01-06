@@ -34,7 +34,7 @@
     
     .navbar {
         padding: 1rem 0;
-        background-color: rgba(0, 0, 0, 0.2);
+        background-color: rgba(0, 0, 0, .25);
         backdrop-filter: blur(.625rem);
         border-bottom: .125rem solid #fff;
         z-index: 1000;
@@ -156,13 +156,20 @@
         position: relative;
         padding: 0;
     }
-    
-    .nav-pills .nav-link {
+    /* .nav-pills .nav-link {
         font: 2rem gentona-book;
         color: #000;
         line-height: .625rem;
         transition: 0.2s ease;
         text-transform: capitalize;
+    } */
+    
+    .nav-pills .nav-link {
+        font: 1.875rem gentona-book;
+        color: #000!important;
+        text-transform: capitalize;
+        line-height: 2rem;
+        transition: 0.5s ease;
     }
     
     .nav-pills .nav-link.active {
@@ -174,12 +181,11 @@
     .nav-pills .nav-link.active::after {
         content: '';
         display: inline-block;
-        position: abolute;
+        width: 100%;
+        height: .1875rem;
+        position: absolute;
         top: 100%;
         left: 0;
-        width: 100%;
-        height: 3px;
-        border-radius: 4px;
         background: #0C97FF;
     }
     /* carousel styling starts */
@@ -285,7 +291,7 @@
     }
     
     .our-products-content p {
-        font: 1.2rem gentona-book;
+        font: 1.4rem gentona-book;
         text-transform: capitalize;
     }
     /* our products styling ends */
@@ -489,7 +495,7 @@
     
     @media (max-width: 575px) {
         html {
-            font-size: 8px;
+            font-size: 11px;
         }
         .our-products-section {
             height: 30vh;
@@ -497,20 +503,18 @@
         .navbar .navbar-brand {
             margin-left: 1.3rem;
         }
+        .navbar .navbar-nav .nav-item .nav-link {
+            font-size: 1.4rem;
+        }
+        .navbar .nav-contact .icon-border {
+            padding: 2px;
+        }
+        .navbar .nav-contact .nav-contact-info a {
+            font-size: 1.4rem;
+        }
         .navbar .nav-contact {
             justify-content: center;
             margin-right: unset;
-        }
-        .navbar .navbar-nav .nav-item .nav-link {
-            font-size: 2rem;
-        }
-        .navbar .nav-contact .icon-border {
-            width: 4rem;
-            height: 4rem;
-            padding: .125rem;
-        }
-        .navbar .nav-contact .nav-contact-info a {
-            font-size: 2rem;
         }
         .navbar .navbar-nav .nav-item {
             margin-right: 0;
@@ -531,9 +535,9 @@
         .carousel-next-btn button {
             margin-top: 100px;
         }
-        .carousel-indicators {
+        /* .carousel-indicators {
             bottom: -5rem;
-        }
+        } */
         .carousel-wrapper {
             padding: 0 2rem;
             align-items: unset;

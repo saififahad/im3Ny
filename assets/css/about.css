@@ -466,8 +466,8 @@
          font-size: 1.4rem;
      }
      .navbar .nav-contact .icon-border {
-         width: 4rem;
-         height: 4rem;
+         /* width: 4rem;
+         height: 4rem; */
          padding: .125rem;
      }
      .navbar .nav-contact .nav-contact-info a {

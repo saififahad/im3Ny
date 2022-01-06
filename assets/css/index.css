@@ -131,7 +131,7 @@
     }
     
     .home-content-container .home-content .home-page-btn {
-        width: 16.875rem;
+        width: 18.875rem;
         height: 2.8125rem;
         font: 1.125rem gentona-bold;
         color: #fff;
@@ -203,11 +203,11 @@
     }
     
     .about-us .about-us-content h3 {
-        font: 1.625rem gentona-bold;
+        font: 1.8rem gentona-bold;
     }
     
     .about-us .about-us-content p {
-        font: 1.1rem gentona-book;
+        font: 1.4rem gentona-book;
         margin-bottom: .625rem;
     }
     
@@ -259,15 +259,15 @@
     }
     
     .products .products-content h3 {
-        font: 1.625rem gentona-bold;
+        font: 1.9rem gentona-bold;
     }
     
     .products .products-content p {
-        font: 1.1rem gentona-book;
+        font: 1.4rem gentona-book;
     }
     
     .products .products-content-2 h2 {
-        font: 6.25rem gentona-bold;
+        font: 7rem gentona-bold;
     }
     
     .products .products-content-2 span {
@@ -278,7 +278,8 @@
     }
     
     .products .products-content-2 p {
-        font: 1.25rem gentona-book;
+        font: 1.5rem gentona-book;
+        margin-top: .625rem;
         line-height: 1.4375rem;
     }
     /* Products section styling ends */
@@ -391,7 +392,7 @@
     }
     
     .news .news-card .news-card-content h2 {
-        font: 1.25rem gentona-medium;
+        font: 1.6rem gentona-medium;
         color: #CBCDCF;
         text-transform: capitalize;
     }
@@ -402,7 +403,7 @@
     }
     
     .news .news-card .news-card-content p {
-        font: 1.1rem gentona-book;
+        font: 1.5rem gentona-book;
         text-transform: capitalize;
     }
     
@@ -531,16 +532,22 @@
     
     @media (min-width: 768px) and (max-width: 1024px) {
         html {
-            font-size: 12px;
+            font-size: 13px;
         }
         .navbar .navbar-brand {
-            margin-left: 2rem;
+            margin-left: 1rem;
         }
         .navbar .nav-contact {
-            margin-right: 2rem;
+            margin-right: 1rem;
         }
         .navbar .navbar-nav .nav-item {
             margin-right: 0.3rem;
+        }
+        .navbar .navbar-nav .nav-item {
+            margin-right: 0.3rem;
+        }
+        .navbar .nav-contact .icon-border {
+            padding: 2px;
         }
     }
     /* Media query for low resolution tablets */
@@ -550,22 +557,18 @@
             font-size: 10px;
         }
         .navbar .navbar-brand {
-            width: 9rem;
-            height: 3rem;
-            margin-left: 2rem;
+            width: 10rem;
+            margin-left: 1rem;
         }
         .navbar .nav-contact {
-            margin-right: 2rem;
-        }
-        .navbar .navbar-nav .nav-item {
-            margin-right: 0.1rem;
+            margin-right: 1rem;
         }
     }
     /* Media query for small devices(Mobile devices) */
     
     @media (max-width: 575px) {
         html {
-            font-size: 8px;
+            font-size: 11px;
         }
         .home-content h1 br {
             display: none;
@@ -574,7 +577,10 @@
             margin-left: 1.3rem;
         }
         .navbar .navbar-nav .nav-item .nav-link {
-            font: 2rem gentona-bold;
+            font-size: 1.4rem;
+        }
+        .navbar .nav-contact .nav-contact-info a {
+            font-size: 1.4rem;
         }
         .navbar .navbar-nav .nav-item {
             margin-right: 0;
@@ -583,16 +589,17 @@
             justify-content: center;
             margin-right: unset;
         }
-        .navbar .nav-contact .icon-border {
-            width: 4rem;
-            height: 4rem;
-            padding: .125rem;
+        .home-content-container .home-content .home-page-btn {
+            width: 19.875rem;
+            height: 3.4rem;
+            font: 1.5rem gentona-bold;
         }
-        .navbar .nav-contact .nav-contact-info a {
-            font-size: 2rem;
+        .homepage .overlay h3 {
+            font-size: 2.875rem;
+            line-height: 30px;
         }
         .wrapper {
-            padding: 0 4rem;
+            padding: 0 3.7rem;
         }
         .products .products-content {
             padding-left: unset;

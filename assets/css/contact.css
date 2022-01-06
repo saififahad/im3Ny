@@ -305,29 +305,35 @@
  
  @media (min-width: 768px) and (max-width: 1024px) {
      html {
-         font-size: 12px;
+         font-size: 13px;
      }
      .navbar .navbar-brand {
-         margin-left: 2rem;
+         margin-left: 1rem;
      }
      .navbar .nav-contact {
-         margin-right: 2rem;
+         margin-right: 1rem;
+     }
+     .navbar .navbar-nav .nav-item {
+         margin-right: 0.3rem;
+     }
+     .navbar .nav-contact .icon-border {
+         padding: 2px;
      }
      .landing-section-img {
          height: unset;
      }
  }
- /* Media query for tablets lanscape mode */
+ /* Media query for Mobile devices lanscape mode and for low resolution tablets */
  
  @media (min-width: 576px) and (max-width: 767px) {
      html {
          font-size: 10px;
      }
      .navbar .navbar-brand {
-         margin-left: 2rem;
+         margin-left: 1rem;
      }
      .navbar .nav-contact {
-         margin-right: 2rem;
+         margin-right: 1rem;
      }
      .navbar .nav-contact i {
          font-size: 0.8rem;
@@ -340,21 +346,19 @@
  
  @media (max-width: 575px) {
      html {
-         font-size: 8px;
+         font-size: 11px;
      }
      .navbar .navbar-brand {
          margin-left: 1.3rem;
      }
      .navbar .navbar-nav .nav-item .nav-link {
-         font-size: 2rem;
+         font-size: 1.4rem;
      }
      .navbar .nav-contact .icon-border {
-         width: 4rem;
-         height: 4rem;
          padding: .125rem;
      }
      .navbar .nav-contact .nav-contact-info a {
-         font-size: 2rem;
+         font-size: 1.4rem;
      }
      .navbar .nav-contact {
          justify-content: center;
@@ -369,14 +373,12 @@
      .contact-form-wrapper .input-field-row.middle {
          margin: unset;
      }
-     .contact-form-wrapper .input-field {
+     .contact-form-wrapper .input-field,
+     .contact-form-wrapper .message-box textarea {
          margin-top: 1.2rem;
      }
      .input-field.first {
          margin-top: 0;
-     }
-     .contact-form-wrapper .message-box textarea {
-         margin-top: 1.2rem;
      }
      .tab-content {
          padding: 0 3.75rem;

@@ -2,313 +2,376 @@
 <html lang="en">
 
 <head>
-    <!--Required Meta tags-->
+    <!-- Required meta tags -->
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Civil Work</title>
-    <!--Bootsrap CSS-->
+    <title>Homepage</title>
+    <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!--Font Awesome CDN-->
+    <!-- Font Awesome CDN -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    <!--Own CSS-->
-    <link rel="stylesheet" href="assets/css/styles.css">
+    <!-- Own CSS -->
+    <link rel="stylesheet" href="/assets/css/index.css">
 </head>
 
 <body>
-    <section class="main-container">
-        <div class="home">
+    <section class="homepage-container">
+        <!-- Home section starts -->
+        <div class="homepage">
             <nav class="navbar navbar-expand-sm navbar-light fixed-top">
                 <div class="container-fluid p-0">
-                    <a class="navbar-brand" href="#"></a>
+                    <a class="navbar-brand" href="index.html"></a>
                     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
                         <i class="fas fa-bars"></i>
                   </button>
                     <div class="collapse navbar-collapse" id="navbarSupportedContent">
                         <ul class="navbar-nav m-auto text-center">
                             <li class="nav-item">
-                                <a class="nav-link active" aria-current="page" href="about.html">about</a>
+                                <a class="nav-link text-capitalize text-white" href="index.html">Home</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">news release</a>
+                                <a class="nav-link text-capitalize text-white" href="products.html">Product</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">team</a>
+                                <a class="nav-link text-capitalize text-white" href="#">Gigafactory</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link" href="#">careers</a>
+                                <a class="nav-link text-capitalize text-white" href="#">Join Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-capitalize text-white" href="media.html">Media</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-capitalize text-white" href="contact.html">Contact</a>
                             </li>
                         </ul>
-                        <div class="contact">
-                            <div class="icon-border"><i class="fas fa-phone-alt"></i></div>
-                            <div class="contact-info">
-                                <a href="tel:607 445 1545">+91 607 445 1545</a>
-                                <a href="mailto:info@imperium3.com">info@imperium3.com</a>
+                        <div class="nav-contact">
+                            <div><a href="tel:607 445 1545" class="icon-border"><i class="fas fa-phone-alt"></i></a></div>
+                            <div class="nav-contact-info">
+                                <a href="tel:607 445 1545" class="text-decoration-none text-white">+91 607 445 1545</a>
+                                <a href="mailto:info@imperium3.com" class="text-decoration-none text-white">info@imperium3.com</a>
                             </div>
                         </div>
                     </div>
                 </div>
             </nav>
-            <div class="home-content container">
-                <div class="home-text px-5 px-sm-0">
-                    <h1>Inovative energy storage<br>technology for a better future.</h1>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat, autem.</p>
-                    <button class="home-btn btn-1 d-block d-md-inline-block">learn more</button>
-                    <button class="home-btn btn-2 mt-3 mt-md-0">contact us</button>
-                </div>
-            </div>
-        </div>
-        <!--About us section-->
-        <div class="middle-container">
-            <div class="about">
+            <!-- Home content -->
+            <div class="home-content-container">
                 <div class="container">
                     <div class="row">
-                        <div class="col-sm-4">
-                            <div class="about-title">
+                        <div class="col-12 p-0">
+                            <div class="home-content px-4 px-sm-0">
+                                <h1 class="text-white">Powering the Worlds Transition to <br>Clean Energy Now and For Many Lifecycles.|</h1>
+                                <p>Built in America, for the World</p>
+                                <button class="home-page-btn btn-1 d-block d-sm-inline-block">learn more</button>
+                                <button class="home-page-btn btn-2 mt-3 mt-sm-0">contact us</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="overlay">
+                <h3 class="text-white">Our<br> Partners</h3>
+            </div>
+        </div>
+        <!-- Home section ends -->
+        <!-- About Us section starts -->
+        <div class="wrapper">
+            <div class="about-us">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-4 col-md-4 col-lg-4">
+                            <div class="title">
                                 <h2><span>About Us</span></h2>
                             </div>
                         </div>
-                        <div class="col-sm-8">
-                            <div class="about-content">
-                                <h3>World class innovation. The<br>highest performance and commercially<br>competitive lithium ion batteries.</h3>
+                        <div class="col-sm-8 col-md-8 col-lg-8">
+                            <div class="about-us-content">
+                                <h3>World class innovation. The highest performance and commercially competitive lithium ion batteries.</h3>
                                 <p>Patented composition of matter technologies. Unparalleled expertise. Imperium3 New York holds the exclusive rights to patented composition of matter technologies capable of delivering the lightest, most efficient, and longest
-                                    life cycle lithium ion battery in the world.</p>
-                                <button class="about-btn">more details</button>
+                                    life cycle lithium ion battery in the world.
+                                </p>
+                                <button type="button">more details</button>
                             </div>
                         </div>
-                    </div>
-                </div>
-                <div class="about-cards-container">
-                    <div class="container">
-                        <div class="row">
-                            <div class="col-sm-4 col-md-4">
-                                <div class="about-card">
-                                    <img src="/assets/images/about-card-1.webp" alt="">
-                                    <div class="about-card-overlay">
-                                        <div class="about-card-overlay-content">
-                                            <div class="about-card-icon">
-                                                <img src="/assets/images/lightbulb.webp" alt="light_bulb">
-                                            </div>
-                                            <h3>State of the Art<br>Technology</h3>
-                                            <p>Specialized equipment and business expertise</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-sm-4 col-md-4">
-                                <div class="about-card middle-card">
-                                    <img src="/assets/images/about-card-2.webp" alt="">
-                                    <div class="about-card-overlay">
-                                        <div class="about-card-overlay-content">
-                                            <div class="about-card-icon blur">
-                                                <img src="/assets/images/hands-joining.webp" alt="hands-joining" class="about-icon-img">
-                                            </div>
-                                            <h3>New York State<br>Support</h3>
-                                            <p>Exceptional public-private collaboration</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-sm-4 col-md-4">
-                                <div class="about-card third-card">
-                                    <img src="/assets/images/about-card-3.webp" alt="">
-                                    <div class="about-card-overlay">
-                                        <div class="about-card-overlay-content">
-                                            <div class="about-card-icon">
-                                                <img src="/assets/images/community.webp" alt="group" class="about-icon-img">
-                                            </div>
-                                            <h3>An Accessible And Experienced Work Force</h3>
-                                            <p>The surrounding area offers a accessible experienced talent</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <button type="button" class="about-card-btn">more details</button>
                     </div>
                 </div>
             </div>
-            <!--Our media section-->
-            <div class="media">
+            <!-- About Us section ends -->
+            <!-- Our products sections starts -->
+            <div class="products">
                 <div class="container">
                     <div class="row">
                         <div class="col-12">
-                            <div class="media-title">
-                                <h2><span>Our Media</span></h2>
+                            <div class="title">
+                                <h2><span>Our Products</span></h2>
                             </div>
                         </div>
                     </div>
-                </div>
-                <!-- Bootstrap carousel starts -->
-                <div class="slider-container">
-                    <div class="container">
-                        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
-                            <div class="carousel-indicators">
-                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
-                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
-                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
-                            </div>
-                            <div class="carousel-inner">
-                                <div class="carousel-item active border">
-                                    <img src="/assets/images/media-card.webp" class="w-100" alt="">
-                                    <div class="media-carousel-content w-100">
-                                        <p>Lorem ipsum.</p>
-                                        <h3>Lorem Ipsum Dolor Sit Amet</h3>
-                                        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et</p>
-                                        <div class="media-card-icon">
-                                            <i class="fas fa-arrow-right"></i>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="carousel-item">
-                                    <img src="/assets/images/media-card.webp" class="w-100" alt="">
-                                    <div class="media-carousel-content">
-                                        <p>Lorem ipsum.</p>
-                                        <h3>Lorem Ipsum Dolor Sit Amet</h3>
-                                        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et</p>
-                                        <div class="media-card-icon">
-                                            <i class="fas fa-arrow-right"></i>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="carousel-item">
-                                    <img src="/assets/images/media-card.webp" class="w-100" alt="">
-                                    <div class="media-carousel-content">
-                                        <p>Lorem ipsum.</p>
-                                        <h3>Lorem Ipsum Dolor Sit Amet</h3>
-                                        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et</p>
-                                        <div class="media-card-icon">
-                                            <i class="fas fa-arrow-right"></i>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="carousel-item">
-                                    <img src="/assets/images/media-card.webp" class="w-100" alt="">
-                                    <div class="media-carousel-content">
-                                        <p>Lorem ipsum.</p>
-                                        <h3>Lorem Ipsum Dolor Sit Amet</h3>
-                                        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et</p>
-                                        <div class="media-card-icon">
-                                            <i class="fas fa-arrow-right"></i>
-                                        </div>
-                                    </div>
-                                </div>
+                    <div class="row">
+                        <div class="col-sm-4 col-md-4 col-lg-4">
+                            <div class="product-img text-center">
+                                <img src="assets/images/our_products.webp " class="img-fluid " alt="lithium_batteries">
                             </div>
                         </div>
-                        <div class="small-media-btn">
-                            <div class="row">
-                                <div class="col-12">
-                                    <button type="button" class="mobile-media-btn">view all</button>
+                        <div class="col-sm-8 col-md-8 col-lg-8 d-flex justify-content-center align-items-center flex-column p-0 ">
+                            <div class="products-content ">
+                                <h3>World class innovation. The highest performance and commercially competitive lithium ion batteries.</h3>
+                                <p>Patented composition of matter technologies. Unparalleled expertise. Imperium3 New York holds the exclusive rights to patented composition of matter technologies capable of delivering the lightest, most efficient, and longest
+                                    life cycle lithium ion battery in the world.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row ">
+                        <div class="col-12 p-0">
+                            <div class="products-btn">
+                                <button type="button">view all</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="products-content-wrapper">
+                        <div class="row">
+                            <div class="col-sm-4 col-md-4 col-lg-4 ">
+                                <div class="products-content-2 text-center">
+                                    <h2>99%</h2>
+                                    <span></span>
+                                    <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod </p>
+                                </div>
+                            </div>
+                            <div class="col-sm-4 col-md-4 col-lg-4 ">
+                                <div class="products-content-2 text-center">
+                                    <h2>99%</h2>
+                                    <span></span>
+                                    <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod </p>
+                                </div>
+                            </div>
+                            <div class="col-sm-4 col-md-4 col-lg-4 ">
+                                <div class="products-content-2 text-center">
+                                    <h2>99%</h2>
+                                    <span></span>
+                                    <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod </p>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <!-- Bootstrap carousel ends -->
-                <div class="media-container">
+            </div>
+            <!-- Our products sections ends -->
+            <!-- Our solutions sections starts -->
+            <div class="solutions">
+                <!-- Bootstrap carousel starts-->
+                <div class="title d-block d-sm-none mb-5 mb-sm-0">
+                    <h2><span>Our Solutions</span></h2>
+                </div>
+                <div class="carosuel-wrapper">
+                    <div class="caraousel-prev-btn">
+                        <button type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+                        <span aria-hidden="true"><i class="fas fa-chevron-left"></i></i></span>
+                      </button>
+                    </div>
+                    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="assets/images/our_solutions_card-1.webp" class="d-block w-100" alt="cars_fuiling">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="assets/images/our_solutions_card-2.webp" class="d-block w-100" alt="windmill">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="assets/images/our_solutions_card-3.webp" class="d-block w-100" alt="welding">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="assets/images/our_solutions_card-4.webp" class="d-block w-100" alt="battery">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="assets/images/our_solutions_card-5.webp" class="d-block w-100" alt="bike_riding">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-next-btn">
+                        <button type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+                            <span aria-hidden="true"><i class="fas fa-chevron-right"></i></span>
+                        </button>
+                    </div>
+                </div>
+                <div class="row ">
+                    <div class="col-12 ">
+                        <div class="solution-btn d-block d-sm-none">
+                            <button type="button ">more details</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Bootstrap carousel ends-->
+                <div class="solutions-wrapper">
                     <div class="container">
                         <div class="row">
-                            <div class="col-lg-3 col-md-4 col-sm-4">
-                                <div class="media-card">
-                                    <img src="/assets/images/media-card.webp" alt="media">
-                                    <div class="media-card-content">
-                                        <p>Lorem ipsum.</p>
-                                        <h3>Lorem Ipsum Dolor Sit Amet</h3>
-                                        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et</p>
-                                        <div class="media-card-icon">
-                                            <i class="fas fa-arrow-right"></i>
+                            <div class="col-sm-4 col-md-4 col-lg-4 ">
+                                <div class="title ">
+                                    <h2><span>Our Solutions</span></h2>
+                                </div>
+                            </div>
+                            <div class="col-sm-4 col-md-4 col-lg-4 ">
+                                <div class="solutions-card ">
+                                    <img src="assets/images/our_solutions_card-1.webp " class="img-fluid " alt="cars_fuiling ">
+                                    <div class="solutions-card-overlay ">
+                                        <div class="solutions-card-icon ">
+                                            <img src="assets/images/wheel.webp " alt="wheel_icon ">
                                         </div>
+                                        <h3>automotive</h3>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-lg-3 col-md-4 col-sm-4">
-                                <div class="media-card">
-                                    <img src="/assets/images/media-card.webp" alt="media">
-                                    <div class="media-card-content">
-                                        <p>Lorem ipsum.</p>
-                                        <h3>Lorem Ipsum Dolor Sit Amet</h3>
-                                        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et</p>
-                                        <div class="media-card-icon">
-                                            <i class="fas fa-arrow-right"></i>
+                            <div class="col-sm-4 col-md-4 col-lg-4 ">
+                                <div class="solutions-card ">
+                                    <img src="assets/images/our_solutions_card-2.webp " class="img-fluid " alt="windmill ">
+                                    <div class="solutions-card-overlay ">
+                                        <div class="solutions-card-icon ">
+                                            <img src="assets/images/panel.webp " alt="solar_panel_icon ">
                                         </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-3 col-md-4 col-sm-4">
-                                <div class="media-card">
-                                    <img src="/assets/images/media-card.webp" alt="media">
-                                    <div class="media-card-content">
-                                        <p>Lorem ipsum.</p>
-                                        <h3>Lorem Ipsum Dolor Sit Amet</h3>
-                                        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et</p>
-                                        <div class="media-card-icon">
-                                            <i class="fas fa-arrow-right"></i>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-lg-3 col-md-4 col-sm-4 d-none d-lg-block">
-                                <div class="media-card">
-                                    <img src="/assets/images/media-card.webp" alt="media">
-                                    <div class="media-card-content">
-                                        <p>Lorem ipsum.</p>
-                                        <h3>Lorem Ipsum Dolor Sit Amet</h3>
-                                        <p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et</p>
-                                        <div class="media-card-icon">
-                                            <i class="fas fa-arrow-right"></i>
-                                        </div>
+                                        <h3>grid</h3>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="row">
-                            <div class="col-12">
-                                <button type="button" class="media-btn">view all</button>
+                        <div class="row mt-4 ">
+                            <div class="col-sm-4 col-md-4 col-lg-4 ">
+                                <div class="solutions-card ">
+                                    <img src="assets/images/our_solutions_card-3.webp " class="img-fluid " alt="welding ">
+                                    <div class="solutions-card-overlay ">
+                                        <div class="solutions-card-icon ">
+                                            <img src="assets/images/factory.webp " alt="factory_icon " class="icons_img ">
+                                        </div>
+                                        <h3>industrial</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-4 col-md-4 col-lg-4 ">
+                                <div class="solutions-card ">
+                                    <img src="assets/images/our_solutions_card-4.webp " class="img-fluid " alt="battery ">
+                                    <div class="solutions-card-overlay ">
+                                        <div class="solutions-card-icon ">
+                                            <img src="assets/images/electricy.webp " alt="battery_icon " class="icons_img ">
+                                        </div>
+                                        <h3>portable</h3>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-4 col-md-4 col-lg-4 ">
+                                <div class="solutions-card ">
+                                    <img src="assets/images/our_solutions_card-5.webp " class="img-fluid " alt="bike_riding ">
+                                    <div class="solutions-card-overlay ">
+                                        <div class="solutions-card-icon ">
+                                            <img src="assets/images/circle.webp " alt="circle_icon ">
+                                        </div>
+                                        <h3>disruptors</h3>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row ">
+                            <div class="col-12 ">
+                                <div class="solution-btn ">
+                                    <button type="button ">more details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Our solutions section ends -->
+            <!-- Latest News section start -->
+            <div class="news ">
+                <div class="container ">
+                    <div class="title text-center ">
+                        <h2><span>latest news</span></h2>
+                    </div>
+                    <div class="news-card-container ">
+                        <div class="row ">
+                            <div class="col-sm-4 col-md-4 col-lg-4 ">
+                                <div class="news-card ">
+                                    <img src="assets/images/latest_news_card.webp " class="img-fluid w-100" alt="lithium_ion_batteries ">
+                                    <div class="news-card-content ">
+                                        <h2>lorem ipsum</h2>
+                                        <h2>lorem ipsum dolor sit amet</h2>
+                                        <p>lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et</p>
+                                        <div class="arrow ">
+                                            <i class="fas fa-arrow-right "></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-4 col-md-4 col-lg-4 d-none d-sm-block">
+                                <div class="news-card ">
+                                    <img src="assets/images/latest_news_card.webp " class="img-fluid w-100" alt="lithium_ion_batteries ">
+                                    <div class="news-card-content ">
+                                        <h2>lorem ipsum</h2>
+                                        <h2>lorem ipsum dolor sit amet</h2>
+                                        <p>lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et</p>
+                                        <div class="arrow ">
+                                            <i class="fas fa-arrow-right "></i>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-4 col-md-4 col-lg-4 d-none d-sm-block">
+                                <div class="news-card ">
+                                    <img src="assets/images/latest_news_card.webp " class="img-fluid w-100" alt="lithium_ion_batteries ">
+                                    <div class="news-card-content ">
+                                        <h2>lorem ipsum</h2>
+                                        <h2>lorem ipsum dolor sit amet</h2>
+                                        <p>lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et</p>
+                                        <div class="arrow ">
+                                            <i class="fas fa-arrow-right "></i>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
-        <!--footer-->
+        <!-- Latest News section ends -->
+        <!-- Footer section starts -->
         <footer>
-            <div class="container">
-                <div class="row">
-                    <div class="col-sm-3">
-                        <div class="footer-logo"></div>
+            <div class="container ">
+                <div class="row ">
+                    <div class="col-sm-3 col-md-3 col-lg-3 ">
+                        <a href="#" class="footer-logo"></a>
                     </div>
-                    <div class="col-sm-9">
-                        <div class="footer-icons">
-                            <a href="#"><i class="fab fa-facebook-f"></i></a>
-                            <a href="#"><i class="fab fa-instagram"></i></a>
-                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <div class="col-sm-9 col-md-9 col-lg-9 mt-4 mt-sm-0">
+                        <div class="footer-icons ">
+                            <a href="#"><i class="fab fa-facebook-f "></i></a>
+                            <a href="#"><i class="fab fa-instagram "></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in "></i></a>
+                            <a href="#" class="d-lg-inline-block d-none"><i class="fab fa-twitter "></i></a>
                         </div>
                     </div>
                 </div>
-                <div class="footer-info">
-                    <div class="container">
-                        <div class="row">
-                            <div class="col-sm-3 p-0">
-                                <ul class="footer-contact-info">
+                <div class="footer-content ">
+                    <div class="container ">
+                        <div class="row ">
+                            <div class="col-sm-3 col-md-3 col-lg-3 p-0 ">
+                                <ul class="footer-contact ">
                                     <li>
                                         Call us at
                                     </li>
                                     <li>
-                                        <a href="tel:607 445 1545">+1 607 445 1545</a>
+                                        <a href="tel:607 445 1545 ">+1 607 445 1545</a>
                                     </li>
                                 </ul>
-                                <ul class="footer-contact-info">
+                                <ul class="footer-contact ">
                                     <li>
                                         Write to us at
                                     </li>
                                     <li>
-                                        <a href="mailto:info@imperium3.com">info@imperium3.com</a>
+                                        <a href="mailto:info@imperium3.com ">info@imperium3.com</a>
                                     </li>
                                 </ul>
                             </div>
-                            <div class="col-sm-5 p-0">
-                                <div class="row">
+                            <div class="col-sm-5 col-md-5 col-lg-5 p-0">
+                                <div class="row ">
                                     <div class="col-6">
                                         <ul class="footer-links p-0">
                                             <li><a href="about.html">About Us</a></li>
@@ -324,9 +387,9 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-sm-4 p-0">
-                                <form action="https://formspree.io/f/xwkykdqw" method="POST" autocomplete="off">
-                                    <ul class="footer-searchbox p-0">
+                            <div class="col-sm-4 col-md-4 col-lg-4 p-0 ">
+                                <form action="https://formspree.io/f/xwkykdqw" method="POST" autocomplete="off ">
+                                    <ul class="footer-mailbox p-0">
                                         <li>Subscribe to our newsletter</li>
                                         <li><input type="email" name="_replyto" placeholder="Enter Your Email">
                                             <button type="submit"><i class="fas fa-chevron-right"></i></button>
@@ -339,10 +402,10 @@
                 </div>
             </div>
         </footer>
+        <!-- Footer section ends -->
     </section>
-    <!--Bootstrap Javascript-->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
-    <script src="/js/index.js"></script>
+    <!-- Bootstrap Javascript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js "></script>
 </body>
 
-</html>
+</html
