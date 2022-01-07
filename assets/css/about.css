@@ -46,11 +46,11 @@
  }
  
  .navbar .navbar-brand {
-     display: inline-block;
-     width: 10.9375rem;
-     height: 3.125rem;
      margin-left: 4rem;
-     background-color: #C4E0FF;
+ }
+ 
+ .navbar .navbar-brand img {
+     width: 140px;
  }
  
  .navbar .navbar-nav .nav-item {
@@ -81,6 +81,7 @@
      cursor: pointer;
      box-sizing: content-box;
      padding: .1875rem;
+     text-decoration: none;
  }
  
  .navbar .nav-contact i {
@@ -90,7 +91,7 @@
      align-items: center;
      font-size: 1rem;
      color: #fff;
-     background-color: #0C97FF;
+     background-color: #ED2024;
      border-radius: 50%;
  }
  
@@ -136,7 +137,7 @@
      bottom: 0;
      left: 0;
      border-radius: .1rem;
-     background-color: #0C97FF;
+     background-color: #ED2024;
  }
  /* landing section styling ends */
  /* cell section styling starts */
@@ -168,7 +169,7 @@
      right: 100%;
      top: 50%;
      transform: translateY(-50%);
-     background: #0C97FF;
+     background: #ED2024;
  }
  
  .cell-section-content p::after {
@@ -296,11 +297,8 @@
      padding: 5rem 2.5rem 5rem 2.5rem;
  }
  
- .footer-logo {
-     display: inline-block;
-     width: 11.75rem;
-     height: 2.5rem;
-     background-color: #C4E0FF;
+ .footer-logo img {
+     width: 110px;
  }
  
  footer .footer-icons a {
@@ -352,7 +350,7 @@
  }
  
  footer .footer-contact li:nth-child(2) a {
-     color: #047BFF;
+     color: #ED2024;
  }
  
  footer .footer-links li:nth-child(2) {
@@ -387,7 +385,7 @@
      color: #fff;
      width: 3.125rem;
      height: 2.8125rem;
-     background-color: #6BC1FF;
+     background-color: #F87375;
      line-height: 2.8125rem;
      text-align: center;
      cursor: pointer;
@@ -401,6 +399,9 @@
      }
      .navbar .navbar-brand {
          margin-left: 1rem;
+     }
+     .navbar .navbar-brand img {
+         width: 130px;
      }
      .navbar .nav-contact {
          margin-right: 1rem;
@@ -423,6 +424,9 @@
      .our-team-card-overlay-content a {
          margin-top: .4rem;
      }
+     .footer-icons {
+         margin-left: 1.5rem;
+     }
  }
  /* Media query for tablets lanscape mode */
  
@@ -432,6 +436,9 @@
      }
      .navbar .navbar-brand {
          margin-left: 2rem;
+     }
+     .navbar .navbar-brand img {
+         width: 110px;
      }
      .navbar .nav-contact {
          margin-right: 2rem;
@@ -452,6 +459,15 @@
      .our-team-card-overlay-content a {
          margin-top: .6rem;
      }
+     .footer-icons {
+         margin-left: 1.5rem;
+     }
+     footer .footer-logo img {
+         width: 90px;
+     }
+     footer .footer-icons {
+         margin-left: 2rem;
+     }
  }
  /* Media query for small devices(Mobile devices) */
  
@@ -462,13 +478,17 @@
      .navbar .navbar-brand {
          margin-left: 1.3rem;
      }
-     .navbar .navbar-nav .nav-item .nav-link {
+     .navbar .navbar-brand img {
+         width: 100px;
+     }
+     .navbar .navbar-nav .nav-item .nav-link,
+     .navbar .nav-contact .nav-contact-info a {
+         font-family: gentona-medium;
          font-size: 1.4rem;
      }
-     .navbar .nav-contact .icon-border {
-         /* width: 4rem;
-         height: 4rem; */
-         padding: .125rem;
+     .navbar .navbar-nav .nav-item {
+         margin-top: .6rem;
+         margin-right: 0;
      }
      .navbar .nav-contact .nav-contact-info a {
          font-size: 1.4rem;
@@ -476,9 +496,7 @@
      .navbar .nav-contact {
          justify-content: center;
          margin-right: unset;
-     }
-     .navbar .navbar-nav .nav-item {
-         margin-right: unset;
+         margin-top: 10px;
      }
      .wrapper {
          padding: 0 2.8rem;
@@ -496,6 +514,15 @@
          display: flex;
          align-items: center;
          margin-top: 4rem;
+     }
+     footer .footer-icons {
+         margin-top: 1.5rem;
+     }
+     footer .footer-icons a {
+         margin-right: 1rem;
+     }
+     footer .footer-content {
+         margin-top: 2.375rem;
      }
  }
  /***************************************************************/

@@ -38,19 +38,19 @@
  }
  
  .navbar {
-     padding: 1rem 0;
-     background-color: rgba(0, 0, 0, 0.25);
+     padding: .8rem 0;
+     background-color: rgba(0, 0, 0, .3);
      backdrop-filter: blur(.625rem);
      border-bottom: .125rem solid #fff;
      z-index: 1000;
  }
  
  .navbar .navbar-brand {
-     display: inline-block;
-     width: 10.9375rem;
-     height: 3.125rem;
      margin-left: 4rem;
-     background-color: #C4E0FF;
+ }
+ 
+ .navbar .navbar-brand img {
+     width: 140px;
  }
  
  .navbar .navbar-nav .nav-item {
@@ -90,7 +90,7 @@
      align-items: center;
      font-size: 1rem;
      color: #fff;
-     background-color: #0C97FF;
+     background-color: #ED2024;
      border-radius: 50%;
  }
  
@@ -135,7 +135,7 @@
      bottom: 0;
      left: 0;
      border-radius: .1rem;
-     background-color: #0C97FF;
+     background-color: #ED2024;
  }
  /* landing section styling ends */
  /* contact form section styling starts */
@@ -166,7 +166,7 @@
      position: absolute;
      top: 100%;
      left: 0;
-     background: #0C97FF;
+     background: #ED2024;
  }
  
  .contact-form-wrapper .input-field input,
@@ -205,10 +205,8 @@
      padding: 5rem 2.5rem 5rem 2.5rem;
  }
  
- .footer-logo {
-     width: 11.75rem;
-     height: 2.5rem;
-     background-color: #C4E0FF;
+ .footer-logo img {
+     width: 110px;
  }
  
  footer .footer-icons a {
@@ -260,7 +258,7 @@
  }
  
  footer .footer-contact li:nth-child(2) a {
-     color: #047BFF;
+     color: #ED2024;
  }
  
  footer .footer-links li:nth-child(2) {
@@ -295,7 +293,7 @@
      color: #fff;
      width: 3.125rem;
      height: 2.8125rem;
-     background-color: #6BC1FF;
+     background-color: #F87375;
      line-height: 2.8125rem;
      text-align: center;
      cursor: pointer;
@@ -310,6 +308,9 @@
      .navbar .navbar-brand {
          margin-left: 1rem;
      }
+     .navbar .navbar-brand img {
+         width: 130px;
+     }
      .navbar .nav-contact {
          margin-right: 1rem;
      }
@@ -322,6 +323,9 @@
      .landing-section-img {
          height: unset;
      }
+     .footer-icons {
+         margin-left: 1.5rem;
+     }
  }
  /* Media query for Mobile devices lanscape mode and for low resolution tablets */
  
@@ -332,6 +336,9 @@
      .navbar .navbar-brand {
          margin-left: 1rem;
      }
+     .navbar .navbar-brand img {
+         width: 110px;
+     }
      .navbar .nav-contact {
          margin-right: 1rem;
      }
@@ -340,6 +347,15 @@
      }
      .landing-section-img {
          height: unset;
+     }
+     .footer-icons {
+         margin-left: 1.5rem;
+     }
+     footer .footer-logo img {
+         width: 90px;
+     }
+     footer .footer-icons {
+         margin-left: 2rem;
      }
  }
  /* Media query for small devices(Mobile devices) */
@@ -351,18 +367,22 @@
      .navbar .navbar-brand {
          margin-left: 1.3rem;
      }
-     .navbar .navbar-nav .nav-item .nav-link {
-         font-size: 1.4rem;
+     .navbar .navbar-brand img {
+         width: 100px;
      }
-     .navbar .nav-contact .icon-border {
-         padding: .125rem;
-     }
+     .navbar .navbar-nav .nav-item .nav-link,
      .navbar .nav-contact .nav-contact-info a {
+         font-family: gentona-medium;
          font-size: 1.4rem;
+     }
+     .navbar .navbar-nav .nav-item {
+         margin-top: .6rem;
+         margin-right: 0;
      }
      .navbar .nav-contact {
          justify-content: center;
          margin-right: unset;
+         margin-top: 10px;
      }
      .navbar .navbar-nav .nav-item {
          margin-right: unset;
@@ -382,5 +402,14 @@
      }
      .tab-content {
          padding: 0 3.75rem;
+     }
+     footer .footer-icons {
+         margin-top: 1.5rem;
+     }
+     footer .footer-icons a {
+         margin-right: 1rem;
+     }
+     footer .footer-content {
+         margin-top: 2.375rem;
      }
  }

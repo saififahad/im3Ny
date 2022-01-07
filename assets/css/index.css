@@ -20,6 +20,10 @@
         src: url("/assets/fonts/Gentona\ Book.otf");
     }
     
+    html {
+        font-size: 16px;
+    }
+    
     * {
         margin: 0;
         padding: 0;
@@ -38,19 +42,19 @@
     }
     
     .navbar {
-        padding: 1rem 0;
-        background-color: rgba(0, 0, 0, 0.3);
+        padding: .8rem 0;
+        background-color: rgba(0, 0, 0, .65);
         backdrop-filter: blur(.625rem);
         border-bottom: .125rem solid #fff;
         z-index: 1000;
     }
     
     .navbar .navbar-brand {
-        display: inline-block;
-        width: 10.9375rem;
-        height: 3.125rem;
         margin-left: 4rem;
-        background-color: #C4E0FF;
+    }
+    
+    .navbar .navbar-brand img {
+        width: 140px;
     }
     
     .navbar .navbar-nav .nav-item {
@@ -81,16 +85,18 @@
         cursor: pointer;
         box-sizing: content-box;
         padding: .1875rem;
+        text-decoration: none;
     }
     
-    .navbar .nav-contact i {
+    .navbar .nav-contact .fas {
+        width: 100%;
         height: 100%;
         display: flex;
         justify-content: center;
         align-items: center;
         font-size: 1rem;
         color: #fff;
-        background-color: #0C97FF;
+        background-color: #ED2024;
         border-radius: 50%;
     }
     
@@ -142,19 +148,18 @@
     }
     
     .home-content-container .home-content .home-page-btn.btn-1 {
-        background-color: #0C97FF;
+        background-color: #ED2024;
         margin-right: 1.3rem;
     }
     
     .home-content-container .home-content .home-page-btn.btn-2 {
-        background-color: rgba(255, 255, 255, 0.3);
+        background-color: rgba(255, 255, 255, 0.2);
         backdrop-filter: blur(.21875rem);
         border: .125rem solid #fff;
         margin-right: 1.3rem;
     }
     
     .homepage .overlay {
-        /* width: 85%; */
         width: 85%;
         position: absolute;
         right: 0;
@@ -194,7 +199,7 @@
     .news .title h2 span::after {
         content: '';
         display: inline-block;
-        background: #0C97FF;
+        background: #ED2024;
         width: 68%;
         height: .25rem;
         position: absolute;
@@ -215,8 +220,8 @@
         width: 18.75rem;
         height: 3.125rem;
         font: 1.125rem gentona-book;
-        color: #0C97FF;
-        border: .125rem solid #0C97FF;
+        color: #ED2024;
+        border: .125rem solid #ED2024;
         border-radius: .25rem;
         background: transparent;
         text-transform: capitalize;
@@ -225,7 +230,7 @@
     /* Products section styling starts */
     
     .products {
-        margin-bottom: 7.5rem;
+        margin-bottom: 5rem;
     }
     
     .products .title {
@@ -246,8 +251,8 @@
         width: 100%;
         height: 3.125rem;
         font: 1.125rem gentona-bold;
-        color: #0C97FF;
-        border: .125rem solid #0C97FF;
+        color: #ED2024;
+        border: .125rem solid #ED2024;
         border-radius: .25rem;
         background-color: transparent;
         text-transform: capitalize;
@@ -266,21 +271,12 @@
         font: 1.4rem gentona-book;
     }
     
-    .products .products-content-2 h2 {
-        font: 7rem gentona-bold;
+    .products-content-2 h1 {
+        font: 6.25rem gentona-bold;
     }
     
-    .products .products-content-2 span {
-        display: inline-block;
-        width: 5rem;
-        height: 3.125rem;
-        background-color: #000;
-    }
-    
-    .products .products-content-2 p {
-        font: 1.5rem gentona-book;
-        margin-top: .625rem;
-        line-height: 1.4375rem;
+    .products-content-2 p {
+        font: 1.6875rem gentona-book;
     }
     /* Products section styling ends */
     /* our solution section styling starts*/
@@ -347,8 +343,8 @@
     
     .caraousel-prev-btn button i,
     .carousel-next-btn button i {
-        width: 3rem;
-        height: 3rem;
+        width: 2.3rem;
+        height: 2.3rem;
         display: flex;
         justify-content: center;
         align-items: center;
@@ -377,48 +373,64 @@
         margin-top: 3.5rem;
     }
     
-    .news .news-card .news-card-content {
-        padding: 1.25rem 1.25rem 0.8rem 1.25rem;
+    .news .news-card {
         border: 1px solid #CBCECF;
     }
     
-    .news .news-card {
+    .news .news-card .news-card-content {
+        padding: 1.25rem 1.25rem 0.8rem 1.25rem;
+    }
+    
+    .news-card {
         transition: all 0.3s ease;
         cursor: pointer;
     }
     
-    .news .news-card:hover {
+    .news-card:hover {
         box-shadow: 0 0 14px rgba(0, 0, 0, 0.25);
     }
     
-    .news .news-card .news-card-content h2 {
+    .news-card .news-card-content h2 {
         font: 1.6rem gentona-medium;
         color: #CBCDCF;
         text-transform: capitalize;
     }
     
-    .news .news-card .news-card-content h2:nth-child(2) {
+    .news-card .news-card-content h2:nth-child(2) {
         margin: 1.2rem 0;
         color: #000;
     }
     
-    .news .news-card .news-card-content p {
+    .news-card .news-card-content p {
         font: 1.5rem gentona-book;
         text-transform: capitalize;
     }
     
-    .news .news-card .news-card-content .arrow {
+    .news-card .news-card-content .arrow {
         text-align: right;
     }
     
-    .news .news-card .news-card-content .arrow i {
+    .news-card .news-card-content .arrow i {
         font-size: 1.125rem;
         transition: all 0.3s ease;
         color: #CBCDCF;
     }
     
-    .news .news-card:hover .arrow i {
-        color: #0C97FF;
+    .news-card:hover .arrow i {
+        color: #ED2024;
+    }
+    
+    .news-cards-carousel {
+        display: none;
+        margin-top: 50px;
+    }
+    
+    .caraousel-prev-btn {
+        margin-left: -25px;
+    }
+    
+    .carousel-next-btn {
+        margin-right: -25px;
     }
     /* news section styling ends */
     /* footer styling starts*/
@@ -431,11 +443,8 @@
         padding: 5rem 2.5rem 5rem 2.5rem;
     }
     
-    .footer-logo {
-        display: inline-block;
-        width: 11.75rem;
-        height: 2.5rem;
-        background-color: #C4E0FF;
+    .footer-logo img {
+        width: 110px;
     }
     
     footer .footer-icons a {
@@ -487,7 +496,7 @@
     }
     
     footer .footer-contact li:nth-child(2) a {
-        color: #047BFF;
+        color: #ED2024;
     }
     
     footer .footer-links li:nth-child(2) {
@@ -522,7 +531,7 @@
         color: #fff;
         width: 3.125rem;
         height: 2.8125rem;
-        background-color: #6BC1FF;
+        background-color: #F87375;
         line-height: 2.8125rem;
         text-align: center;
         cursor: pointer;
@@ -537,6 +546,9 @@
         .navbar .navbar-brand {
             margin-left: 1rem;
         }
+        .navbar .navbar-brand img {
+            width: 130px;
+        }
         .navbar .nav-contact {
             margin-right: 1rem;
         }
@@ -548,6 +560,18 @@
         }
         .navbar .nav-contact .icon-border {
             padding: 2px;
+        }
+        .products-content-2 .first-img {
+            width: 36px;
+        }
+        .products-content-2 .second-img {
+            width: 98px;
+        }
+        .products-content-2 .third-img {
+            width: 70px;
+        }
+        .footer-icons {
+            margin-left: 1.5rem;
         }
     }
     /* Media query for low resolution tablets */
@@ -563,6 +587,27 @@
         .navbar .nav-contact {
             margin-right: 1rem;
         }
+        .navbar .navbar-brand img {
+            width: 110px;
+        }
+        .products-content-2 .first-img {
+            width: 36px;
+        }
+        .products-content-2 .second-img {
+            width: 98px;
+        }
+        .products-content-2 .third-img {
+            width: 70px;
+        }
+        .footer-icons {
+            margin-left: 1.5rem;
+        }
+        footer .footer-logo img {
+            width: 90px;
+        }
+        footer .footer-icons {
+            margin-left: 2rem;
+        }
     }
     /* Media query for small devices(Mobile devices) */
     
@@ -576,18 +621,22 @@
         .navbar .navbar-brand {
             margin-left: 1.3rem;
         }
-        .navbar .navbar-nav .nav-item .nav-link {
-            font-size: 1.4rem;
+        .navbar .navbar-brand img {
+            width: 100px;
         }
+        .navbar .navbar-nav .nav-item .nav-link,
         .navbar .nav-contact .nav-contact-info a {
+            font-family: gentona-medium;
             font-size: 1.4rem;
         }
         .navbar .navbar-nav .nav-item {
+            margin-top: .6rem;
             margin-right: 0;
         }
         .navbar .nav-contact {
             justify-content: center;
             margin-right: unset;
+            margin-top: 10px;
         }
         .home-content-container .home-content .home-page-btn {
             width: 19.875rem;
@@ -599,7 +648,7 @@
             line-height: 30px;
         }
         .wrapper {
-            padding: 0 3.7rem;
+            padding: 0 2.5rem;
         }
         .products .products-content {
             padding-left: unset;
@@ -620,6 +669,18 @@
         .products-content-wrapper {
             margin-top: 4rem;
         }
+        .products-content-2 .first-img {
+            width: 36px;
+        }
+        .products-content-2 .second-img {
+            width: 98px;
+        }
+        .products-content-2 .third-img {
+            width: 70px;
+        }
+        .products-content-2.middle {
+            margin: 30px 0;
+        }
         .solutions {
             margin-bottom: 5rem;
         }
@@ -632,5 +693,21 @@
         .carosuel-wrapper {
             display: flex;
             align-items: center;
+        }
+        .news-card-container {
+            display: none;
+        }
+        .news-cards-carousel {
+            display: flex;
+            align-items: center;
+        }
+        footer .footer-icons {
+            margin-top: 1.5rem;
+        }
+        footer .footer-icons a {
+            margin-right: 1rem;
+        }
+        footer .footer-content {
+            margin-top: 2.375rem;
         }
     }
