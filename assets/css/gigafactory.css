@@ -1,0 +1,496 @@
+     /*=========IMPORTING FONTS========== */
+     
+     @font-face {
+         font-family: gentona-bold;
+         src: url("/assets/fonts/Gentona\ Bold.otf");
+     }
+     
+     @font-face {
+         font-family: gentona-medium;
+         src: url("/assets/fonts/Gentona\ Medium.otf");
+     }
+     
+     @font-face {
+         font-family: gentona-book;
+         src: url("/assets/fonts/Gentona\ Book.otf");
+     }
+     /*============GENERAL============= */
+     
+     h1,
+     h2,
+     h3,
+     p {
+         margin: 0;
+         text-transform: capitalize;
+     }
+     
+     ul {
+         margin: 0;
+         list-style: none;
+         text-transform: capitalize;
+     }
+     
+     a {
+         text-transform: capitalize;
+         text-decoration: none;
+     }
+     /*============BASE============= */
+     
+     html {
+         font-size: 16px;
+     }
+     
+     * {
+         margin: 0;
+         padding: 0;
+         box-sizing: border-box;
+     }
+     
+     .navbar {
+         padding: .8rem 4rem;
+         background-color: rgba(0, 0, 0, .35);
+         backdrop-filter: blur(.625rem);
+         border-bottom: .125rem solid #fff;
+         z-index: 1000;
+     }
+     
+     .navbar .navbar-brand img {
+         width: 140px;
+     }
+     
+     .navbar .navbar-nav .nav-item {
+         margin-right: 1rem;
+     }
+     
+     .navbar .navbar-nav .nav-item:last-child {
+         margin-right: 0;
+     }
+     
+     .navbar .navbar-nav .nav-item .nav-link {
+         font: 1.02rem gentona-bold;
+     }
+     
+     .navbar .nav-contact {
+         display: flex;
+         align-items: center;
+     }
+     
+     .navbar .nav-contact .icon-border {
+         display: inline-block;
+         width: 3.375rem;
+         height: 3.375rem;
+         border: 2px solid #fff;
+         border-radius: 50%;
+         margin-right: .625rem;
+         cursor: pointer;
+         box-sizing: content-box;
+         padding: .1875rem;
+     }
+     
+     .navbar .nav-contact .fas {
+         width: 100%;
+         height: 100%;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         font-size: 1rem;
+         color: #fff;
+         background-color: #ED2024;
+         border-radius: 50%;
+     }
+     
+     .navbar .nav-contact .nav-contact-info a {
+         display: block;
+         font: 1.125rem gentona-medium;
+     }
+     
+     .navbar .navbar-toggler {
+         font-size: 2.6rem;
+         color: #fff;
+         border: none;
+     }
+     
+     .navbar .navbar-toggler:active,
+     .navbar .navbar-toggler:focus {
+         box-shadow: none;
+     }
+     /*=======HERO SECTION STYLING STARTS======== */
+     
+     .hero {
+         position: relative;
+     }
+     
+     .hero-section-img {
+         height: 70vh;
+     }
+     
+     .hero-section-img img {
+         width: 100%;
+         height: 100%;
+     }
+     
+     .hero-section-img::after {
+         content: '';
+         width: 100%;
+         height: 100%;
+         position: absolute;
+         top: 0;
+         left: 0;
+         background-color: rgba(255, 255, 255, .45);
+     }
+     
+     .hero-section-title {
+         position: absolute;
+         left: 0;
+         bottom: 0;
+         z-index: 10;
+         padding: 0 0 2rem 5rem;
+     }
+     
+     .hero-section-title h1 span {
+         font: 3.5rem gentona-bold;
+         position: relative;
+         padding-bottom: .375rem;
+     }
+     
+     .hero-section-title h1 span::after {
+         content: '';
+         display: inline-block;
+         width: 70%;
+         height: .21875rem;
+         position: absolute;
+         bottom: 0;
+         left: 0;
+         border-radius: .1rem;
+         background-color: #ED2024;
+     }
+     /*=======HERO SECTION STYLING ENDS======== */
+     /*=======DESCRIPTION SECTION STYLING STARTS======== */
+     
+     .description {
+         margin-top: 3.5rem;
+     }
+     
+     .description-content h1 {
+         font: 1.75rem gentona-bold;
+     }
+     
+     .description-content p {
+         font: 1.375rem gentona-book;
+         margin-top: .5rem;
+     }
+     /*=======DESCRIPTION SECTION STYLING ENDS======== */
+     /*=======COURTS SECTION STYLING STARTS======== */
+     
+     .courts {
+         background-image: linear-gradient(to right, rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)), url('/assets/images/products_middle.webp');
+         background-size: cover;
+         background-position: center;
+         padding: 3.125rem 0;
+         margin-top: 4.375rem;
+     }
+     
+     .court-img {
+         width: 100%;
+         height: 100%;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         flex-direction: column;
+         border-left: .3125rem solid #fff;
+     }
+     
+     .court-img img {
+         max-width: 250px;
+         width: 100%;
+         height: auto;
+     }
+     
+     .court-img h1:nth-child(2) {
+         font: 2.5rem gentona-bold;
+         color: #fff;
+     }
+     
+     .court-img h1:nth-child(3) {
+         font: 1.75rem gentona-bold;
+         line-height: 1.75rem;
+         color: #fff;
+     }
+     /*=======COURTS SECTION STYLING ENDS======== */
+     /*=======CLOCK SECTION STYLING STARTS======== */
+     
+     .clock {
+         margin-top: 4.375rem;
+     }
+     
+     .clock-img h1,
+     .cell-img h1 {
+         font: 3rem gentona-bold;
+         text-transform: lowercase;
+     }
+     
+     .equal-sign h1 {
+         font: 9.375rem gentona-bold;
+     }
+     
+     .cell-img img {
+         width: 68px;
+     }
+     
+     .clock-img img {
+         width: 170px;
+     }
+     
+     .clock-section-content {
+         margin-top: 1.875rem;
+     }
+     
+     .clock-section-content p {
+         font: 1.3rem gentona-book;
+     }
+     /*=======CLOCK SECTION STYLING ENDS======== */
+     /*========FOOTER STYLING STARTS========= */
+     
+     footer {
+         margin-top: 6.25rem;
+         background-image: linear-gradient(to right, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("/assets/images/footer.webp");
+         background-size: cover;
+         background-position: center;
+         padding: 5rem 2.5rem 5rem 2.5rem;
+     }
+     
+     .footer-logo img {
+         width: 110px;
+     }
+     
+     footer .footer-icons a {
+         margin-right: 1.5rem;
+         color: #000;
+         text-decoration: none;
+     }
+     
+     footer .footer-icons a:nth-child(4) {
+         margin-right: 0;
+     }
+     
+     footer .footer-icons i {
+         width: 2.5rem;
+         height: 2.5rem;
+         font-size: 1.25rem;
+         line-height: 2.625rem;
+         background-color: #fff;
+         border-radius: 50%;
+         text-align: center;
+         cursor: pointer;
+     }
+     
+     footer .footer-content {
+         margin-top: 3.375rem;
+     }
+     
+     footer ul li {
+         list-style: none;
+         padding: 0;
+     }
+     
+     footer ul li a {
+         text-decoration: none;
+     }
+     
+     footer .footer-contact {
+         padding: 0;
+     }
+     
+     footer .footer-contact li,
+     footer .footer-contact li a {
+         color: #fff;
+         font: 1.2rem gentona-book;
+     }
+     
+     footer .footer-contact-info li {
+         line-height: 1.25rem;
+     }
+     
+     footer .footer-contact li:nth-child(2) a {
+         color: #ED2024;
+     }
+     
+     footer .footer-links li:nth-child(2) {
+         margin: .5rem 0;
+     }
+     
+     footer .footer-links li a,
+     footer .footer-mailbox li:nth-child(1) {
+         font: 1.2rem gentona-bold;
+         color: #fff;
+     }
+     
+     footer .footer-mailbox li:nth-child(2) {
+         display: flex;
+     }
+     
+     footer .footer-mailbox li:nth-child(2) button[type="submit"] {
+         border: none;
+         border-radius: 0 .25rem .25rem 0;
+         overflow: hidden;
+     }
+     
+     footer .footer-mailbox li:nth-child(2) input[type="email"] {
+         border: none;
+         outline: none;
+         border-radius: .25rem 0 0 .25rem;
+         height: 2.8125rem;
+         padding: 0 1rem;
+     }
+     
+     footer .footer-mailbox li:nth-child(2) i {
+         color: #fff;
+         width: 3.125rem;
+         height: 2.8125rem;
+         background-color: #F87375;
+         line-height: 2.8125rem;
+         text-align: center;
+         cursor: pointer;
+     }
+     /*=========FOOTER STYLING ENDS========== */
+     /*=========MEDIA QUERY FOR TABLET IPADS PROTRAT MODE==========*/
+     
+     @media(min-width: 768px) and (max-width: 1024px) {
+         html {
+             font-size: 13px;
+         }
+         .navbar {
+             padding: .8rem 1rem;
+         }
+         .navbar .navbar-brand img {
+             width: 130px;
+         }
+         .navbar .navbar-nav .nav-item {
+             margin-right: 0.3rem;
+         }
+         .hero-section-img {
+             height: unset;
+         }
+         .description-content h1 {
+             font: 1.5rem gentona-bold;
+         }
+         .description-content p {
+             font: 1.2rem gentona-book;
+         }
+         .court-img img {
+             max-width: 200px;
+         }
+         .cell-img img {
+             width: 50px;
+         }
+         .clock-img img {
+             width: 125px;
+         }
+         .footer-icons {
+             margin-left: 1.5rem;
+         }
+     }
+     /*=========MEDIA QUERY FOR SMALL DEVICES LANDSCAPE MODE==========*/
+     
+     @media(min-width: 576px) and (max-width: 767px) {
+         html {
+             font-size: 10px;
+         }
+         .navbar {
+             padding: .8rem 1rem;
+         }
+         .navbar .navbar-brand img {
+             width: 110px;
+         }
+         .hero-section-img {
+             height: unset;
+         }
+         .court-img img {
+             max-width: 140px;
+         }
+         .cell-img img {
+             width: 40px;
+         }
+         .clock-img img {
+             width: 100px;
+         }
+         .footer-icons {
+             margin-left: 1.5rem;
+         }
+         footer .footer-logo img {
+             width: 90px;
+         }
+         footer .footer-icons {
+             margin-left: 2rem;
+         }
+     }
+     /*========MEDIA QUERY FOR SMALL DEVICES (MOBILE DEVICES)========== */
+     
+     @media(max-width: 575px) {
+         html {
+             font-size: 11px;
+         }
+         .navbar {
+             padding: .8rem 1rem;
+         }
+         .navbar .navbar-brand img {
+             width: 100px;
+         }
+         .navbar .navbar-nav .nav-item .nav-link,
+         .navbar .nav-contact .nav-contact-info a {
+             font-family: gentona-medium;
+             font-size: 1.4rem;
+         }
+         .navbar .navbar-nav .nav-item {
+             margin-top: .6rem;
+             margin-right: 0;
+         }
+         .navbar .nav-contact {
+             justify-content: center;
+             margin-right: unset;
+             margin-top: 10px;
+         }
+         .hero-section-img {
+             height: unset;
+         }
+         .description-img {
+             display: none;
+         }
+         .description-content {
+             padding: 0 1.25rem;
+         }
+         .cell-img img {
+             width: 40px;
+         }
+         .clock-img img {
+             width: 100px;
+         }
+         .court-img {
+             border-left: none;
+             border-top: .3125rem solid #fff;
+         }
+         .clock-left-section {
+             padding: 0 30px;
+         }
+         .clock-section-content {
+             padding: 0 16px;
+         }
+         footer .footer-icons {
+             margin-top: 1.5rem;
+         }
+         footer .footer-icons a {
+             margin-right: 1rem;
+         }
+         footer .footer-content {
+             margin-top: 2.375rem;
+         }
+     }
+     
+     @media(max-width: 360px) {
+         .cell-img img {
+             width: 30px;
+         }
+         .clock-img img {
+             width: 80px;
+         }
+     }
