@@ -486,7 +486,7 @@
          }
      }
      
-     @media(max-width: 360px) {
+     @media(max-width: 355px) {
          .cell-img img {
              width: 30px;
          }

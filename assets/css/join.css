@@ -1,0 +1,639 @@
+     /*=========IMPORTING FONTS========== */
+     
+     @font-face {
+         font-family: gentona-bold;
+         src: url("/assets/fonts/Gentona\ Bold.otf");
+     }
+     
+     @font-face {
+         font-family: gentona-medium;
+         src: url("/assets/fonts/Gentona\ Medium.otf");
+     }
+     
+     @font-face {
+         font-family: gentona-book;
+         src: url("/assets/fonts/Gentona\ Book.otf");
+     }
+     /*============GENERAL============= */
+     
+     h1,
+     h2,
+     h3,
+     p {
+         margin: 0;
+         text-transform: capitalize;
+     }
+     
+     ul {
+         margin: 0;
+         list-style: none;
+     }
+     
+     a {
+         text-transform: capitalize;
+         text-decoration: none;
+     }
+     /*============BASE============= */
+     
+     html {
+         font-size: 16px;
+     }
+     
+     * {
+         margin: 0;
+         padding: 0;
+         box-sizing: border-box;
+     }
+     /*=======NAVBAR STYLING STARTS======== */
+     
+     .navbar {
+         padding: .8rem 4rem;
+         background-color: rgba(0, 0, 0, .35);
+         backdrop-filter: blur(.625rem);
+         border-bottom: .125rem solid #fff;
+         z-index: 1000;
+     }
+     
+     .navbar .navbar-brand img {
+         width: 140px;
+     }
+     
+     .navbar .navbar-nav .nav-item {
+         margin-right: 1rem;
+     }
+     
+     .navbar .navbar-nav .nav-item:last-child {
+         margin-right: 0;
+     }
+     
+     .navbar .navbar-nav .nav-item .nav-link {
+         font: 1.02rem gentona-bold;
+     }
+     
+     .navbar .nav-contact {
+         display: flex;
+         align-items: center;
+     }
+     
+     .navbar .nav-contact .icon-border {
+         display: inline-block;
+         width: 3.375rem;
+         height: 3.375rem;
+         border: 2px solid #fff;
+         border-radius: 50%;
+         margin-right: .625rem;
+         cursor: pointer;
+         box-sizing: content-box;
+         padding: .1875rem;
+     }
+     
+     .navbar .nav-contact .fas {
+         width: 100%;
+         height: 100%;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         font-size: 1rem;
+         color: #fff;
+         background-color: #ED2024;
+         border-radius: 50%;
+     }
+     
+     .navbar .nav-contact .nav-contact-info a {
+         display: block;
+         font: 1.125rem gentona-medium;
+     }
+     
+     .navbar .navbar-toggler {
+         font-size: 2.6rem;
+         color: #fff;
+         border: none;
+     }
+     
+     .navbar .navbar-toggler:active,
+     .navbar .navbar-toggler:focus {
+         box-shadow: none;
+     }
+     /*=======NAVBAR STYLING ENDS======== */
+     /*=======HERO SECTION STYLING STARTS======== */
+     
+     .hero-section {
+         position: relative;
+     }
+     
+     .hero-section-img {
+         height: 75vh;
+     }
+     
+     .hero-section-img::after {
+         content: '';
+         width: 100%;
+         height: 100%;
+         position: absolute;
+         top: 0;
+         left: 0;
+         background-color: rgba(255, 255, 255, .45);
+     }
+     
+     .hero-section-img img {
+         width: 100%;
+         height: 100%;
+     }
+     
+     .hero-section-title {
+         position: absolute;
+         left: 0;
+         bottom: 0;
+         z-index: 10;
+         padding: 0 0 2rem 5rem;
+     }
+     
+     .hero-section-title h1 span,
+     .our-solutions-title h1 span {
+         font: 3.5rem gentona-bold;
+         position: relative;
+         padding-bottom: .375rem;
+     }
+     
+     .hero-section-title h1 span::after,
+     .our-values-title h1 span::after,
+     .our-solutions-title h1 span::after {
+         content: '';
+         display: inline-block;
+         width: 70%;
+         height: .21875rem;
+         position: absolute;
+         bottom: 0;
+         left: 0;
+         border-radius: .1rem;
+         background-color: #ED2024;
+     }
+     /*=======HERO SECTION STYLING ENDS======== */
+     /*=======LIFE SECTION STYLING STARTS======== */
+     
+     .life {
+         margin-top: 2.4rem;
+     }
+     
+     .nav-pills .nav-link {
+         font: 1.875rem gentona-book;
+         color: #000!important;
+         line-height: 1.5rem;
+         transition: 0.5s ease;
+     }
+     
+     .nav-pills .nav-link.active {
+         font-family: gentona-bold;
+         position: relative;
+         background-color: transparent;
+     }
+     
+     .nav-pills .nav-link.active::after {
+         content: '';
+         display: inline-block;
+         width: 100%;
+         height: .1875rem;
+         position: absolute;
+         top: 100%;
+         left: 0;
+         background: #F87375;
+     }
+     
+     .our-values {
+         margin-top: 4.3rem;
+     }
+     
+     .our-values-title h1 span {
+         font: 2.125rem gentona-bold;
+         position: relative;
+         padding-bottom: .375rem;
+     }
+     
+     .values-card {
+         position: relative;
+     }
+     
+     .values-card-img img {
+         width: 100%;
+         height: 100%;
+     }
+     
+     .value-card-overlay {
+         width: 100%;
+         height: 100%;
+         display: flex;
+         flex-direction: column;
+         justify-content: flex-end;
+         position: absolute;
+         top: 0;
+         left: 0;
+         background-color: rgba(0, 0, 0, .4);
+         color: #fff;
+         padding: 0 1.25rem 1.25rem 1.25rem;
+     }
+     
+     .value-card-icon {
+         width: 3.8rem;
+         height: 3.8rem;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         backdrop-filter: blur(3px);
+         background-color: rgba(255, 255, 255, 0.4);
+         border-radius: 50%;
+     }
+     
+     .overlay-content h1 {
+         font: 1.8rem gentona-bold;
+         margin: .5rem 0;
+     }
+     
+     .overlay-content p {
+         font: 1.2rem gentona-book;
+     }
+     
+     .our-solutions-wrapper {
+         display: none;
+         margin-top: 3.7rem;
+         padding: 0 2.5rem;
+     }
+     
+     .our-solutions-title h1 span {
+         font-size: 2rem
+     }
+     
+     .description-wrapper {
+         margin-top: 6.25rem;
+     }
+     
+     .description h1 {
+         font: 5.5rem gentona-bold;
+     }
+     
+     .description p {
+         font: 1.5875rem gentona-book;
+         text-transform: unset;
+     }
+     
+     .clip-img-content-wrapper {
+         box-shadow: 0 0 7px rgba(0, 0, 0, 0.2);
+     }
+     
+     .clip-img-wrapper {
+         margin-top: 6.25rem;
+     }
+     
+     .clip-img-wrapper .clip-img-content-wrapper:not(.first) {
+         margin-top: 3.125rem;
+     }
+     
+     .clip-img {
+         height: 100%;
+     }
+     
+     .clip-img img {
+         width: 100%;
+         height: 100%;
+     }
+     
+     .clip-img-content {
+         display: flex;
+         flex-direction: column;
+         justify-content: center;
+         height: 100%;
+         text-align: right;
+     }
+     
+     .clip-img-content.right {
+         padding-right: 1.8rem
+     }
+     
+     .clip-img-content.left {
+         padding-left: 1.8rem
+     }
+     
+     .clip-img .rotated-img {
+         transform: scaleX(-1);
+     }
+     
+     .clip-img-content h1:nth-child(1) {
+         font: 2.3rem gentona-bold;
+     }
+     
+     .clip-img-content h1:nth-child(1) span {
+         color: #ED2024;
+     }
+     
+     .clip-img-content h1:nth-child(2) {
+         font: 1.9rem gentona-bold;
+     }
+     
+     .clip-img-content p {
+         font: 1.45rem gentona-book;
+         margin-top: .625rem;
+     }
+     /*=======LIFE SECTION STYLING ENDS======== */
+     /*=======CAROUSEL STYLING STARTS======== */
+     
+     .battery-carousel {
+         display: none;
+         padding: 0 30px;
+     }
+     
+     .carousel-wrapper {
+         display: flex;
+         align-items: center;
+         margin-top: 40px;
+     }
+     
+     .carousel-prev-btn button,
+     .carousel-next-btn button {
+         padding: 0 6px;
+         border: none;
+         background: transparent;
+     }
+     
+     .carousel-next-btn i,
+     .carousel-prev-btn i {
+         width: 2.8rem;
+         height: 2.8rem;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         font-size: 1.4rem;
+         border-radius: 50%;
+         background-color: #fff;
+         box-shadow: 0 0 2px rgba(0, 0, 0, .3);
+     }
+     
+     .carousel-next-btn i {
+         margin-right: -30px;
+     }
+     
+     .carousel-prev-btn i {
+         margin-left: -30px;
+     }
+     
+     .news-card {
+         border: 1px solid #CBCECF;
+     }
+     
+     .news-card .news-card-content {
+         padding: 1.25rem 1.25rem 0.8rem 1.25rem;
+     }
+     
+     .news-card .news-card-content h2 {
+         font: 1.6rem gentona-medium;
+         color: #CBCDCF;
+         text-transform: capitalize;
+     }
+     
+     .news-card .news-card-content h2:nth-child(2) {
+         margin: 1.2rem 0;
+         color: #000;
+     }
+     
+     .news-card .news-card-content p {
+         font: 1.5rem gentona-book;
+         text-transform: capitalize;
+     }
+     
+     .news-card .news-card-content .arrow {
+         text-align: right;
+     }
+     
+     .news-card .news-card-content .arrow i {
+         font-size: 1.125rem;
+         transition: all 0.3s ease;
+         color: #CBCDCF;
+     }
+     
+     .news-card:hover .arrow i {
+         color: #ED2024;
+     }
+     /*=======CAROUSEL STYLING ENDS======== */
+     /*=======FOOTER SECTION STYLING STARTS======== */
+     
+     footer {
+         margin-top: 6.25rem;
+         background-image: linear-gradient(to right, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("/assets/images/footer.webp");
+         background-size: cover;
+         background-position: center;
+         padding: 5rem 2.5rem 5rem 2.5rem;
+     }
+     
+     .footer-logo img {
+         width: 110px;
+     }
+     
+     footer .footer-icons a {
+         margin-right: 1.5rem;
+         color: #000;
+         text-decoration: none;
+     }
+     
+     footer .footer-icons a:nth-child(4) {
+         margin-right: 0;
+     }
+     
+     footer .footer-icons i {
+         width: 2.5rem;
+         height: 2.5rem;
+         font-size: 1.25rem;
+         line-height: 2.625rem;
+         background-color: #fff;
+         border-radius: 50%;
+         text-align: center;
+         cursor: pointer;
+     }
+     
+     footer .footer-content {
+         margin-top: 3.375rem;
+     }
+     
+     footer ul li {
+         list-style: none;
+         padding: 0;
+     }
+     
+     footer ul li a {
+         text-decoration: none;
+     }
+     
+     footer .footer-contact {
+         padding: 0;
+     }
+     
+     footer .footer-contact li,
+     footer .footer-contact li a {
+         color: #fff;
+         font: 1.2rem gentona-book;
+     }
+     
+     footer .footer-contact-info li {
+         line-height: 1.25rem;
+     }
+     
+     footer .footer-contact li:nth-child(2) a {
+         color: #ED2024;
+     }
+     
+     footer .footer-links li:nth-child(2) {
+         margin: .5rem 0;
+     }
+     
+     footer .footer-links li a,
+     footer .footer-mailbox li:nth-child(1) {
+         font: 1.2rem gentona-bold;
+         color: #fff;
+     }
+     
+     footer .footer-mailbox li:nth-child(2) {
+         display: flex;
+     }
+     
+     footer .footer-mailbox li:nth-child(2) button[type="submit"] {
+         border: none;
+         border-radius: 0 .25rem .25rem 0;
+         overflow: hidden;
+     }
+     
+     footer .footer-mailbox li:nth-child(2) input[type="email"] {
+         border: none;
+         outline: none;
+         border-radius: .25rem 0 0 .25rem;
+         height: 2.8125rem;
+         padding: 0 1rem;
+     }
+     
+     footer .footer-mailbox li:nth-child(2) i {
+         color: #fff;
+         width: 3.125rem;
+         height: 2.8125rem;
+         background-color: #F87375;
+         line-height: 2.8125rem;
+         text-align: center;
+         cursor: pointer;
+     }
+     /*=======FOOTER SECTION STYLING ENDS======== */
+     /*=========MEDIA QUERY FOR TABLET IPADS PROTRAT MODE==========*/
+     
+     @media(min-width: 768px) and (max-width: 1024px) {
+         html {
+             font-size: 13px;
+         }
+         .navbar {
+             padding: .8rem 1rem;
+         }
+         .navbar .navbar-brand img {
+             width: 130px;
+         }
+         .navbar .navbar-nav .nav-item {
+             margin-right: 0.3rem;
+         }
+         .hero-section-img {
+             height: unset;
+         }
+         .footer-icons {
+             margin-left: 1.5rem;
+         }
+     }
+     /*=========MEDIA QUERY FOR SMALL DEVICES LANDSCAPE MODE==========*/
+     
+     @media(min-width: 576px) and (max-width: 767px) {
+         html {
+             font-size: 9.5px;
+         }
+         .navbar {
+             padding: .8rem 1rem;
+         }
+         .navbar .navbar-brand img {
+             width: 110px;
+         }
+         .hero-section-img {
+             height: unset;
+         }
+         .value-card-icon img {
+             width: 20px;
+         }
+         .description .first-img {
+             width: 36px;
+         }
+         .description .second-img {
+             width: 98px;
+         }
+         .description .third-img {
+             width: 70px;
+         }
+         .footer-icons {
+             margin-left: 1.5rem;
+         }
+         footer .footer-logo img {
+             width: 90px;
+         }
+         footer .footer-icons {
+             margin-left: 2rem;
+         }
+     }
+     /*========MEDIA QUERY FOR SMALL DEVICES (MOBILE DEVICES)========== */
+     
+     @media(max-width: 575px) {
+         html {
+             font-size: 11px;
+         }
+         .navbar {
+             padding: .8rem 1rem;
+         }
+         .navbar .navbar-brand img {
+             width: 100px;
+         }
+         .navbar .navbar-nav .nav-item .nav-link,
+         .navbar .nav-contact .nav-contact-info a {
+             font-family: gentona-medium;
+             font-size: 1.4rem;
+         }
+         .navbar .navbar-nav .nav-item {
+             margin-top: .6rem;
+             margin-right: 0;
+         }
+         .navbar .nav-contact {
+             justify-content: center;
+             margin-right: unset;
+             margin-top: 10px;
+         }
+         .hero-section-img {
+             height: unset;
+         }
+         .our-values,
+         .clip-img-wrapper {
+             display: none;
+         }
+         .our-solutions-wrapper,
+         .battery-carousel {
+             display: block;
+         }
+         .description .first-img {
+             width: 36px;
+         }
+         .description .second-img {
+             width: 98px;
+         }
+         .description .third-img {
+             width: 70px;
+         }
+         .description.middle {
+             margin: 20px 0;
+         }
+         .value-card-icon img {
+             width: 25 px;
+         }
+         footer .footer-icons {
+             margin-top: 1.5rem;
+         }
+         footer .footer-icons a {
+             margin-right: 1rem;
+         }
+         footer .footer-content {
+             margin-top: 2.375rem;
+         }
+     }

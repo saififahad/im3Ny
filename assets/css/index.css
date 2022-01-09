@@ -137,6 +137,7 @@
     }
     
     .home-content-container .home-content .home-page-btn {
+        display: inline-block;
         width: 18.875rem;
         height: 2.8125rem;
         font: 1.125rem gentona-bold;
@@ -144,7 +145,10 @@
         border: none;
         border-radius: .25rem;
         cursor: pointer;
+        text-decoration: none;
+        text-align: center;
         text-transform: capitalize;
+        line-height: 2.4rem;
     }
     
     .home-content-container .home-content .home-page-btn.btn-1 {
@@ -216,7 +220,8 @@
         margin-bottom: .625rem;
     }
     
-    .about-us .about-us-content button {
+    .about-us .about-us-content a {
+        display: block;
         width: 18.75rem;
         height: 3.125rem;
         font: 1.125rem gentona-book;
@@ -225,6 +230,9 @@
         border-radius: .25rem;
         background: transparent;
         text-transform: capitalize;
+        text-decoration: none;
+        line-height: 2.6rem;
+        text-align: center;
     }
     /* About Us section styling ends */
     /* Products section styling starts */
@@ -246,8 +254,9 @@
         margin: 50px 0;
     }
     
-    .products .products-btn button,
-    .solutions .solution-btn button {
+    .solutions .solution-btn a,
+    .products .products-btn a {
+        display: block;
         width: 100%;
         height: 3.125rem;
         font: 1.125rem gentona-bold;
@@ -257,6 +266,9 @@
         background-color: transparent;
         text-transform: capitalize;
         cursor: pointer;
+        text-decoration: none;
+        line-height: 2.6rem;
+        text-align: center;
     }
     
     .products .products-content {
@@ -358,7 +370,7 @@
         margin-top: 2.5rem;
     }
     
-    .solutions .solution-btn button {
+    .solutions .solution-btn a {
         font-family: gentona-medium;
     }
     /* our solution section styling ends */
@@ -642,6 +654,7 @@
             width: 19.875rem;
             height: 3.4rem;
             font: 1.5rem gentona-bold;
+            line-height: 3.01rem;
         }
         .homepage .overlay h3 {
             font-size: 2.875rem;
@@ -679,7 +692,7 @@
             width: 70px;
         }
         .products-content-2.middle {
-            margin: 30px 0;
+            margin: 38px 0;
         }
         .solutions {
             margin-bottom: 5rem;
