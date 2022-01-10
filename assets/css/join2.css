@@ -1,0 +1,419 @@
+ /*=========IMPORTING FONTS========== */
+ 
+ @font-face {
+     font-family: gentona-bold;
+     src: url("/assets/fonts/Gentona\ Bold.otf");
+ }
+ 
+ @font-face {
+     font-family: gentona-medium;
+     src: url("/assets/fonts/Gentona\ Medium.otf");
+ }
+ 
+ @font-face {
+     font-family: gentona-book;
+     src: url("/assets/fonts/Gentona\ Book.otf");
+ }
+ /*============GENERAL============= */
+ 
+ h1,
+ h2,
+ h3,
+ p {
+     margin: 0;
+     text-transform: capitalize;
+ }
+ 
+ ul {
+     margin: 0;
+     list-style: none;
+ }
+ 
+ a {
+     text-transform: capitalize;
+     text-decoration: none;
+ }
+ /*============BASE============= */
+ 
+ html {
+     font-size: 16px;
+ }
+ 
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+ /*=======NAVBAR STYLING STARTS======== */
+ 
+ .navbar {
+     padding: .8rem 4rem;
+     background-color: rgba(0, 0, 0, .35);
+     backdrop-filter: blur(.625rem);
+     border-bottom: .125rem solid #fff;
+     z-index: 1000;
+ }
+ 
+ .navbar .navbar-brand img {
+     width: 140px;
+ }
+ 
+ .navbar .navbar-nav .nav-item {
+     margin-right: 1rem;
+ }
+ 
+ .navbar .navbar-nav .nav-item:last-child {
+     margin-right: 0;
+ }
+ 
+ .navbar .navbar-nav .nav-item .nav-link {
+     font: 1.02rem gentona-bold;
+ }
+ 
+ .navbar .nav-contact {
+     display: flex;
+     align-items: center;
+ }
+ 
+ .navbar .nav-contact .icon-border {
+     display: inline-block;
+     width: 3.375rem;
+     height: 3.375rem;
+     border: 2px solid #fff;
+     border-radius: 50%;
+     margin-right: .625rem;
+     cursor: pointer;
+     box-sizing: content-box;
+     padding: .1875rem;
+ }
+ 
+ .navbar .nav-contact .fas {
+     width: 100%;
+     height: 100%;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     font-size: 1rem;
+     color: #fff;
+     background-color: #ED2024;
+     border-radius: 50%;
+ }
+ 
+ .navbar .nav-contact .nav-contact-info a {
+     display: block;
+     font: 1.125rem gentona-medium;
+ }
+ 
+ .navbar .navbar-toggler {
+     font-size: 2.6rem;
+     color: #fff;
+     border: none;
+ }
+ 
+ .navbar .navbar-toggler:active,
+ .navbar .navbar-toggler:focus {
+     box-shadow: none;
+ }
+ /*=======NAVBAR STYLING ENDS======== */
+ /*=======HERO SECTION STYLIING STARTS======== */
+ 
+ .financial-section-title {
+     margin-top: 9rem;
+     text-align: center;
+ }
+ 
+ .financial-section-title h1 {
+     font: 2.125rem gentona-bold;
+ }
+ 
+ .financial-section-title h1 span {
+     color: #ED2024;
+ }
+ /*=======HERO SECTION STYLIING ENDS======== */
+ /*=======JOB DETAILS SECTION STYLIING STARTS======== */
+ 
+ .job-details-section {
+     margin-top: 4.5rem;
+ }
+ 
+ .job-details-left-section h1 {
+     font: 2rem gentona-bold;
+ }
+ 
+ .job-details-left-section h1 span {
+     color: #ED2024;
+ }
+ 
+ .job-details-left-section p,
+ .job-info p {
+     font: 1.35rem gentona-book;
+     margin-top: .2rem;
+ }
+ 
+ .job-details-right-section a:nth-child(1) {
+     display: inline-block;
+     width: 4.375rem;
+     text-align: center;
+     border: .0938rem solid #ED2024;
+ }
+ 
+ .job-details-right-section a:nth-child(1) i {
+     font-size: 1.9rem;
+     color: #ED2024;
+ }
+ 
+ .job-details-right-section a:nth-child(2) {
+     display: inline-block;
+     font: 1.4375rem gentona-book;
+     width: 8rem;
+     height: 2.2rem;
+     color: #fff;
+     text-align: center;
+     background-color: #ED2024;
+     line-height: 1.875rem;
+     margin-top: -80px;
+ }
+ 
+ .job-info p {
+     margin-top: 1.875rem;
+ }
+ 
+ .opputunity {
+     margin-top: 3rem;
+ }
+ 
+ .opputunity h1,
+ .responsibilities-wrapper h1,
+ .education h1,
+ .skills h1 {
+     font: 2rem gentona-bold;
+ }
+ 
+ .opputunity h1 span,
+ .responsibilities-wrapper h1 span,
+ .education h1 span,
+ .skills h1 span {
+     color: #ED2024;
+ }
+ 
+ .opputunity p,
+ .responsibilities-wrapper p,
+ .education p {
+     font: 1.35rem gentona-book;
+ }
+ 
+ .opputunity p:nth-child(2) {
+     margin-top: .825rem;
+ }
+ 
+ .opputunity p:nth-child(3),
+ .opputunity p:nth-child(4),
+ .opputunity p:nth-child(5),
+ .education p {
+     margin-top: 1.75rem;
+ }
+ 
+ .responsibilities-wrapper,
+ .education,
+ .skills {
+     margin-top: 4rem;
+ }
+ 
+ .responsibilites {
+     margin-top: 1.25rem;
+ }
+ 
+ .responsibilites ol,
+ .education ol,
+ .skills ol {
+     padding-left: 0;
+     list-style: inside decimal;
+ }
+ 
+ .responsibilites ol li,
+ .education ol li,
+ .skills ol li {
+     font: 1.35rem gentona-book;
+ }
+ /*=======JOB DETAILS SECTION STYLIING ENDS======== */
+ /*=======FOOTER SECTION STYLING STARTS======== */
+ 
+ footer {
+     margin-top: 6.25rem;
+     background-image: linear-gradient(to right, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("/assets/images/footer.webp");
+     background-size: cover;
+     background-position: center;
+     padding: 5rem 2.5rem 5rem 2.5rem;
+ }
+ 
+ .footer-logo img {
+     width: 110px;
+ }
+ 
+ footer .footer-icons a {
+     margin-right: 1.5rem;
+     color: #000;
+     text-decoration: none;
+ }
+ 
+ footer .footer-icons a:nth-child(4) {
+     margin-right: 0;
+ }
+ 
+ footer .footer-icons i {
+     width: 2.5rem;
+     height: 2.5rem;
+     font-size: 1.25rem;
+     line-height: 2.625rem;
+     background-color: #fff;
+     border-radius: 50%;
+     text-align: center;
+     cursor: pointer;
+ }
+ 
+ footer .footer-content {
+     margin-top: 3.375rem;
+ }
+ 
+ footer ul li {
+     list-style: none;
+     padding: 0;
+ }
+ 
+ footer ul li a {
+     text-decoration: none;
+ }
+ 
+ footer .footer-contact {
+     padding: 0;
+ }
+ 
+ footer .footer-contact li,
+ footer .footer-contact li a {
+     color: #fff;
+     font: 1.2rem gentona-book;
+ }
+ 
+ footer .footer-contact-info li {
+     line-height: 1.25rem;
+ }
+ 
+ footer .footer-contact li:nth-child(2) a {
+     color: #ED2024;
+ }
+ 
+ footer .footer-links li:nth-child(2) {
+     margin: .5rem 0;
+ }
+ 
+ footer .footer-links li a,
+ footer .footer-mailbox li:nth-child(1) {
+     font: 1.2rem gentona-bold;
+     color: #fff;
+ }
+ 
+ footer .footer-mailbox li:nth-child(2) {
+     display: flex;
+ }
+ 
+ footer .footer-mailbox li:nth-child(2) button[type="submit"] {
+     border: none;
+     border-radius: 0 .25rem .25rem 0;
+     overflow: hidden;
+ }
+ 
+ footer .footer-mailbox li:nth-child(2) input[type="email"] {
+     border: none;
+     outline: none;
+     border-radius: .25rem 0 0 .25rem;
+     height: 2.8125rem;
+     padding: 0 1rem;
+ }
+ 
+ footer .footer-mailbox li:nth-child(2) i {
+     color: #fff;
+     width: 3.125rem;
+     height: 2.8125rem;
+     background-color: #F87375;
+     line-height: 2.8125rem;
+     text-align: center;
+     cursor: pointer;
+ }
+ /*=======FOOTER SECTION STYLING ENDS======== */
+ /*=========MEDIA QUERY FOR TABLET IPADS PROTRAT MODE==========*/
+ 
+ @media(min-width: 768px) and (max-width: 1024px) {
+     html {
+         font-size: 13px;
+     }
+     .navbar {
+         padding: .8rem 1rem;
+     }
+     .navbar .navbar-brand img {
+         width: 130px;
+     }
+     .navbar .navbar-nav .nav-item {
+         margin-right: 0.3rem;
+     }
+     .footer-icons {
+         margin-left: 1.5rem;
+     }
+ }
+ /*=========MEDIA QUERY FOR SMALL DEVICES LANDSCAPE MODE==========*/
+ 
+ @media(min-width: 576px) and (max-width: 767px) {
+     html {
+         font-size: 10px;
+     }
+     .navbar {
+         padding: .8rem 1rem;
+     }
+     .navbar .navbar-brand img {
+         width: 110px;
+     }
+     .footer-icons {
+         margin-left: 1.5rem;
+     }
+     footer .footer-logo img {
+         width: 90px;
+     }
+     footer .footer-icons {
+         margin-left: 2rem;
+     }
+ }
+ /*========MEDIA QUERY FOR SMALL DEVICES (MOBILE DEVICES)========== */
+ 
+ @media(max-width: 575px) {
+     html {
+         font-size: 11px;
+     }
+     .navbar {
+         padding: .8rem 1rem;
+     }
+     .navbar .navbar-brand img {
+         width: 100px;
+     }
+     .navbar .navbar-nav .nav-item .nav-link,
+     .navbar .nav-contact .nav-contact-info a {
+         font-family: gentona-medium;
+         font-size: 1.4rem;
+     }
+     .navbar .navbar-nav .nav-item {
+         margin-top: .6rem;
+         margin-right: 0;
+     }
+     .navbar .nav-contact {
+         justify-content: center;
+         margin-right: unset;
+         margin-top: 10px;
+     }
+     footer .footer-icons {
+         margin-top: 1.5rem;
+     }
+     footer .footer-icons a {
+         margin-right: 1rem;
+     }
+     footer .footer-content {
+         margin-top: 2.375rem;
+     }
+ }

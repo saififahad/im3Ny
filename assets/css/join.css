@@ -412,6 +412,30 @@
          color: #ED2024;
      }
      /*=======CAROUSEL STYLING ENDS======== */
+     /*=======VACANCY SECTION STYLING STARTS======== */
+     
+     .vacancy-section {
+         margin-top: 4.5rem;
+     }
+     
+     .vancancy-title p {
+         font: 1.6rem gentona-book;
+     }
+     
+     .apply-btn a {
+         display: inline-block;
+         width: 6.5rem;
+         height: 2.3rem;
+         font: 1.5rem gentona-book;
+         color: #fff;
+         background-color: #ED2024;
+         line-height: 2.0625rem;
+     }
+     
+     .vacancy-row:not(.vacancy-row.first) {
+         margin-top: 2.25rem;
+     }
+     /*=======VACANCY SECTION STYLING ENDS======== */
      /*=======FOOTER SECTION STYLING STARTS======== */
      
      footer {
