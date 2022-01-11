@@ -107,35 +107,6 @@
             box-shadow: none;
         }
         
-        j .products-carousel {
-            margin-top: 5rem;
-        }
-        
-        .products-content .content h1 {
-            padding-bottom: .9375rem;
-        }
-        
-        .products-content .content h1 span,
-        .our-products .title h1 span,
-        .products .title h1 span {
-            font: 2.5rem gentona-bold;
-            padding-bottom: .5rem;
-            text-transform: capitalize;
-            position: relative;
-        }
-        
-        .products-content .content h1 span::after,
-        .products .title h1 span::after {
-            content: '';
-            display: inline-block;
-            background: #ED2024;
-            width: 35%;
-            height: .25rem;
-            position: absolute;
-            bottom: 0;
-            left: 0;
-        }
-        
         .products-content .content {
             width: 100%;
             position: absolute;
@@ -146,6 +117,30 @@
         
         .products-content .content img {
             margin-bottom: -3rem!important;
+        }
+        
+        .products-carousel {
+            margin-top: 5rem;
+        }
+        
+        .products-content h1,
+        .products .title h2 {
+            font: 2.5rem gentona-bold;
+            padding-bottom: .5rem;
+            text-transform: capitalize;
+            position: relative;
+        }
+        
+        .products-content .content h1::after,
+        .products .title h2::after {
+            content: '';
+            display: inline-block;
+            background: #ED2024;
+            width: 7rem;
+            height: .25rem;
+            position: absolute;
+            bottom: 0;
+            left: 0;
         }
         
         .nav-pills {
@@ -217,8 +212,7 @@
             font: 1.5rem gentona-book;
             margin: 0;
         }
-        
-        .caraousel-prev-btn button,
+        /* .caraousel-prev-btn button,
         .carousel-next-btn button {
             padding: 0 8px;
             border: none;
@@ -236,10 +230,45 @@
             box-shadow: 0 0 .2rem rgba(0, 0, 0, 0.4);
             background: #fff;
             border-radius: 50%;
+        } */
+        
+        .carousel-buttons {
+            display: none;
+            justify-content: center;
+            align-items: center;
+            margin-top: 10px;
+        }
+        
+        .carousel-buttons .caraousel-prev-btn {
+            margin-right: 2rem;
+        }
+        
+        .carousel-buttons .caraousel-next-btn {
+            margin-left: 2rem;
+        }
+        
+        .caraousel-prev-btn button,
+        .carousel-next-btn button {
+            border: none;
+            background: transparent;
+        }
+        
+        .caraousel-prev-btn button i,
+        .carousel-next-btn button i {
+            width: 3rem;
+            height: 3rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.25rem;
+            box-shadow: 0 0 .3rem rgba(0, 0, 0, 0.4);
+            background: #fff;
+            border-radius: 50%;
         }
         
         .carousel-indicators {
             bottom: -2.75rem;
+            display: none;
         }
         
         .carousel-indicators [data-bs-target] {
@@ -324,15 +353,8 @@
             color: #fff;
         }
         
-        .product-middle-content h1 {
+        .product-middle-content h2 {
             font: 6.25rem gentona-bold;
-        }
-        
-        .product-middle-content span {
-            display: inline-block;
-            width: 4.375rem;
-            height: 2.8125rem;
-            background-color: #fff;
         }
         
         .product-middle-content p {
@@ -599,13 +621,13 @@
             .carousel-img {
                 margin-bottom: 2rem;
             }
-            .caraousel-prev-btn button,
-            .carousel-next-btn button {
-                margin-top: 100px;
-            }
             .carousel-wrapper {
+                display: block;
                 padding: 0 2rem;
                 align-items: unset;
+            }
+            .carousel-buttons {
+                display: flex;
             }
             .product-middle-content {
                 padding: 0 5rem;

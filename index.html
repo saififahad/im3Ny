@@ -47,7 +47,11 @@
                             </li>
                         </ul>
                         <div class="nav-contact">
-                            <a href="tel:607 445 1545" class="icon-border"><i class="fas fa-phone-alt"></i></a>
+                            <a href="tel:607 445 1545" class="icon-border">
+                                <div class="phone-icon-bg">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                            </a>
                             <div class="nav-contact-info">
                                 <a href="tel:607 445 1545" class="text-decoration-none text-white">+91 607 445 1545</a>
                                 <a href="mailto:info@imperium3.com" class="text-decoration-none text-white">info@imperium3.com</a>
@@ -60,7 +64,7 @@
             <div class="home-content-container">
                 <div class="container">
                     <div class="row">
-                        <div class="col-12 p-0">
+                        <div class="col-12">
                             <div class="home-content px-4 px-sm-0">
                                 <h1 class="text-white">Powering the Worlds Transition to <br>Clean Energy Now and For Many Lifecycles.|</h1>
                                 <p>Built in America, for the World</p>
@@ -83,7 +87,7 @@
                     <div class="row">
                         <div class="col-sm-4 col-md-4 col-lg-4">
                             <div class="title">
-                                <h2><span>About Us</span></h2>
+                                <h2>About Us</h2>
                             </div>
                         </div>
                         <div class="col-sm-8 col-md-8 col-lg-8">
@@ -102,54 +106,46 @@
             <!-- Our products sections starts -->
             <div class="products">
                 <div class="container">
-                    <div class="row">
-                        <div class="col-12">
-                            <div class="title">
-                                <h2><span>Our Products</span></h2>
-                            </div>
-                        </div>
+                    <div class="title">
+                        <h2>Our Products</h2>
                     </div>
-                    <div class="row">
+                    <div class="row justify-content-center align-items-center">
                         <div class="col-sm-4 col-md-4 col-lg-4">
                             <div class="product-img text-center">
-                                <img src="assets/images/our_products.webp " class="img-fluid " alt="lithium_batteries">
+                                <img src="assets/images/our_products.webp" class="img-fluid " alt="lithium_batteries">
                             </div>
                         </div>
-                        <div class="col-sm-8 col-md-8 col-lg-8 d-flex justify-content-center align-items-center flex-column p-0 ">
-                            <div class="products-content ">
+                        <div class="col-sm-8">
+                            <div class="products-content">
                                 <h3>World class innovation. The highest performance and commercially competitive lithium ion batteries.</h3>
                                 <p>Patented composition of matter technologies. Unparalleled expertise. Imperium3 New York holds the exclusive rights to patented composition of matter technologies capable of delivering the lightest, most efficient, and longest
                                     life cycle lithium ion battery in the world.</p>
                             </div>
                         </div>
                     </div>
-                    <div class="row">
-                        <div class="col-12 p-0">
-                            <div class="products-btn">
-                                <a href="products.html">view all</a>
-                            </div>
-                        </div>
+                    <div class="products-btn">
+                        <a href="products.html">view all</a>
                     </div>
                     <div class="products-content-wrapper">
                         <div class="row">
-                            <div class="col-sm-4 col-md-4 col-lg-4 ">
+                            <div class="col-sm-4 col-md-4 col-lg-4">
                                 <div class="products-content-2 text-center">
                                     <img src="/assets/images/lightining-strike-icon.webp" class="first-img" alt="lightning-strike">
-                                    <h1>1200+</h1>
+                                    <h2>1200+</h2>
                                     <p>MWh/yr</p>
                                 </div>
                             </div>
-                            <div class="col-sm-4 col-md-4 col-lg-4 ">
+                            <div class="col-sm-4 col-md-4 col-lg-4">
                                 <div class="products-content-2 text-center middle">
                                     <img src="/assets/images/cloud.webp" class="second-img" alt="Co2-Clouds">
-                                    <h1>60 kg</h1>
+                                    <h2>60 kg</h2>
                                     <p>CO2/kWh</p>
                                 </div>
                             </div>
-                            <div class="col-sm-4 col-md-4 col-lg-4 ">
+                            <div class="col-sm-4 col-md-4 col-lg-4">
                                 <div class="products-content-2 text-center">
                                     <img src="/assets/images/recycle-icon.webp" class="third-img" alt="recycle-icon">
-                                    <h1>99%</h1>
+                                    <h2>99%</h2>
                                     <p>recyclable components</p>
                                 </div>
                             </div>
@@ -162,14 +158,10 @@
             <div class="solutions">
                 <!-- Bootstrap carousel starts-->
                 <div class="title d-block d-sm-none mb-5 mb-sm-0">
-                    <h2><span>Our Solutions</span></h2>
+                    <h2>Our Solutions</h2>
                 </div>
                 <div class="carosuel-wrapper">
-                    <div class="caraousel-prev-btn">
-                        <button type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
-                        <span aria-hidden="true"><i class="fas fa-chevron-left"></i></i></span>
-                      </button>
-                    </div>
+
                     <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
                         <div class="carousel-inner">
                             <div class="carousel-item active">
@@ -189,58 +181,61 @@
                             </div>
                         </div>
                     </div>
-                    <div class="carousel-next-btn">
-                        <button type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+                    <div class="carousel-buttons">
+                        <div class="caraousel-prev-btn">
+                            <button type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+                            <span aria-hidden="true"><i class="fas fa-chevron-left"></i></i></span>
+                          </button>
+                        </div>
+                        <div class="carousel-next-btn">
+                            <button type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
                             <span aria-hidden="true"><i class="fas fa-chevron-right"></i></span>
                         </button>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col-12 ">
-                        <div class="solution-btn d-block d-sm-none">
-                            <a href="#">more details</a>
                         </div>
                     </div>
+                </div>
+                <div class="solution-btn d-block d-sm-none">
+                    <a href="#">more details</a>
                 </div>
                 <!-- Bootstrap carousel ends-->
                 <div class="solutions-wrapper">
                     <div class="container">
                         <div class="row">
-                            <div class="col-sm-4 col-md-4 col-lg-4 ">
-                                <div class="title ">
-                                    <h2><span>Our Solutions</span></h2>
+                            <div class="col-sm-4 col-md-4 col-lg-4">
+                                <div class="title">
+                                    <h2>Our Solutions</h2>
                                 </div>
                             </div>
-                            <div class="col-sm-4 col-md-4 col-lg-4 ">
-                                <div class="solutions-card ">
-                                    <img src="assets/images/our_solutions_card-1.webp " class="img-fluid " alt="cars_fuiling ">
-                                    <div class="solutions-card-overlay ">
-                                        <div class="solutions-card-icon ">
-                                            <img src="assets/images/wheel.webp " alt="wheel_icon ">
+                            <div class="col-sm-4 col-md-4 col-lg-4">
+                                <div class="solutions-card">
+                                    <img src="assets/images/our_solutions_card-1.webp" class="img-fluid" alt="cars_fuiling">
+                                    <div class="solutions-card-overlay">
+                                        <div class="solutions-card-icon">
+                                            <img src="assets/images/wheel.webp" alt="wheel_icon">
                                         </div>
                                         <h3>automotive</h3>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-sm-4 col-md-4 col-lg-4 ">
+                            <div class="col-sm-4 col-md-4 col-lg-4">
                                 <div class="solutions-card ">
-                                    <img src="assets/images/our_solutions_card-2.webp " class="img-fluid " alt="windmill ">
-                                    <div class="solutions-card-overlay ">
-                                        <div class="solutions-card-icon ">
-                                            <img src="assets/images/panel.webp " alt="solar_panel_icon ">
+                                    <img src="assets/images/our_solutions_card-2.webp " class="img-fluid" alt="windmill">
+                                    <div class="solutions-card-overlay">
+                                        <div class="solutions-card-icon">
+                                            <img src="assets/images/panel.webp" alt="solar_panel_icon">
                                         </div>
                                         <h3>grid</h3>
                                     </div>
                                 </div>
                             </div>
                         </div>
-                        <div class="row mt-4 ">
-                            <div class="col-sm-4 col-md-4 col-lg-4 ">
+                        <div class="row mt-4">
+                            <div class="col-sm-4 col-md-4 col-lg-4">
                                 <div class="solutions-card ">
-                                    <img src="assets/images/our_solutions_card-3.webp " class="img-fluid " alt="welding ">
-                                    <div class="solutions-card-overlay ">
-                                        <div class="solutions-card-icon ">
-                                            <img src="assets/images/factory.webp " alt="factory_icon " class="icons_img ">
+                                    <img src="assets/images/our_solutions_card-3.webp" class="img-fluid" alt="welding">
+                                    <div class="solutions-card-overlay">
+                                        <div class="solutions-card-icon">
+                                            <img src="assets/images/factory.webp" alt="factory_icon " class="icons_img">
                                         </div>
                                         <h3>industrial</h3>
                                     </div>
@@ -249,15 +244,15 @@
                             <div class="col-sm-4 col-md-4 col-lg-4">
                                 <div class="solutions-card ">
                                     <img src="assets/images/our_solutions_card-4.webp" class="img-fluid" alt="battery">
-                                    <div class="solutions-card-overlay ">
-                                        <div class="solutions-card-icon ">
+                                    <div class="solutions-card-overlay">
+                                        <div class="solutions-card-icon">
                                             <img src="assets/images/electricy.webp" alt="battery_icon" class="icons_img">
                                         </div>
                                         <h3>portable</h3>
                                     </div>
                                 </div>
                             </div>
-                            <div class="col-sm-4 col-md-4 col-lg-4 ">
+                            <div class="col-sm-4 col-md-4 col-lg-4">
                                 <div class="solutions-card ">
                                     <img src="assets/images/our_solutions_card-5.webp" class="img-fluid" alt="bike_riding">
                                     <div class="solutions-card-overlay">
@@ -269,12 +264,8 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="row">
-                            <div class="col-12">
-                                <div class="solution-btn">
-                                    <a href="#">more details</a>
-                                </div>
-                            </div>
+                        <div class="solution-btn">
+                            <a href="#">more details</a>
                         </div>
                     </div>
                 </div>
@@ -284,7 +275,7 @@
             <div class="news">
                 <div class="container">
                     <div class="title text-center">
-                        <h2><span>latest news</span></h2>
+                        <h2>latest news</h2>
                     </div>
                     <div class="news-card-container">
                         <div class="row">
@@ -331,11 +322,6 @@
                     </div>
                     <!-- news cards carousel starts -->
                     <div class="news-cards-carousel">
-                        <div class="caraousel-prev-btn">
-                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
-                                <span aria-hidden="true"><i class="fas fa-chevron-left"></i></span>
-                              </button>
-                        </div>
                         <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
                             <div class="carousel-inner">
                                 <div class="carousel-item active">
@@ -397,10 +383,17 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="carousel-next-btn">
-                            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
-                                <span aria-hidden="true"><i class="fas fa-chevron-right"></i></span>
-                              </button>
+                        <div class="carousel-buttons">
+                            <div class="caraousel-prev-btn">
+                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                                    <span aria-hidden="true"><i class="fas fa-chevron-left"></i></span>
+                                  </button>
+                            </div>
+                            <div class="carousel-next-btn">
+                                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                                    <span aria-hidden="true"><i class="fas fa-chevron-right"></i></span>
+                                  </button>
+                            </div>
                         </div>
                     </div>
                     <!-- news cards carousel ends -->
@@ -424,53 +417,51 @@
                     </div>
                 </div>
                 <div class="footer-content">
-                    <div class="container">
-                        <div class="row">
-                            <div class="col-sm-3 p-0">
-                                <ul class="footer-contact">
-                                    <li>
-                                        Call us at
-                                    </li>
-                                    <li>
-                                        <a href="tel:607 445 1545">+1 607 445 1545</a>
-                                    </li>
-                                </ul>
-                                <ul class="footer-contact">
-                                    <li>
-                                        Write to us at
-                                    </li>
-                                    <li>
-                                        <a href="mailto:info@imperium3.com">info@imperium3.com</a>
-                                    </li>
-                                </ul>
-                            </div>
-                            <div class="col-sm-5 p-0">
-                                <div class="row">
-                                    <div class="col-6">
-                                        <ul class="footer-links p-0">
-                                            <li><a href="about.html">About Us</a></li>
-                                            <li><a href="products.html">Products</a></li>
-                                            <li><a href="media.html">Media</a></li>
-                                        </ul>
-                                    </div>
-                                    <div class="col-6 p-0">
-                                        <ul class="footer-links">
-                                            <li><a href="#">Careers</a></li>
-                                            <li><a href="contact.html">Contact Us</a></li>
-                                        </ul>
-                                    </div>
+                    <div class="row">
+                        <div class="col-sm-3">
+                            <ul class="footer-contact p-0">
+                                <li>
+                                    Call us at
+                                </li>
+                                <li>
+                                    <a href="tel:607 445 1545">+1 607 445 1545</a>
+                                </li>
+                            </ul>
+                            <ul class="footer-contact p-0">
+                                <li>
+                                    Write to us at
+                                </li>
+                                <li>
+                                    <a href="mailto:info@imperium3.com">info@imperium3.com</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-sm-5">
+                            <div class="row">
+                                <div class="col-6">
+                                    <ul class="footer-links p-0">
+                                        <li><a href="about.html">About Us</a></li>
+                                        <li><a href="products.html">Products</a></li>
+                                        <li><a href="media.html">Media</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-6">
+                                    <ul class="footer-links">
+                                        <li><a href="#">Careers</a></li>
+                                        <li><a href="contact.html">Contact Us</a></li>
+                                    </ul>
                                 </div>
                             </div>
-                            <div class="col-sm-4 p-0">
-                                <form action="https://formspree.io/f/xwkykdqw" method="POST" autocomplete="off">
-                                    <ul class="footer-mailbox p-0">
-                                        <li>Subscribe to our newsletter</li>
-                                        <li><input type="email" name="_replyto" placeholder="Enter Your Email">
-                                            <button type="submit"><i class="fas fa-chevron-right"></i></button>
-                                        </li>
-                                    </ul>
-                                </form>
-                            </div>
+                        </div>
+                        <div class="col-sm-4">
+                            <form action="https://formspree.io/f/xwkykdqw" method="POST" autocomplete="off">
+                                <ul class="footer-mailbox p-0">
+                                    <li>Subscribe to our newsletter</li>
+                                    <li><input type="email" name="_replyto" placeholder="Enter Your Email">
+                                        <button type="submit"><i class="fas fa-chevron-right"></i></button>
+                                    </li>
+                                </ul>
+                            </form>
                         </div>
                     </div>
                 </div>

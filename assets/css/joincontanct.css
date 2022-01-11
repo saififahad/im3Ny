@@ -149,7 +149,7 @@
      margin-top: 5rem;
  }
  
- .contact-form-wrapper .input-field input,
+ .contact-form-wrapper .input-field .input,
  .contact-form-wrapper .message-box textarea {
      width: 100%;
      padding: 0 1rem;
@@ -179,14 +179,6 @@
      margin-bottom: 2.86rem;
  }
  
- input[type=file]::file-selector-button {
-     visibility: hidden;
- }
- 
- input[type=file]::before {
-     content: 'Attach Resume';
- }
- 
  .input-checkbox input {
      appearance: none;
      --webkit-appearance: none;
@@ -213,6 +205,10 @@
      font-size: .75rem;
      color: #fff;
      display: none;
+ }
+ 
+ ::placeholder {
+     color: #a9a9a9;
  }
  
  .input-checkbox label {
@@ -246,6 +242,35 @@
      line-height: 1.85rem;
  }
  /*=======CONTACT FORM STYLING ENDS======= */
+ /* .file-input{
+
+ } */
+ 
+ .file-input label {
+     display: inline-block;
+     width: 100%;
+     height: 2.8125rem;
+     padding: .65rem 1rem 0 1rem;
+     border: .0625rem solid #454443;
+     border-radius: .3rem;
+     outline: none;
+     color: #a9a9a9;
+     position: relative;
+ }
+ 
+ .file-input input {
+     width: 100%;
+     opacity: 0;
+     position: absolute;
+     top: 0;
+     left: 0;
+     z-index: 100;
+     padding: .7rem 1rem 0 1rem;
+ }
+ 
+ ::file-selector-button {
+     display: none;
+ }
  /*=======FOOTER SECTION STYLING STARTS======= */
  
  footer {

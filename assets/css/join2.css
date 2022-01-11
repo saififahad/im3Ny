@@ -150,28 +150,35 @@
      margin-top: .2rem;
  }
  
- .job-details-right-section a:nth-child(1) {
+ .job-details-right-section {
+     display: flex;
+     align-items: center;
+     justify-content: center;
+ }
+ 
+ .job-details-right-section .linkedin-btn {
      display: inline-block;
      width: 4.375rem;
+     height: 2rem;
      text-align: center;
      border: .0938rem solid #ED2024;
  }
  
- .job-details-right-section a:nth-child(1) i {
-     font-size: 1.9rem;
+ .job-details-right-section .linkedin-btn i {
+     font-size: 1.8rem;
      color: #ED2024;
  }
  
- .job-details-right-section a:nth-child(2) {
+ .job-details-right-section .apply-btn {
      display: inline-block;
-     font: 1.4375rem gentona-book;
+     font: 1.2rem gentona-book;
      width: 8rem;
-     height: 2.2rem;
+     height: 2rem;
      color: #fff;
      text-align: center;
      background-color: #ED2024;
      line-height: 1.875rem;
-     margin-top: -80px;
+     margin-left: 1.25rem;
  }
  
  .job-info p {
