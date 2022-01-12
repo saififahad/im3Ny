@@ -148,24 +148,23 @@
          padding: 0 0 2rem 5rem;
      }
      
-     .hero-section-title h1 span,
-     .our-solutions-title h1 span {
+     .hero-section-title h1,
+     .our-solutions-title h2 {
          font: 3.5rem gentona-bold;
          position: relative;
          padding-bottom: .375rem;
      }
      
-     .hero-section-title h1 span::after,
-     .our-values-title h1 span::after,
-     .our-solutions-title h1 span::after {
+     .hero-section-title h1::after,
+     .our-values-title h2::after,
+     .our-solutions-title h2::after {
          content: '';
          display: inline-block;
-         width: 70%;
+         width: 8rem;
          height: .21875rem;
          position: absolute;
          bottom: 0;
          left: 0;
-         border-radius: .1rem;
          background-color: #ED2024;
      }
      /*=======HERO SECTION STYLING ENDS======== */
@@ -203,10 +202,14 @@
          margin-top: 4.3rem;
      }
      
-     .our-values-title h1 span {
+     .our-values-title h2 {
          font: 2.125rem gentona-bold;
          position: relative;
          padding-bottom: .375rem;
+     }
+     
+     .our-values-title h2::after {
+         width: 6.8rem;
      }
      
      .values-card {
@@ -243,7 +246,7 @@
          border-radius: 50%;
      }
      
-     .overlay-content h1 {
+     .overlay-content h2 {
          font: 1.8rem gentona-bold;
          margin: .5rem 0;
      }
@@ -258,7 +261,7 @@
          padding: 0 2.5rem;
      }
      
-     .our-solutions-title h1 span {
+     .our-solutions-title h2 {
          font-size: 2rem
      }
      
@@ -266,7 +269,7 @@
          margin-top: 6.25rem;
      }
      
-     .description h1 {
+     .description h2 {
          font: 5.5rem gentona-bold;
      }
      
@@ -316,15 +319,15 @@
          transform: scaleX(-1);
      }
      
-     .clip-img-content h1:nth-child(1) {
+     .clip-img-content h2:nth-child(1) {
          font: 2.3rem gentona-bold;
      }
      
-     .clip-img-content h1:nth-child(1) span {
+     .clip-img-content h2:nth-child(1) span {
          color: #ED2024;
      }
      
-     .clip-img-content h1:nth-child(2) {
+     .clip-img-content h2:nth-child(2) {
          font: 1.9rem gentona-bold;
      }
      
@@ -341,9 +344,22 @@
      }
      
      .carousel-wrapper {
-         display: flex;
-         align-items: center;
          margin-top: 40px;
+     }
+     
+     .carousel-buttons {
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         margin-top: 18px;
+     }
+     
+     .carousel-prev-btn {
+         margin-right: 1rem;
+     }
+     
+     .carousel-next-btn {
+         margin-left: 1rem;
      }
      
      .carousel-prev-btn button,
@@ -355,24 +371,23 @@
      
      .carousel-next-btn i,
      .carousel-prev-btn i {
-         width: 2.8rem;
-         height: 2.8rem;
+         width: 3rem;
+         height: 3rem;
          display: flex;
          justify-content: center;
          align-items: center;
-         font-size: 1.4rem;
+         font-size: 1.25rem;
+         box-shadow: 0 0 .3rem rgba(0, 0, 0, 0.4);
+         background: #fff;
          border-radius: 50%;
-         background-color: #fff;
-         box-shadow: 0 0 2px rgba(0, 0, 0, .3);
      }
-     
-     .carousel-next-btn i {
+     /* .carousel-next-btn i {
          margin-right: -30px;
      }
      
      .carousel-prev-btn i {
          margin-left: -30px;
-     }
+     } */
      
      .news-card {
          border: 1px solid #CBCECF;
@@ -636,6 +651,9 @@
          .battery-carousel {
              display: block;
          }
+         .value-card-icon img {
+             width: 29px;
+         }
          .description .first-img {
              width: 36px;
          }
@@ -647,9 +665,6 @@
          }
          .description.middle {
              margin: 20px 0;
-         }
-         .value-card-icon img {
-             width: 25 px;
          }
          footer .footer-icons {
              margin-top: 1.5rem;

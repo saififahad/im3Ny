@@ -147,16 +147,16 @@
          padding: 0 0 2rem 5rem;
      }
      
-     .hero-section-title h1 span {
+     .hero-section-title h1 {
          font: 3.5rem gentona-bold;
          position: relative;
          padding-bottom: .375rem;
      }
      
-     .hero-section-title h1 span::after {
+     .hero-section-title h1::after {
          content: '';
          display: inline-block;
-         width: 70%;
+         width: 11.5rem;
          height: .21875rem;
          position: absolute;
          bottom: 0;
@@ -171,7 +171,7 @@
          margin-top: 3.5rem;
      }
      
-     .description-content h1 {
+     .description-content h2 {
          font: 1.75rem gentona-bold;
      }
      
@@ -206,12 +206,12 @@
          height: auto;
      }
      
-     .court-img h1:nth-child(2) {
+     .court-img h2:nth-child(2) {
          font: 2.5rem gentona-bold;
          color: #fff;
      }
      
-     .court-img h1:nth-child(3) {
+     .court-img h2:nth-child(3) {
          font: 1.75rem gentona-bold;
          line-height: 1.75rem;
          color: #fff;
@@ -223,13 +223,13 @@
          margin-top: 4.375rem;
      }
      
-     .clock-img h1,
-     .cell-img h1 {
+     .clock-img h2,
+     .cell-img h2 {
          font: 3rem gentona-bold;
          text-transform: lowercase;
      }
      
-     .equal-sign h1 {
+     .equal-sign h2 {
          font: 9.375rem gentona-bold;
      }
      
@@ -246,7 +246,7 @@
      }
      
      .clock-section-content p {
-         font: 1.3rem gentona-book;
+         font: 1.375rem gentona-book;
      }
      /*=======CLOCK SECTION STYLING ENDS======== */
      /*========FOOTER STYLING STARTS========= */
@@ -371,7 +371,7 @@
          .hero-section-img {
              height: unset;
          }
-         .description-content h1 {
+         .description-content h2 {
              font: 1.5rem gentona-bold;
          }
          .description-content p {

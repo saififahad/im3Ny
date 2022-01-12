@@ -62,7 +62,7 @@
             </nav>
             <!-- header section ends -->
             <div class="landing-section-title">
-                <h1 class="m-0"><span>about us</span></h1>
+                <h1 class="m-0">about us</h1>
             </div>
         </div>
         <!-- about landing section ends -->
@@ -94,15 +94,10 @@
             <div class="our-team-section">
                 <div class="container">
                     <div class="our-team-title">
-                        <h1 class="m-0"><span>our team</span></h1>
+                        <h2 class="m-0">our team</h2>
                     </div>
                     <!-- our team carousel start -->
                     <div class="carosuel-wrapper">
-                        <div class="caraousel-prev-btn">
-                            <button type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
-                            <span aria-hidden="true"><i class="fas fa-chevron-left"></i></span>
-                          </button>
-                        </div>
                         <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel" data-touch="true">
                             <div class="carousel-inner">
                                 <div class="carousel-item active">
@@ -134,10 +129,17 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="carousel-next-btn">
-                            <button type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+                        <div class="carousel-buttons">
+                            <div class="carousel-prev-btn">
+                                <button type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+                                <span aria-hidden="true"><i class="fas fa-chevron-left"></i></span>
+                              </button>
+                            </div>
+                            <div class="carousel-next-btn">
+                                <button type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
                                 <span aria-hidden="true"><i class="fas fa-chevron-right"></i></span>
                             </button>
+                            </div>
                         </div>
                     </div>
                     <!-- our team carousel ends -->
@@ -196,7 +198,7 @@
         </div>
         <!-- Footer section starts -->
         <footer>
-            <div class="container ">
+            <div class="container">
                 <div class="row">
                     <div class="col-sm-2">
                         <a href="index.html" class="footer-logo"><img src="/assets/images/footer-logo.webp" alt="iM3NY-logo"></a>
@@ -210,53 +212,51 @@
                     </div>
                 </div>
                 <div class="footer-content">
-                    <div class="container">
-                        <div class="row">
-                            <div class="col-sm-3 col-md-3 col-lg-3 p-0">
-                                <ul class="footer-contact">
-                                    <li>
-                                        Call us at
-                                    </li>
-                                    <li>
-                                        <a href="tel:607 445 1545">+1 607 445 1545</a>
-                                    </li>
-                                </ul>
-                                <ul class="footer-contact">
-                                    <li>
-                                        Write to us at
-                                    </li>
-                                    <li>
-                                        <a href="mailto:info@imperium3.com">info@imperium3.com</a>
-                                    </li>
-                                </ul>
-                            </div>
-                            <div class="col-sm-5 col-md-5 col-lg-5 p-0">
-                                <div class="row">
-                                    <div class="col-6">
-                                        <ul class="footer-links p-0">
-                                            <li><a href="about.html">About Us</a></li>
-                                            <li><a href="products.html">Products</a></li>
-                                            <li><a href="media.html">Media</a></li>
-                                        </ul>
-                                    </div>
-                                    <div class="col-6 p-0">
-                                        <ul class="footer-links">
-                                            <li><a href="#">Careers</a></li>
-                                            <li><a href="contact.html">Contact Us</a></li>
-                                        </ul>
-                                    </div>
+                    <div class="row">
+                        <div class="col-sm-3">
+                            <ul class="footer-contact p-0">
+                                <li>
+                                    Call us at
+                                </li>
+                                <li>
+                                    <a href="tel:607 445 1545">+1 607 445 1545</a>
+                                </li>
+                            </ul>
+                            <ul class="footer-contact p-0">
+                                <li>
+                                    Write to us at
+                                </li>
+                                <li>
+                                    <a href="mailto:info@imperium3.com">info@imperium3.com</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-sm-5">
+                            <div class="row">
+                                <div class="col-6">
+                                    <ul class="footer-links p-0">
+                                        <li><a href="about.html">About Us</a></li>
+                                        <li><a href="products.html">Products</a></li>
+                                        <li><a href="media.html">Media</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-6">
+                                    <ul class="footer-links">
+                                        <li><a href="#">Careers</a></li>
+                                        <li><a href="contact.html">Contact Us</a></li>
+                                    </ul>
                                 </div>
                             </div>
-                            <div class="col-sm-4 col-md-4 col-lg-4 p-0">
-                                <form action="https://formspree.io/f/xwkykdqw" method="POST" autocomplete="off">
-                                    <ul class="footer-mailbox p-0">
-                                        <li>Subscribe to our newsletter</li>
-                                        <li><input type="email" name="_replyto" placeholder="Enter Your Email">
-                                            <button type="submit" class="p-0"><i class="fas fa-chevron-right"></i></button>
-                                        </li>
-                                    </ul>
-                                </form>
-                            </div>
+                        </div>
+                        <div class="col-sm-4">
+                            <form action="https://formspree.io/f/xwkykdqw" method="POST" autocomplete="off">
+                                <ul class="footer-mailbox p-0">
+                                    <li>Subscribe to our newsletter</li>
+                                    <li><input type="email" name="_replyto" placeholder="Enter Your Email">
+                                        <button type="submit" class="p-0"><i class="fas fa-chevron-right"></i></button>
+                                    </li>
+                                </ul>
+                            </form>
                         </div>
                     </div>
                 </div>

@@ -124,18 +124,15 @@
  
  .join-contact-title h1 {
      font: 2.2rem gentona-bold;
- }
- 
- .join-contact-title h1 span {
      position: relative;
      padding-bottom: .5rem;
  }
  
- .join-contact-title h1 span::after {
+ .join-contact-title h1::after {
      content: '';
      display: inline-block;
      background: #ED2024;
-     width: 50%;
+     width: 9rem;
      height: .25rem;
      position: absolute;
      left: 50%;

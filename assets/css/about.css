@@ -38,7 +38,7 @@
  }
  
  .navbar {
-     padding: 1rem 0;
+     padding: 0.8 0;
      background-color: rgba(0, 0, 0, 0.25);
      backdrop-filter: blur(.3rem);
      border-bottom: .125rem solid #fff;
@@ -119,19 +119,19 @@
      padding: 0 0 2rem 5rem;
  }
  
- .landing-section-title h1 span,
- .our-team-title h1 span {
+ .landing-section-title h1,
+ .our-team-title h2 {
      font: 3.125rem gentona-bold;
      text-transform: capitalize;
      position: relative;
      padding-bottom: .375rem;
  }
  
- .landing-section-title h1 span::after,
- .our-team-title h1 span::after {
+ .landing-section-title h1::after,
+ .our-team-title h2::after {
      content: '';
      display: inline-block;
-     width: 50%;
+     width: 6rem;
      height: .21875rem;
      position: absolute;
      bottom: 0;
@@ -188,8 +188,12 @@
      margin-top: 3rem;
  }
  
- .our-team-title h1 span {
+ .our-team-title h2 {
      font: 2.5rem gentona-bold;
+ }
+ 
+ .our-team-title h2::after {
+     width: 8rem;
  }
  
  .our-team-card {
@@ -267,22 +271,37 @@
      display: none;
  }
  
- .caraousel-prev-btn button,
+ .carousel-buttons {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     margin-top: 18px;
+ }
+ 
+ .carousel-prev-btn {
+     margin-right: 1rem;
+ }
+ 
+ .carousel-next-btn {
+     margin-left: 1rem;
+ }
+ 
+ .carousel-prev-btn button,
  .carousel-next-btn button {
-     padding: 0 8px;
+     padding: 0 6px;
      border: none;
      background: transparent;
  }
  
- .caraousel-prev-btn button i,
- .carousel-next-btn button i {
+ .carousel-next-btn i,
+ .carousel-prev-btn i {
      width: 3rem;
      height: 3rem;
      display: flex;
      justify-content: center;
      align-items: center;
-     font-size: 1.5rem;
-     box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+     font-size: 1.25rem;
+     box-shadow: 0 0 .3rem rgba(0, 0, 0, 0.4);
      background: #fff;
      border-radius: 50%;
  }
@@ -511,8 +530,7 @@
          display: none;
      }
      .carosuel-wrapper {
-         display: flex;
-         align-items: center;
+         display: block;
          margin-top: 4rem;
      }
      footer .footer-icons {

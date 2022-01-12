@@ -118,7 +118,7 @@
      padding: 0 0 1.3rem 6rem;
  }
  
- .landing-section-title h1 span {
+ .landing-section-title h1 {
      font: 3.125rem gentona-bold;
      color: #000;
      text-transform: capitalize;
@@ -126,10 +126,10 @@
      padding-bottom: .375rem;
  }
  
- .landing-section-title h1 span::after {
+ .landing-section-title h1::after {
      content: '';
      display: inline-block;
-     width: 50%;
+     width: 7.5rem;
      height: .1875rem;
      position: absolute;
      bottom: 0;
@@ -167,6 +167,10 @@
      top: 100%;
      left: 0;
      background: #ED2024;
+ }
+ 
+ ::placeholder {
+     color: #a9a9a9;
  }
  
  .contact-form-wrapper .input-field input,
@@ -401,7 +405,7 @@
          margin-top: 0;
      }
      .tab-content {
-         padding: 0 3.75rem;
+         padding: 0 14px;
      }
      footer .footer-icons {
          margin-top: 1.5rem;

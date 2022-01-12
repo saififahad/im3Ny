@@ -132,7 +132,7 @@
     padding: 0 0 1rem 4rem;
 }
 
-.landing-section-content h1 span {
+.landing-section-content h1 {
     font: 3.125rem gentona-bold;
     color: #000;
     text-transform: capitalize;
@@ -140,10 +140,10 @@
     padding-bottom: .375rem;
 }
 
-.landing-section-content h1 span::after {
+.landing-section-content h1::after {
     content: '';
     display: inline-block;
-    width: 75%;
+    width: 18rem;
     height: .1875rem;
     position: absolute;
     bottom: 0;
@@ -203,20 +203,20 @@
 }
 
 .media-cards-container .media-card-content h2:nth-child(1) {
-    font: 1.4rem gentona-medium;
+    font: 1.5rem gentona-medium;
     color: #CBCDCF;
     margin: 0;
     text-transform: capitalize;
 }
 
 .media-cards-container .media-card-content h2:nth-child(2) {
-    font: 1.4rem gentona-bold;
+    font: 1.5rem gentona-bold;
     margin: 1.3rem 0;
     text-transform: capitalize;
 }
 
 .media-cards-container .media-card-content p {
-    font: 1.2rem gentona-book;
+    font: 1.4rem gentona-book;
     text-transform: capitalize;
 }
 
@@ -241,29 +241,47 @@
     margin-top: 3rem;
 }
 
-.carousel-wrapper {
+
+/* .carousel-wrapper {
     display: flex;
     align-items: center;
+} */
+
+.carousel-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 18px;
 }
 
 .carousel-item {
     border: 1px solid #CBCECF;
 }
 
-.caraousel-prev-btn button,
+.carousel-prev-btn {
+    margin-right: 1rem;
+}
+
+.carousel-next-btn {
+    margin-left: 1rem;
+}
+
+.carousel-prev-btn button,
 .carousel-next-btn button {
-    padding: 0 8px;
+    padding: 0 6px;
     border: none;
     background: transparent;
 }
 
-.caraousel-prev-btn button i,
-.carousel-next-btn button i {
+.carousel-next-btn i,
+.carousel-prev-btn i {
     width: 3rem;
     height: 3rem;
-    line-height: 3.125rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     font-size: 1.25rem;
-    box-shadow: 0 0 .855rem rgba(0, 0, 0, 0.4);
+    box-shadow: 0 0 .3rem rgba(0, 0, 0, 0.4);
     background: #fff;
     border-radius: 50%;
 }
@@ -489,7 +507,7 @@ footer .footer-mailbox li:nth-child(2) i {
         text-align: right;
     }
     .media-cards-container {
-        padding: 0;
+        padding: 0 2.6rem;
     }
     footer .footer-icons {
         margin-top: 1.5rem;
@@ -503,7 +521,7 @@ footer .footer-mailbox li:nth-child(2) i {
 }
 
 @media (max-width: 300px) {
-    .landing-section-content h1 span {
+    .landing-section-content h1 {
         font-size: 2.5rem;
     }
 }

@@ -136,11 +136,11 @@
      margin-top: 4.5rem;
  }
  
- .job-details-left-section h1 {
+ .job-details-left-section h2 {
      font: 2rem gentona-bold;
  }
  
- .job-details-left-section h1 span {
+ .job-details-left-section h2 span {
      color: #ED2024;
  }
  
@@ -189,17 +189,17 @@
      margin-top: 3rem;
  }
  
- .opputunity h1,
- .responsibilities-wrapper h1,
- .education h1,
- .skills h1 {
+ .opputunity h2,
+ .responsibilities-wrapper h2,
+ .education h2,
+ .skills h2 {
      font: 2rem gentona-bold;
  }
  
- .opputunity h1 span,
- .responsibilities-wrapper h1 span,
- .education h1 span,
- .skills h1 span {
+ .opputunity h2 span,
+ .responsibilities-wrapper h2 span,
+ .education h2 span,
+ .skills h2 span {
      color: #ED2024;
  }
  
