@@ -330,7 +330,12 @@
      line-height: 1.25rem;
  }
  
- footer .footer-contact li:nth-child(2) a {
+ footer .footer-contact li:nth-child(2) {
+     margin: .3rem 0;
+ }
+ 
+ footer .footer-contact li:nth-child(2) a,
+ footer .footer-contact li:nth-child(3) a {
      color: #ED2024;
  }
  
@@ -355,6 +360,7 @@
  }
  
  footer .footer-mailbox li:nth-child(2) input[type="email"] {
+     width: 12.4rem;
      border: none;
      outline: none;
      border-radius: .25rem 0 0 .25rem;
@@ -452,6 +458,9 @@
      }
      .input-checkbox label {
          font-size: 8px;
+     }
+     .footer-links {
+         margin: 18px 0;
      }
      footer .footer-icons {
          margin-top: 1.5rem;

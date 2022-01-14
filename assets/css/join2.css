@@ -125,10 +125,9 @@
  .financial-section-title h1 {
      font: 2.125rem gentona-bold;
  }
- 
- .financial-section-title h1 span {
+ /* .financial-section-title h1 span {
      color: #ED2024;
- }
+ } */
  /*=======HERO SECTION STYLIING ENDS======== */
  /*=======JOB DETAILS SECTION STYLIING STARTS======== */
  
@@ -139,10 +138,9 @@
  .job-details-left-section h2 {
      font: 2rem gentona-bold;
  }
- 
- .job-details-left-section h2 span {
+ /* .job-details-left-section h2 span {
      color: #ED2024;
- }
+ } */
  
  .job-details-left-section p,
  .job-info p {
@@ -195,13 +193,12 @@
  .skills h2 {
      font: 2rem gentona-bold;
  }
- 
- .opputunity h2 span,
+ /* .opputunity h2 span,
  .responsibilities-wrapper h2 span,
  .education h2 span,
  .skills h2 span {
      color: #ED2024;
- }
+ } */
  
  .opputunity p,
  .responsibilities-wrapper p,
@@ -305,7 +302,12 @@
      line-height: 1.25rem;
  }
  
- footer .footer-contact li:nth-child(2) a {
+ footer .footer-contact li:nth-child(2) {
+     margin: .3rem 0;
+ }
+ 
+ footer .footer-contact li:nth-child(2) a,
+ footer .footer-contact li:nth-child(3) a {
      color: #ED2024;
  }
  
@@ -330,6 +332,7 @@
  }
  
  footer .footer-mailbox li:nth-child(2) input[type="email"] {
+     width: 12.4rem;
      border: none;
      outline: none;
      border-radius: .25rem 0 0 .25rem;
@@ -365,6 +368,10 @@
      .footer-icons {
          margin-left: 1.5rem;
      }
+     footer .footer-contact li,
+     footer .footer-contact li a {
+         font: 1.12rem gentona-book;
+     }
  }
  /*=========MEDIA QUERY FOR SMALL DEVICES LANDSCAPE MODE==========*/
  
@@ -380,6 +387,10 @@
      }
      .footer-icons {
          margin-left: 1.5rem;
+     }
+     footer .footer-contact li,
+     footer .footer-contact li a {
+         font: 1.05rem gentona-book;
      }
      footer .footer-logo img {
          width: 90px;
@@ -419,6 +430,9 @@
      }
      footer .footer-icons a {
          margin-right: 1rem;
+     }
+     footer .footer-contact {
+         margin-bottom: 14px;
      }
      footer .footer-content {
          margin-top: 2.375rem;

@@ -181,16 +181,14 @@
      }
      /*=======DESCRIPTION SECTION STYLING ENDS======== */
      /*=======COURTS SECTION STYLING STARTS======== */
-     
-     .courts {
+     /* .courts {
          background-image: linear-gradient(to right, rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)), url('/assets/images/products_middle.webp');
          background-size: cover;
          background-position: center;
          padding: 3.125rem 0;
          margin-top: 4.375rem;
-     }
-     
-     .court-img {
+     } */
+     /* .court-img {
          width: 100%;
          height: 100%;
          display: flex;
@@ -198,15 +196,13 @@
          align-items: center;
          flex-direction: column;
          border-left: .3125rem solid #fff;
-     }
-     
-     .court-img img {
+     } */
+     /* .court-img img {
          max-width: 250px;
          width: 100%;
          height: auto;
-     }
-     
-     .court-img h2:nth-child(2) {
+     } */
+     /* .court-img h2:nth-child(2) {
          font: 2.5rem gentona-bold;
          color: #fff;
      }
@@ -215,7 +211,7 @@
          font: 1.75rem gentona-bold;
          line-height: 1.75rem;
          color: #fff;
-     }
+     } */
      /*=======COURTS SECTION STYLING ENDS======== */
      /*=======CLOCK SECTION STYLING STARTS======== */
      
@@ -234,7 +230,7 @@
      }
      
      .cell-img img {
-         width: 68px;
+         width: 150px;
      }
      
      .clock-img img {
@@ -311,7 +307,12 @@
          line-height: 1.25rem;
      }
      
-     footer .footer-contact li:nth-child(2) a {
+     footer .footer-contact li:nth-child(2) {
+         margin: .3rem 0;
+     }
+     
+     footer .footer-contact li:nth-child(2) a,
+     footer .footer-contact li:nth-child(3) a {
          color: #ED2024;
      }
      
@@ -336,6 +337,7 @@
      }
      
      footer .footer-mailbox li:nth-child(2) input[type="email"] {
+         width: 12.4rem;
          border: none;
          outline: none;
          border-radius: .25rem 0 0 .25rem;
@@ -377,14 +379,15 @@
          .description-content p {
              font: 1.2rem gentona-book;
          }
-         .court-img img {
-             max-width: 200px;
+         footer .footer-contact li,
+         footer .footer-contact li a {
+             font: 1.12rem gentona-book;
          }
          .cell-img img {
-             width: 50px;
+             width: 100px;
          }
          .clock-img img {
-             width: 125px;
+             width: 115px;
          }
          .footer-icons {
              margin-left: 1.5rem;
@@ -405,17 +408,18 @@
          .hero-section-img {
              height: unset;
          }
-         .court-img img {
-             max-width: 140px;
-         }
          .cell-img img {
-             width: 40px;
+             width: 70px;
          }
          .clock-img img {
-             width: 100px;
+             width: 80px;
          }
          .footer-icons {
              margin-left: 1.5rem;
+         }
+         footer .footer-contact li,
+         footer .footer-contact li a {
+             font: 1.05rem gentona-book;
          }
          footer .footer-logo img {
              width: 90px;
@@ -460,7 +464,7 @@
              padding: 0 1.25rem;
          }
          .cell-img img {
-             width: 40px;
+             width: 88px;
          }
          .clock-img img {
              width: 100px;
@@ -478,6 +482,9 @@
          footer .footer-icons {
              margin-top: 1.5rem;
          }
+         .footer-links {
+             margin: 18px 0;
+         }
          footer .footer-icons a {
              margin-right: 1rem;
          }
@@ -488,7 +495,7 @@
      
      @media(max-width: 355px) {
          .cell-img img {
-             width: 30px;
+             width: 80px;
          }
          .clock-img img {
              width: 80px;

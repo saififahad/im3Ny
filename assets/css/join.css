@@ -132,7 +132,7 @@
          position: absolute;
          top: 0;
          left: 0;
-         background-color: rgba(255, 255, 255, .45);
+         background-color: rgba(255, 255, 255, .4);
      }
      
      .hero-section-img img {
@@ -278,49 +278,47 @@
          text-transform: unset;
      }
      
-     .clip-img-content-wrapper {
-         box-shadow: 0 0 7px rgba(0, 0, 0, 0.2);
-     }
-     
      .clip-img-wrapper {
-         margin-top: 6.25rem;
-     }
-     
-     .clip-img-wrapper .clip-img-content-wrapper:not(.first) {
-         margin-top: 3.125rem;
+         margin-top: 4rem;
      }
      
      .clip-img {
-         height: 100%;
+         clip-path: polygon(0 0, 58% 0, 100% 100%, 0% 100%);
+         overflow: hidden;
+         /* height: 250px; */
      }
      
      .clip-img img {
-         width: 100%;
-         height: 100%;
+         clip-path: polygon(0 0, 81% 0, 100% 100%, 0% 100%);
+         width: 250px;
+     }
+     
+     .clip-img-content-wrapper {
+         padding: .5rem .5rem .5rem 0;
+         box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
      }
      
      .clip-img-content {
-         display: flex;
-         flex-direction: column;
-         justify-content: center;
-         height: 100%;
+         width: 70%;
+         margin-left: auto;
          text-align: right;
      }
      
-     .clip-img-content.right {
-         padding-right: 1.8rem
+     .clip-wrapper {
+         position: relative;
+         height: 220px;
+         display: flex;
+         align-items: center;
      }
      
-     .clip-img-content.left {
-         padding-left: 1.8rem
-     }
-     
-     .clip-img .rotated-img {
-         transform: scaleX(-1);
+     .clip-wrapper .clip-img {
+         position: absolute;
+         left: 0;
+         box-shadow: 0 0 10px black;
      }
      
      .clip-img-content h2:nth-child(1) {
-         font: 2.3rem gentona-bold;
+         font: 2rem gentona-bold;
      }
      
      .clip-img-content h2:nth-child(1) span {
@@ -328,11 +326,11 @@
      }
      
      .clip-img-content h2:nth-child(2) {
-         font: 1.9rem gentona-bold;
+         font: 1.7rem gentona-bold;
      }
      
      .clip-img-content p {
-         font: 1.45rem gentona-book;
+         font: 1.1rem gentona-book;
          margin-top: .625rem;
      }
      /*=======LIFE SECTION STYLING ENDS======== */
@@ -341,6 +339,11 @@
      .battery-carousel {
          display: none;
          padding: 0 30px;
+     }
+     
+     .join-us-carousel {
+         display: flex;
+         align-items: center;
      }
      
      .carousel-wrapper {
@@ -513,7 +516,12 @@
          line-height: 1.25rem;
      }
      
-     footer .footer-contact li:nth-child(2) a {
+     footer .footer-contact li:nth-child(2) {
+         margin: .3rem 0;
+     }
+     
+     footer .footer-contact li:nth-child(2) a,
+     footer .footer-contact li:nth-child(3) a {
          color: #ED2024;
      }
      
@@ -538,6 +546,7 @@
      }
      
      footer .footer-mailbox li:nth-child(2) input[type="email"] {
+         width: 12.4rem;
          border: none;
          outline: none;
          border-radius: .25rem 0 0 .25rem;
@@ -573,6 +582,16 @@
          .hero-section-img {
              height: unset;
          }
+         .clip-img img {
+             width: 280px;
+         }
+         .clip-img-content {
+             width: 50%;
+         }
+         footer .footer-contact li,
+         footer .footer-contact li a {
+             font: 1.12rem gentona-book;
+         }
          .footer-icons {
              margin-left: 1.5rem;
          }
@@ -604,8 +623,18 @@
          .description .third-img {
              width: 70px;
          }
+         .clip-img img {
+             width: 180px;
+         }
+         .clip-img-content {
+             width: 60%;
+         }
          .footer-icons {
              margin-left: 1.5rem;
+         }
+         footer .footer-contact li,
+         footer .footer-contact li a {
+             font: 1.05rem gentona-book;
          }
          footer .footer-logo img {
              width: 90px;
@@ -665,6 +694,9 @@
          }
          .description.middle {
              margin: 20px 0;
+         }
+         .footer-links {
+             margin: 18px 0;
          }
          footer .footer-icons {
              margin-top: 1.5rem;
