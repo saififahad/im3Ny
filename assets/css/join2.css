@@ -279,6 +279,10 @@
      margin-top: 3.375rem;
  }
  
+ footer ul {
+     margin: 0;
+ }
+ 
  footer ul li {
      list-style: none;
      padding: 0;
@@ -368,10 +372,6 @@
      .footer-icons {
          margin-left: 1.5rem;
      }
-     footer .footer-contact li,
-     footer .footer-contact li a {
-         font: 1.12rem gentona-book;
-     }
  }
  /*=========MEDIA QUERY FOR SMALL DEVICES LANDSCAPE MODE==========*/
  
@@ -388,15 +388,11 @@
      .footer-icons {
          margin-left: 1.5rem;
      }
-     footer .footer-contact li,
-     footer .footer-contact li a {
-         font: 1.05rem gentona-book;
-     }
      footer .footer-logo img {
          width: 90px;
      }
-     footer .footer-icons {
-         margin-left: 2rem;
+     .footer-icons {
+         margin-left: 1.5rem;
      }
  }
  /*========MEDIA QUERY FOR SMALL DEVICES (MOBILE DEVICES)========== */
@@ -425,14 +421,14 @@
          margin-right: unset;
          margin-top: 10px;
      }
+     .footer-links {
+         margin: 1.25rem 0;
+     }
      footer .footer-icons {
          margin-top: 1.5rem;
      }
      footer .footer-icons a {
          margin-right: 1rem;
-     }
-     footer .footer-contact {
-         margin-bottom: 14px;
      }
      footer .footer-content {
          margin-top: 2.375rem;

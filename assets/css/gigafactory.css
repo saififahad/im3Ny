@@ -284,6 +284,10 @@
          margin-top: 3.375rem;
      }
      
+     footer ul {
+         margin: 0;
+     }
+     
      footer ul li {
          list-style: none;
          padding: 0;
@@ -379,10 +383,6 @@
          .description-content p {
              font: 1.2rem gentona-book;
          }
-         footer .footer-contact li,
-         footer .footer-contact li a {
-             font: 1.12rem gentona-book;
-         }
          .cell-img img {
              width: 100px;
          }
@@ -416,10 +416,6 @@
          }
          .footer-icons {
              margin-left: 1.5rem;
-         }
-         footer .footer-contact li,
-         footer .footer-contact li a {
-             font: 1.05rem gentona-book;
          }
          footer .footer-logo img {
              width: 90px;
@@ -479,11 +475,11 @@
          .clock-section-content {
              padding: 0 16px;
          }
+         .footer-links {
+             margin: 1.25rem 0;
+         }
          footer .footer-icons {
              margin-top: 1.5rem;
-         }
-         .footer-links {
-             margin: 18px 0;
          }
          footer .footer-icons a {
              margin-right: 1rem;

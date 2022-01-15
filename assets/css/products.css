@@ -24,6 +24,7 @@
             box-sizing: border-box;
             /* border: 1px solid green; */
         }
+        
         .our-products-section {
             width: 100%;
             height: 75vh;
@@ -472,16 +473,17 @@
             display: none;
             padding: 0 3.75rem;
         }
-
-        .carousel-container .solutions-tab-title h2{
+        
+        .carousel-container .solutions-tab-title h2 {
             color: #000;
         }
-
-        .carousel-container .solutions-tab-content{
+        
+        .carousel-container .solutions-tab-content {
             margin-top: 2rem;
         }
-        .carousel-container .carousel-item .solutions-tab-content-img img{
-            max-width: unset; 
+        
+        .carousel-container .carousel-item .solutions-tab-content-img img {
+            max-width: unset;
         }
         /* footer styling starts*/
         
@@ -520,6 +522,10 @@
         
         footer .footer-content {
             margin-top: 3.375rem;
+        }
+        
+        footer ul {
+            margin: 0;
         }
         
         footer ul li {
@@ -633,10 +639,6 @@
             .product-middle-content .third-img {
                 width: 70px;
             }
-            footer .footer-contact li,
-            footer .footer-contact li a {
-                font: 1.12rem gentona-book;
-            }
             .footer-icons {
                 margin-left: 1.5rem;
             }
@@ -681,18 +683,11 @@
             .carousel-indicators {
                 bottom: -4.75rem;
             }
-            .footer-icons {
-                margin-left: 1.5rem;
-            }
             footer .footer-logo img {
                 width: 90px;
             }
-            footer .footer-contact li,
-            footer .footer-contact li a {
-                font: 1.05rem gentona-book;
-            }
-            footer .footer-icons {
-                margin-left: 2rem;
+            .footer-icons {
+                margin-left: 1.5rem;
             }
         }
         
@@ -754,7 +749,7 @@
             .solutions-tabs-wrapper {
                 display: none;
             }
-            .solutions-tab-content-img{
+            .solutions-tab-content-img {
                 margin-top: 1.4rem;
             }
             .carousel-wrapper {
@@ -773,6 +768,9 @@
             }
             .product-middle-content {
                 padding: 0 5rem;
+            }
+            .footer-links {
+                margin: 1.25rem 0;
             }
             footer .footer-icons {
                 margin-top: 1.5rem;

@@ -30,7 +30,17 @@
  }
  
  .landing-section-img {
-     height: 70vh;
+     height: 75vh;
+ }
+ 
+ .landing-section-img::after {
+     content: '';
+     width: 100%;
+     height: 100%;
+     position: absolute;
+     top: 0;
+     left: 0;
+     background-color: rgba(255, 255, 255, .5);
  }
  
  .landing-section-img img {
@@ -182,21 +192,43 @@
      outline: none;
  }
  
- .contact-form-wrapper .input-field input {
+ .contact-form-wrapper .input-field {
      height: 2.8125rem;
  }
  
- .contact-form-wrapper .message-box textarea {
+ .contact-form-wrapper .input-field input {
+     height: 100%;
+ }
+ 
+ .message-box {
      height: 7.5rem;
+ }
+ 
+ .contact-form-wrapper .message-box textarea {
+     height: 100%;
      resize: unset;
  }
  
  .contact-form-wrapper .tab-content {
-     margin-top: 7rem;
+     margin-top: 5rem;
  }
  
- .contact-form-wrapper .input-field-row.middle {
-     margin: 2.86rem 0;
+ .input-field-row.middle,
+ .message-box,
+ .submit-btn {
+     margin-top: 2.56rem;
+ }
+ 
+ .submit-btn input[type="submit"] {
+     display: block;
+     width: 100%;
+     height: 3rem;
+     font: 1.125rem gentona-bold;
+     color: #fff;
+     background: #ED2024;
+     border-radius: .3rem;
+     border: none;
+     padding: 0;
  }
  /* contact form section styling ends */
  /* footer styling starts*/
@@ -238,6 +270,10 @@
      margin-top: 3.375rem;
  }
  
+ footer ul {
+     margin: 0;
+ }
+ 
  footer ul li {
      list-style: none;
      padding: 0;
@@ -261,7 +297,12 @@
      line-height: 1.25rem;
  }
  
- footer .footer-contact li:nth-child(2) a {
+ footer .footer-contact li:nth-child(2) {
+     margin: .3rem 0;
+ }
+ 
+ footer .footer-contact li:nth-child(2) a,
+ footer .footer-contact li:nth-child(3) a {
      color: #ED2024;
  }
  
@@ -286,6 +327,7 @@
  }
  
  footer .footer-mailbox li:nth-child(2) input[type="email"] {
+     width: 12.4rem;
      border: none;
      outline: none;
      border-radius: .25rem 0 0 .25rem;
@@ -325,7 +367,7 @@
          padding: 2px;
      }
      .landing-section-img {
-         height: unset;
+         height: 60vh;
      }
      .footer-icons {
          margin-left: 1.5rem;
@@ -350,16 +392,13 @@
          font-size: 0.8rem;
      }
      .landing-section-img {
-         height: unset;
-     }
-     .footer-icons {
-         margin-left: 1.5rem;
+         height: 75vh;
      }
      footer .footer-logo img {
          width: 90px;
      }
-     footer .footer-icons {
-         margin-left: 2rem;
+     .footer-icons {
+         margin-left: 1.5rem;
      }
  }
  /* Media query for small devices(Mobile devices) */
@@ -398,7 +437,8 @@
          margin: unset;
      }
      .contact-form-wrapper .input-field,
-     .contact-form-wrapper .message-box textarea {
+     .contact-form-wrapper .message-box,
+     .submit-btn {
          margin-top: 1.2rem;
      }
      .input-field.first {
@@ -406,6 +446,9 @@
      }
      .tab-content {
          padding: 0 14px;
+     }
+     .footer-links {
+         margin: 1.25rem 0;
      }
      footer .footer-icons {
          margin-top: 1.5rem;

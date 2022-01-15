@@ -329,6 +329,10 @@ footer .footer-content {
     margin-top: 3.375rem;
 }
 
+footer ul {
+    margin: 0;
+}
+
 footer ul li {
     list-style: none;
     padding: 0;
@@ -352,7 +356,12 @@ footer .footer-contact-info li {
     line-height: 1.25rem;
 }
 
-footer .footer-contact li:nth-child(2) a {
+footer .footer-contact li:nth-child(2) {
+    margin: .3rem 0;
+}
+
+footer .footer-contact li:nth-child(2) a,
+footer .footer-contact li:nth-child(3) a {
     color: #ED2024;
 }
 
@@ -377,6 +386,7 @@ footer .footer-mailbox li:nth-child(2) button[type="submit"] {
 }
 
 footer .footer-mailbox li:nth-child(2) input[type="email"] {
+    width: 12.4rem;
     border: none;
     outline: none;
     border-radius: .25rem 0 0 .25rem;
@@ -446,14 +456,11 @@ footer .footer-mailbox li:nth-child(2) i {
     .landing-section-img {
         height: unset;
     }
-    .footer-icons {
-        margin-left: 1.5rem;
-    }
     footer .footer-logo img {
         width: 90px;
     }
-    footer .footer-icons {
-        margin-left: 2rem;
+    .footer-icons {
+        margin-left: 1.5rem;
     }
 }
 
@@ -508,6 +515,9 @@ footer .footer-mailbox li:nth-child(2) i {
     }
     .media-cards-container {
         padding: 0 2.6rem;
+    }
+    .footer-links {
+        margin: 1.25rem 0;
     }
     footer .footer-icons {
         margin-top: 1.5rem;

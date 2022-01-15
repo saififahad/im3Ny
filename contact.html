@@ -19,7 +19,7 @@
         <!-- landing section starts -->
         <div class="landing-section">
             <div class="landing-section-img">
-                <img src="/assets/images/contact-us-landing.webp" alt="li ion batteries" class="w-100">
+                <img src="/assets/images/contact_banner.webp" alt="" class="w-100">
             </div>
             <nav class="navbar navbar-expand-sm navbar-light fixed-top">
                 <div class="container-fluid p-0">
@@ -70,12 +70,12 @@
                         <button class="nav-link active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true">contact us</button>
                     </li>
                     <li class="nav-item" role="presentation">
-                        <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">sales enquiry</button>
+                        <button class="nav-link" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile" aria-selected="false">sales</button>
                     </li>
                 </ul>
                 <div class="tab-content" id="pills-tabContent">
                     <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab">
-                        <form autocomplete="off">
+                        <form autocomplete="off" action="https://formspree.io/f/xyyokegj" method="POST">
                             <div class="input-field-row">
                                 <div class="row">
                                     <div class="col-sm-6">
@@ -104,16 +104,52 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="row">
-                                <div class="col-12">
-                                    <div class="message-box">
-                                        <textarea name="message" placeholder="Message *" required></textarea>
-                                    </div>
-                                </div>
+                            <div class="message-box">
+                                <textarea name="message" placeholder="Message *" required></textarea>
+                            </div>
+                            <div class="submit-btn">
+                                <input type="submit" value="Submit">
                             </div>
                         </form>
                     </div>
-                    <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab"></div>
+                    <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab">
+                        <form autocomplete="off" action="https://formspree.io/f/xyyokegj" method="POST">
+                            <div class="input-field-row">
+                                <div class="row">
+                                    <div class="col-sm-6">
+                                        <div class="input-field first">
+                                            <input type="text" name="first_name" placeholder="First Name *" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="input-field">
+                                            <input type="text" name="last_name" placeholder="Last Name *" required>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="input-field-row middle">
+                                <div class="row">
+                                    <div class="col-sm-6">
+                                        <div class="input-field">
+                                            <input type="email" name="user_email" placeholder="Email ID *" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <div class="input-field">
+                                            <input type="tel" name="mobile_num" placeholder="Mobile No *" required>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="message-box">
+                                <textarea name="message" placeholder="Message *" required></textarea>
+                            </div>
+                            <div class="submit-btn">
+                                <input type="submit" value="Submit">
+                            </div>
+                        </form>
+                    </div>
                 </div>
             </div>
         </div>
@@ -129,57 +165,51 @@
                             <a href="#"><i class="fab fa-facebook-f"></i></a>
                             <a href="#"><i class="fab fa-instagram"></i></a>
                             <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
                         </div>
                     </div>
                 </div>
-                <div class="footer-content ">
-                    <div class="container ">
-                        <div class="row ">
-                            <div class="col-sm-3 col-md-3 col-lg-3 p-0 ">
-                                <ul class="footer-contact ">
-                                    <li>
-                                        Call us at
-                                    </li>
-                                    <li>
-                                        <a href="tel:607 445 1545 ">+1 607 445 1545</a>
-                                    </li>
-                                </ul>
-                                <ul class="footer-contact">
-                                    <li>
-                                        Write to us at
-                                    </li>
-                                    <li>
-                                        <a href="mailto:info@imperium3.com ">info@imperium3.com</a>
-                                    </li>
-                                </ul>
-                            </div>
-                            <div class="col-sm-5 col-md-5 col-lg-5 p-0 ">
-                                <div class="row ">
-                                    <div class="col-6 ">
-                                        <ul class="footer-links p-0 ">
-                                            <li><a href="about.html">About Us</a></li>
-                                            <li><a href="products.html">Products</a></li>
-                                            <li><a href="media.html">Media</a></li>
-                                        </ul>
-                                    </div>
-                                    <div class="col-6 p-0 ">
-                                        <ul class="footer-links ">
-                                            <li><a href="#">Careers</a></li>
-                                            <li><a href="contact.html">Contact Us</a></li>
-                                        </ul>
-                                    </div>
+                <div class="footer-content">
+                    <div class="row">
+                        <div class="col-sm-4">
+                            <ul class="footer-contact p-0">
+                                <li>
+                                    Contact
+                                </li>
+                                <li>
+                                    <a href="tel:607 445 1545"><i class="fas fa-phone-alt"></i> +1 607 445 1545</a>
+                                </li>
+                                <li>
+                                    <a href="mailto:info@imperium3.com"><i class="fas fa-envelope"></i> info@imperium3.com</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-sm-4">
+                            <div class="row">
+                                <div class="col-6">
+                                    <ul class="footer-links p-0">
+                                        <li><a href="about.html">About Us</a></li>
+                                        <li><a href="products.html">Products</a></li>
+                                        <li><a href="media.html">Media</a></li>
+                                    </ul>
+                                </div>
+                                <div class="col-6">
+                                    <ul class="footer-links">
+                                        <li><a href="#">Careers</a></li>
+                                        <li><a href="contact.html">Contact Us</a></li>
+                                    </ul>
                                 </div>
                             </div>
-                            <div class="col-sm-4 col-md-4 col-lg-4 p-0 ">
-                                <form action="https://formspree.io/f/xwkykdqw" method="POST" autocomplete="off ">
-                                    <ul class="footer-mailbox p-0">
-                                        <li>Subscribe to our newsletter</li>
-                                        <li><input type="email" name="_replyto" placeholder="Enter Your Email">
-                                            <button type="submit" class="p-0"><i class="fas fa-chevron-right"></i></button>
-                                        </li>
-                                    </ul>
-                                </form>
-                            </div>
+                        </div>
+                        <div class="col-sm-4">
+                            <form action="https://formspree.io/f/xwkykdqw" method="POST" autocomplete="off">
+                                <ul class="footer-mailbox p-0">
+                                    <li>Subscribe to our newsletter</li>
+                                    <li><input type="email" name="_replyto" placeholder="Enter Your Email">
+                                        <button type="submit" class="p-0"><i class="fas fa-chevron-right"></i></button>
+                                    </li>
+                                </ul>
+                            </form>
                         </div>
                     </div>
                 </div>
