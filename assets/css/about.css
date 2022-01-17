@@ -548,6 +548,16 @@
      .our-team-card-overlay-content a {
          margin-top: .6rem;
      }
+     .owl-carousel .owl-nav button{
+         width: 2.5rem;
+         height: 2.5rem;
+     }
+     .owl-carousel .owl-nav button.owl-next{
+         margin-right: -30px;
+     }
+     .owl-carousel .owl-nav button.owl-prev{
+         margin-left: -30px;
+     }
      footer .footer-logo img {
          width: 90px;
      }

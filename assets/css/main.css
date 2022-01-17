@@ -21,7 +21,7 @@
     }
     
     html {
-        font-size: 16px;
+        font-size: 15px;
     }
     
     * {
@@ -34,10 +34,6 @@
     .homepage {
         width: 100%;
         height: 100vh;
-        /* background-image: url("/assets/images/banner.webp"); */
-        /* background-position: center; */
-        /* background-size: cover; */
-        /* background-repeat: no-repeat; */
         position: relative;
     }
     
@@ -48,7 +44,6 @@
         top: 0;
         left: 0;
         z-index: -1;
-        /* border: 1px solid green; */
     }
     
     video {
@@ -83,7 +78,7 @@
     }
     
     .navbar .navbar-nav .nav-item .nav-link {
-        font: 1.02rem gentona-bold;
+        font: 1.02rem gentona-medium;
     }
     
     .navbar .nav-contact {
@@ -91,35 +86,29 @@
         align-items: center;
         margin-right: 4rem;
     }
-    
-    .navbar .nav-contact .icon-border {
+
+    .icon-border{
+        width: 3rem;
+        height: 3rem;
+        border-radius: 50%;     
+        margin-right: .5rem;
+        border: 3px solid #fff;
+    }
+
+    .icon-border .a{ 
         display: flex;
         justify-content: center;
         align-items: center;
-        width: 54px;
-        height: 54px;
-        border: 2px solid #fff;
-        border-radius: 50%;
-        margin-right: .625rem;
-        cursor: pointer;
-        box-sizing: content-box;
+        width: 100%;
+        height: 100%;
+        background: #ED2024;
         text-decoration: none;
-    }
-    
-    .navbar .nav-contact .fas {
-        font-size: 1rem;
+        border-radius: 50%;
         color: #fff;
     }
-    
-    .phone-icon-bg {
-        width: 90%;
-        height: 90%;
-        background: red;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        border-radius: 50%;
-        margin-left: .22px;
+
+    .icon-border .a i{
+        color: #fff;
     }
     
     .navbar .nav-contact .nav-contact-info a {
@@ -150,7 +139,7 @@
     
     .home-content-container h1 {
         font: 3.125rem gentona-bold;
-        line-height: 3.125rem;
+        line-height: 3.8rem;
     }
     
     .home-content-container p {
@@ -204,26 +193,17 @@
         padding-left: 4.7rem;
     }
     /* Home section styling ends */
-    /* About Us section styling Starts */
+    /*=======ABOUT US SECTION STYLING STARTS======= */
     
     .about-us {
-        margin: 5rem 0 6.25rem 0;
+        margin-top: 4rem;
     }
-    /* .about-us .title h2 span,
-    .products .title h2 span,
-    .solutions .title h2 span,
-    .news .title h2 span {
-        font: 2.5rem gentona-bold;
-        padding-bottom: .5rem;
-        text-transform: capitalize;
-        position: relative;
-    } */
     
     .about-us .title h2,
     .products .title h2,
     .solutions .title h2,
     .news .title h2 {
-        font: 2.5rem gentona-bold;
+        font: 2rem gentona-bold;
         padding-bottom: .5rem;
         text-transform: capitalize;
         position: relative;
@@ -236,39 +216,26 @@
         content: '';
         display: inline-block;
         background: #ED2024;
-        width: 7rem;
+        width: 6rem;
         height: .25rem;
         position: absolute;
         bottom: 0;
         left: 0;
     }
-    /* .about-us .title h2 span::after,
-    .products .title h2 span::after,
-    .solutions .title h2 span::after,
-    .news .title h2 span::after {
-        content: '';
-        display: inline-block;
-        background: #ED2024;
-        width: 68%;
-        height: .25rem;
-        position: absolute;
-        bottom: 0;
-        left: 0;
-    } */
     
-    .about-us .about-us-content h3 {
-        font: 1.8rem gentona-bold;
+    .about-us .about-us-content h2 {
+        font: 1.6rem gentona-bold;
     }
     
     .about-us .about-us-content p {
-        font: 1.4rem gentona-book;
+        font: 1.3rem gentona-book;
         margin-bottom: .625rem;
     }
     
     .about-us .about-us-content a {
         display: block;
         width: 18.75rem;
-        height: 3.125rem;
+        height: 2.8rem;
         font: 1.125rem gentona-book;
         color: #ED2024;
         border: .125rem solid #ED2024;
@@ -276,27 +243,28 @@
         background: transparent;
         text-transform: capitalize;
         text-decoration: none;
-        line-height: 2.6rem;
+        line-height: 2.5rem;
         text-align: center;
+        margin-top: .375rem;
     }
-    /* About Us section styling ends */
-    /* Products section styling starts */
+    /*=======ABOUT US SECTION STYLING ENDS========*/
+    /*=======PRODUCTS SECTION STYLING STARTS======== */
     
     .products {
-        margin-bottom: 5rem;
+        margin-top: 7rem;
     }
     
     .products .title {
-        margin-bottom: 3.75rem;
+        margin-bottom: 4.6rem;
     }
     
     .products .title h2::after,
     .solutions .title h2::after {
-        width: 8.2rem;
+        width: 8rem;
     }
     
     .products .products-btn {
-        margin: 50px 0;
+        margin-top: 6.8rem;
     }
     
     .solutions .solution-btn a,
@@ -321,25 +289,34 @@
     }
     
     .products .products-content h3 {
-        font: 1.9rem gentona-bold;
+        font: 1.6rem gentona-bold;
     }
     
     .products .products-content p {
-        font: 1.4rem gentona-book;
+        font: 1.3rem gentona-book;
+    }
+
+    .products-content-wrapper{
+        margin-top: 8rem;
     }
     
     .products-content-2 h2 {
         font: 6.25rem gentona-bold;
+        margin: .3rem 0;
     }
     
     .products-content-2 p {
         font: 1.6875rem gentona-book;
     }
-    /* Products section styling ends */
-    /* our solution section styling starts*/
+    /*=======PRODUCTS SECTION STYLING ENDS=======*/
+    /*=======OUR SOLUTIONS SECTIONS STYLING STARTS========*/
     
     .solutions {
-        margin-bottom: 10rem;
+        margin-top: 9.375rem;
+    }
+
+    .solutions-card-wrapper{
+        padding: 0 2.3rem 2.3rem 0;
     }
     
     .solutions .solutions-card {
@@ -386,6 +363,12 @@
         text-transform: capitalize;
         margin-top: .625rem;
     }
+
+    .solutions .solution-btn{
+        margin-top: 5rem;
+    }
+
+    /*=======SOUTIONS CAROUSEL STARTS======== */
     
     .carosuel-wrapper {
         display: none;
@@ -425,15 +408,16 @@
         border-radius: 50%;
     }
     
-    .solutions .solution-btn {
-        margin-top: 2.5rem;
-    }
-    
     .solutions .solution-btn a {
         font-family: gentona-medium;
     }
-    /* our solution section styling ends */
-    /* news section styling starts */
+
+    /*========SOLUTIONS CAROUSEL ENDS======== */
+    /*========OUR SOLUTIONS SECTIONS STYLING ENDS======== */
+    /*========LATEST NEWS SECTION STYLING STARTS========= */
+    .news{
+        margin-top: 10rem;
+    }
     
     .news .title h2::after {
         width: 8.5rem;
@@ -442,7 +426,7 @@
     }
     
     .news .news-card-container {
-        margin-top: 3.5rem;
+        margin-top: 4.5rem;
     }
     
     .news .news-card {
@@ -451,6 +435,10 @@
     
     .news .news-card .news-card-content {
         padding: 1.25rem 1.25rem 0.8rem 1.25rem;
+    }
+
+    .news-card-wrapper{
+        padding: 0 1.875rem;
     }
     
     .news-card {
@@ -463,18 +451,18 @@
     }
     
     .news-card .news-card-content h2 {
-        font: 1.6rem gentona-medium;
+        font: 1.4rem gentona-medium;
         color: #CBCDCF;
         text-transform: capitalize;
     }
     
     .news-card .news-card-content h2:nth-child(2) {
-        margin: 1.2rem 0;
+        margin: .6rem 0;
         color: #000;
     }
     
     .news-card .news-card-content p {
-        font: 1.5rem gentona-book;
+        font: 1.3rem gentona-book;
         text-transform: capitalize;
     }
     
@@ -496,7 +484,7 @@
         display: none;
         margin-top: 50px;
     }
-    /* news section styling ends */
+    /*=======LATEST NEWS SECTION STYLING ENDS=======*/
     /* footer styling starts*/
     
     footer {
@@ -644,6 +632,9 @@
         .products-content-2 .third-img {
             width: 70px;
         }
+        .news-card-wrapper{
+            padding: 0 .6rem;
+        }
         .footer-icons {
             margin-left: 1.5rem;
         }
@@ -672,6 +663,9 @@
         }
         .products-content-2 .third-img {
             width: 70px;
+        }
+        .news-card-wrapper{
+            padding: 0 .6rem;
         }
         footer .footer-logo img {
             width: 90px;
@@ -749,7 +743,12 @@
         .products-content-2.middle {
             margin: 38px 0;
         }
+        .news-card-wrapper{
+            padding: 0 .5rem;
+        }
+        
         .solutions {
+            margin-top: 5rem;
             margin-bottom: 5rem;
         }
         .solutions-wrapper,
