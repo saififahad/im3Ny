@@ -308,7 +308,7 @@
     }
     
     .products-content-2 h2 {
-        font: 6.25rem gentona-bold;
+        font: 5.25rem gentona-bold;
         margin: .3rem 0;
     }
     
@@ -639,9 +639,20 @@
         .products-content-2 .third-img {
             width: 70px;
         }
+        .products-content-container, 
+       .about-us-content-wrapper,
+       .solutions-content-wrapper{
+        padding-left: 0;
+        }
         .news-card-wrapper{
             padding: 0 .6rem;
         }
+        .news{
+            margin-top: 3.8rem;
+        }
+        /* .wrapper{
+            padding:0 1.5rem;
+        } */
         .footer-icons {
             margin-left: 1.5rem;
         }

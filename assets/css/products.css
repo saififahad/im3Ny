@@ -21,7 +21,7 @@
         }
 
         html{
-            font-size: 15px;
+            font-size: 16px;
         }
         
         * {
@@ -165,7 +165,7 @@
     } */
         
         .nav-pills .nav-link {
-            font: 1.875rem gentona-book;
+            font: 1.625rem gentona-book;
             color: #000!important;
             text-transform: capitalize;
             line-height: 2rem;
@@ -196,7 +196,7 @@
         }
 
         .carousel-content{
-            padding: 0 3.9rem;
+            padding: 0 3.5rem 0 5.5rem;
         }
         
         .carousel-item img {
@@ -205,18 +205,19 @@
             height: auto;
         }
         .carousel-content p:nth-child(1) {
-            font: 1.4rem gentona-book;
+            font: 1.3rem gentona-book;
             text-transform: capitalize;
             margin: 0;
         }
         
         .carousel-content h2 {
             font: 2rem gentona-bold;
-            margin: 1rem 0 .5rem 0;
+            /* margin: 1rem 0 .5rem 0; */
+            margin: .5rem 0;
         }
         
         .carousel-content p:nth-child(3) {
-            font: 1.4rem gentona-book;
+            font: 1.3rem gentona-book;
             margin: 0;
         }
         /* .caraousel-prev-btn button,
@@ -274,7 +275,7 @@
         }
         
         .carousel-indicators {
-            bottom: -3.75rem;
+            bottom: -4.75rem;
         }
         
         .carousel-indicators [data-bs-target] {
@@ -424,7 +425,7 @@
         }
         
         .solutions-tabs-wrapper .tab-content {
-            margin-top: 5.625rem;
+            margin-top: 6.625rem;
         }
         
         .solutions-tab {
@@ -460,6 +461,13 @@
             font-family: gentona-bold;
             color: #000;
         }
+
+        .solutions-tab-content{
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
         
         .solutions-tab-title h2 {
             font: 2rem gentona-book;
@@ -472,11 +480,11 @@
         }
         
         .solutions-tab-content p {
-            font: 1.5rem gentona-book;
+            font: 1.38rem gentona-book;
         }
         
         .solutions-info-section {
-            margin-top: 6.25rem;
+            margin-top: 7.25rem;
         }
         
         .carousel-container {
@@ -631,6 +639,9 @@
             .products .title h1 span::after {
                 width: 60%;
             }
+            .carousel-content{
+                padding: 0 1.5rem 0 2.5rem;
+            }
             .carousel-indicators {
                 bottom: -3.4rem;
             }
@@ -690,8 +701,11 @@
             .product-middle-content .third-img {
                 width: 70px;
             }
+            .carousel-content{
+                padding: 0 .5rem 0 1.5rem;
+            }
             .carousel-indicators {
-                bottom: -4.75rem;
+                bottom: -5.75rem;
             }
             footer .footer-logo img {
                 width: 90px;
@@ -761,6 +775,9 @@
             }
             .solutions-tab-content-img {
                 margin-top: 1.4rem;
+            }
+            .carousel-content{
+                padding: 0;
             }
             .carousel-wrapper {
                 display: block;
