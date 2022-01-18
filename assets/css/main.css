@@ -271,7 +271,7 @@
     }
     
     .products .products-btn {
-        margin-top: 5.6rem;
+        margin-top: 4.2rem;
     }
     
     .solutions .solution-btn a,
@@ -372,10 +372,10 @@
     }
 
     .solutions .solution-btn{
-        margin-top: 5rem;
+        margin-top: 3rem;
     }
 
-    /*=======SOUTIONS CAROUSEL STARTS======== */
+    /*=======SOLUTIONS CAROUSEL STARTS======== */
     
     .carosuel-wrapper {
         display: none;
@@ -766,6 +766,21 @@
         .carosuel-wrapper,
         .news-cards-carousel {
             display: block;
+        }
+       .products-content-container, 
+       .about-us-content-wrapper,
+       .solutions-content-wrapper{
+        padding-left: 0;
+        }
+        .news{
+            margin-top: 2rem;
+        }
+        .products {
+            margin-top: 3.6rem;
+        }
+        .about-us .about-us-content a {
+            width: 13.75rem;
+            height: 2.8rem;
         }
         .footer-links {
             margin: 1.25rem 0;
