@@ -19,10 +19,13 @@
             font-family: gentona-book;
             src: url("/assets/fonts/Gentona\ Book.otf");
         }
+
+        html{
+            font-size: 15px;
+        }
         
         * {
             box-sizing: border-box;
-            /* border: 1px solid green; */
         }
         
         .our-products-section {
@@ -191,15 +194,18 @@
             display: flex;
             align-items: center;
         }
+
+        .carousel-content{
+            padding: 0 3.9rem;
+        }
         
         .carousel-item img {
             max-width: 19rem;
             width: 100%;
             height: auto;
         }
-        
         .carousel-content p:nth-child(1) {
-            font: 1.5rem gentona-book;
+            font: 1.4rem gentona-book;
             text-transform: capitalize;
             margin: 0;
         }
@@ -210,7 +216,7 @@
         }
         
         .carousel-content p:nth-child(3) {
-            font: 1.5rem gentona-book;
+            font: 1.4rem gentona-book;
             margin: 0;
         }
         /* .caraousel-prev-btn button,
@@ -268,7 +274,7 @@
         }
         
         .carousel-indicators {
-            bottom: -2.75rem;
+            bottom: -3.75rem;
         }
         
         .carousel-indicators [data-bs-target] {
@@ -368,7 +374,11 @@
         /* table section styling starts */
         
         .table-section {
-            margin-top: 6rem;
+            margin-top: 7.4rem;
+        }
+        .table-responsive{
+            margin-top: 3.875rem;
+            padding: 0 4.5rem;
         }
         
         .table-section .title h3 {
