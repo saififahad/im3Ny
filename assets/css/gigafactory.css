@@ -47,9 +47,9 @@
      }
      
      .navbar {
-         padding: .8rem 4rem;
-         background-color: rgba(0, 0, 0, .35);
-         backdrop-filter: blur(.625rem);
+         padding: 0 4rem;
+         background-color: rgba(0, 0, 0, .305);
+         backdrop-filter: blur(.2rem);
          border-bottom: .125rem solid #fff;
          z-index: 1000;
      }
@@ -108,6 +108,7 @@
          font-size: 2.6rem;
          color: #fff;
          border: none;
+         padding: 0;
      }
      
      .navbar .navbar-toggler:active,
@@ -168,15 +169,23 @@
      /*=======DESCRIPTION SECTION STYLING STARTS======== */
      
      .description {
-         margin-top: 3.5rem;
+         margin-top: 5rem;
+     }
+
+     .description.second{
+        margin-top: 6.5rem;
      }
      
+     .description-content{
+         padding-left: 1.8rem;
+     }
+
      .description-content h2 {
-         font: 1.75rem gentona-bold;
+         font: 1.5rem gentona-bold;
      }
      
      .description-content p {
-         font: 1.375rem gentona-book;
+         font: 1.2rem gentona-book;
          margin-top: .5rem;
      }
      /*=======DESCRIPTION SECTION STYLING ENDS======== */
@@ -216,7 +225,11 @@
      /*=======CLOCK SECTION STYLING STARTS======== */
      
      .clock {
-         margin-top: 4.375rem;
+         margin-top: 7.25rem;
+     }
+
+     .clock-section-row{
+         padding: 0 4.5rem;
      }
      
      .clock-img h2,
@@ -236,9 +249,13 @@
      .clock-img img {
          width: 170px;
      }
+
+     .clock-section-content{
+         padding-left: 1.25rem;
+     }
      
      .clock-section-content p {
-         font: 1.375rem gentona-book;
+         font: 1.2rem gentona-book;
      }
      /*=======CLOCK SECTION STYLING ENDS======== */
      /*========FOOTER STYLING STARTS========= */
@@ -362,7 +379,7 @@
              font-size: 13px;
          }
          .navbar {
-             padding: .8rem 1rem;
+             padding: 0 1rem;
          }
          .navbar .navbar-brand img {
              width: 130px;
@@ -373,12 +390,18 @@
          .hero-section-img {
              height: unset;
          }
-         .description-content h2 {
+         .description-content{
+            padding-left: 0rem;
+        }
+        .clock-section-row{
+            padding: 0 .8rem;
+        }
+         /* .description-content h2 {
              font: 1.5rem gentona-bold;
          }
          .description-content p {
              font: 1.2rem gentona-book;
-         }
+         } */
          .cell-img img {
              width: 100px;
          }
@@ -396,7 +419,7 @@
              font-size: 10px;
          }
          .navbar {
-             padding: .8rem 1rem;
+             padding: 0 1rem;
          }
          .navbar .navbar-brand img {
              width: 110px;
@@ -404,6 +427,12 @@
          .hero-section-img {
              height: unset;
          }
+         .description-content{
+            padding-left: 0rem;
+        }
+        .clock-section-row{
+            padding: 0 .5rem;
+        }
          .cell-img img {
              width: 70px;
          }
@@ -427,7 +456,7 @@
              font-size: 11px;
          }
          .navbar {
-             padding: .8rem 1rem;
+             padding: 0 1.3rem;
          }
          .navbar .navbar-brand img {
              width: 100px;
@@ -449,11 +478,24 @@
          .hero-section-img {
              height: unset;
          }
+         .description,
+         .description.second {
+            margin-top: 3rem;
+        }
+        .clock{
+            margin-top: 3rem;
+        }
+        .clock-section-row{
+            padding: 0 1rem;
+        }
+        .clock-section-content{
+            margin-top: 2rem;
+        }
          .description-img {
              display: none;
          }
          .description-content {
-             padding: 0 1.25rem;
+             padding: 0 0 0 3rem;
          }
          .cell-img img {
              width: 88px;
@@ -461,16 +503,17 @@
          .clock-img img {
              width: 100px;
          }
-         .court-img {
-             border-left: none;
-             border-top: .3125rem solid #fff;
-         }
          .clock-left-section {
              padding: 0 30px;
          }
          .clock-section-content {
              padding: 0 16px;
          }
+         /* .clock-img h2,
+         .cell-img h2 {
+             font: 2.5rem gentona-bold;
+             text-transform: lowercase;
+         } */
          .footer-links {
              margin: 1.25rem 0;
          }

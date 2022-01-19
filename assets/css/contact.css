@@ -48,9 +48,9 @@
  }
  
  .navbar {
-     padding: .8rem 0;
-     background-color: rgba(0, 0, 0, .3);
-     backdrop-filter: blur(.625rem);
+     padding: 0;
+     background-color: rgba(0, 0, 0, .305);
+     backdrop-filter: blur(.2rem);
      border-bottom: .125rem solid #fff;
      z-index: 1000;
  }
@@ -114,6 +114,7 @@
      color: #fff;
      margin-right: 1.3rem;
      border: none;
+     padding: 0;
  }
  
  .navbar .navbar-toggler:active,
@@ -155,7 +156,7 @@
  }
  
  .nav-pills .nav-link {
-     font: 1.875rem gentona-book;
+     font: 1.625rem gentona-book;
      color: #000!important;
      text-transform: capitalize;
      line-height: 1.5rem;

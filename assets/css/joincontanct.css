@@ -53,9 +53,9 @@ html {
 /*=======NAVBAR STYLING STARTS======== */
 
 .navbar {
-    padding: .8rem 4rem;
-    background-color: rgba(0, 0, 0, .35);
-    backdrop-filter: blur(.625rem);
+    padding: 0 4rem;
+    background-color: rgba(0, 0, 0, .305);
+    backdrop-filter: blur(.2rem);
     border-bottom: .125rem solid #fff;
     z-index: 1000;
 }
@@ -114,6 +114,7 @@ html {
     font-size: 2.6rem;
     color: #fff;
     border: none;
+    padding: 0;
 }
 
 .navbar .navbar-toggler:active,
@@ -413,7 +414,7 @@ footer .footer-mailbox li:nth-child(2) i {
         font-size: 13px;
     }
     .navbar {
-        padding: .8rem 1rem;
+        padding: 0 1rem;
     }
     .navbar .navbar-brand img {
         width: 130px;
@@ -434,7 +435,7 @@ footer .footer-mailbox li:nth-child(2) i {
         font-size: 10px;
     }
     .navbar {
-        padding: .8rem 1rem;
+        padding: 0 1rem;
     }
     .navbar .navbar-brand img {
         width: 110px;
@@ -455,7 +456,7 @@ footer .footer-mailbox li:nth-child(2) i {
         font-size: 11px;
     }
     .navbar {
-        padding: .8rem 1rem;
+        padding: 0 1rem;
     }
     .navbar .navbar-brand img {
         width: 100px;
@@ -480,6 +481,7 @@ footer .footer-mailbox li:nth-child(2) i {
     }
     .contact-form-wrapper {
         padding: 0 14px;
+        margin-top: 4rem;
     }
     .input-field,
     .message-box {

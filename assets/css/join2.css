@@ -47,9 +47,9 @@
  /*=======NAVBAR STYLING STARTS======== */
  
  .navbar {
-     padding: .8rem 4rem;
-     background-color: rgba(0, 0, 0, .35);
-     backdrop-filter: blur(.625rem);
+     padding: 0 4rem;
+     background-color: rgba(0, 0, 0, .305);
+     backdrop-filter: blur(.2rem);
      border-bottom: .125rem solid #fff;
      z-index: 1000;
  }
@@ -108,6 +108,7 @@
      font-size: 2.6rem;
      color: #fff;
      border: none;
+     padding:0;
  }
  
  .navbar .navbar-toggler:active,
@@ -136,15 +137,12 @@
  }
  
  .job-details-left-section h2 {
-     font: 2rem gentona-bold;
+     font: 1.8rem gentona-bold;
  }
- /* .job-details-left-section h2 span {
-     color: #ED2024;
- } */
  
  .job-details-left-section p,
  .job-info p {
-     font: 1.35rem gentona-book;
+     font: 1.3rem gentona-book;
      margin-top: .2rem;
  }
  
@@ -176,7 +174,7 @@
      text-align: center;
      background-color: #ED2024;
      line-height: 1.875rem;
-     margin-left: 1.25rem;
+     margin-left: 2rem;
  }
  
  .job-info p {
@@ -191,19 +189,13 @@
  .responsibilities-wrapper h2,
  .education h2,
  .skills h2 {
-     font: 2rem gentona-bold;
+     font: 1.8rem gentona-bold;
  }
- /* .opputunity h2 span,
- .responsibilities-wrapper h2 span,
- .education h2 span,
- .skills h2 span {
-     color: #ED2024;
- } */
  
  .opputunity p,
  .responsibilities-wrapper p,
  .education p {
-     font: 1.35rem gentona-book;
+     font: 1.3rem gentona-book;
  }
  
  .opputunity p:nth-child(2) {
@@ -237,7 +229,7 @@
  .responsibilites ol li,
  .education ol li,
  .skills ol li {
-     font: 1.35rem gentona-book;
+     font: 1.3rem gentona-book;
  }
  /*=======JOB DETAILS SECTION STYLIING ENDS======== */
  /*=======FOOTER SECTION STYLING STARTS======== */
@@ -361,7 +353,7 @@
          font-size: 13px;
      }
      .navbar {
-         padding: .8rem 1rem;
+         padding: 0 1rem;
      }
      .navbar .navbar-brand img {
          width: 130px;
@@ -380,7 +372,7 @@
          font-size: 10px;
      }
      .navbar {
-         padding: .8rem 1rem;
+         padding: 0 1rem;
      }
      .navbar .navbar-brand img {
          width: 110px;
@@ -402,7 +394,7 @@
          font-size: 11px;
      }
      .navbar {
-         padding: .8rem 1rem;
+         padding: 0 1rem;
      }
      .navbar .navbar-brand img {
          width: 100px;
