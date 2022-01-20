@@ -133,24 +133,24 @@
     padding: 0 0 1rem 4rem;
 }
 
-.landing-section-content h1 {
-    font: 3.125rem gentona-bold;
-    color: #000;
-    text-transform: capitalize;
-    position: relative;
-    padding-bottom: .375rem;
-}
+    .landing-section-content h1 {
+        font: 3.125rem gentona-bold;
+        color: #000;
+        text-transform: capitalize;
+        position: relative;
+        padding-bottom: .375rem;
+    }
 
-.landing-section-content h1::after {
-    content: '';
-    display: inline-block;
-    width: 18rem;
-    height: .1875rem;
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    border-radius: .1rem;
-    background-color: #ED2024;
+    .landing-section-content h1::after {
+        content: '';
+        display: inline-block;
+        width: 18rem;
+        height: .1875rem;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        border-radius: .1rem;
+        background-color: #ED2024;
 }
 
 
@@ -160,7 +160,7 @@
 /* media cards section styling starts */
 
 .media-cards-container {
-    margin-top: 6rem;
+    margin-top: 4rem;
 }
 
 .media-cards-container .media-card-content {
@@ -358,7 +358,7 @@ footer .footer-contact-info li {
 }
 
 footer .footer-contact li:nth-child(2) {
-    margin: .3rem 0;
+    margin: .8rem 0 .3rem 0;
 }
 
 footer .footer-contact li:nth-child(2) a,
@@ -367,17 +367,19 @@ footer .footer-contact li:nth-child(3) a {
 }
 
 footer .footer-links li:nth-child(2) {
-    margin: .5rem 0;
+    margin: 1.1rem 0;
 }
 
 footer .footer-links li a,
 footer .footer-mailbox li:nth-child(1) {
-    font: 1.2rem gentona-bold;
+    font: 1.2rem gentona-medium;
     color: #fff;
 }
 
+
 footer .footer-mailbox li:nth-child(2) {
     display: flex;
+    margin-top: .375rem;
 }
 
 footer .footer-mailbox li:nth-child(2) button[type="submit"] {
@@ -431,6 +433,13 @@ footer .footer-mailbox li:nth-child(2) i {
     .footer-icons {
         margin-left: 1.5rem;
     }
+
+    footer .footer-links li a,
+    footer .footer-mailbox li:nth-child(1),
+    footer .footer-contact li,
+    footer .footer-contact li a {
+        font-size: 1.3rem;
+    }
 }
 
 
@@ -458,8 +467,23 @@ footer .footer-mailbox li:nth-child(2) i {
     footer .footer-logo img {
         width: 90px;
     }
-    .footer-icons {
-        margin-left: 1.5rem;
+
+    footer .footer-links li a,
+    footer .footer-mailbox li:nth-child(1),
+    footer .footer-contact li,
+    footer .footer-contact li a {
+        font-size: 1.1rem;
+    }
+
+    footer .footer-links li a,
+    footer .footer-mailbox li:nth-child(1),
+    footer .footer-contact li,
+    footer .footer-contact li a {
+        font-size: 1.3rem;
+    }
+
+    footer .footer-icons {
+        margin-left: 2rem;
     }
 }
 
@@ -499,6 +523,17 @@ footer .footer-mailbox li:nth-child(2) i {
     .landing-section-img {
         height: unset;
     }
+    .landing-section .landing-section-content {
+        padding: 0 0 1rem 2rem;
+    }
+    .landing-section-content h1 {
+        font: 2rem gentona-bold;
+        padding-bottom: .375rem;
+    }
+    
+    .landing-section-content h1::after {
+        width: 8rem;
+    }
     .media-cards-container .horizontal-cards {
         display: none;
     }
@@ -518,15 +553,22 @@ footer .footer-mailbox li:nth-child(2) i {
     .media-cards-container .media-card-content p {
         font-size: 1.3rem;
     }
-    .footer-links {
-        margin: 1.25rem 0;
+    footer{
+        padding: 3.5rem 2.8rem 3.5rem 2.8rem;
     }
+
+    .footer-links-wrapper {
+        margin: 2.6rem 0 1.4rem 0;
+    }
+
     footer .footer-icons {
         margin-top: 1.5rem;
     }
+
     footer .footer-icons a {
         margin-right: 1rem;
     }
+
     footer .footer-content {
         margin-top: 2.375rem;
     }

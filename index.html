@@ -34,7 +34,7 @@
                                 <a class="nav-link text-capitalize text-white" href="index.html">Home</a>
                             </li>
                             <li class="nav-item">
-                                <a class="nav-link text-capitalize text-white" href="products.html">Product</a>
+                                <a class="nav-link text-capitalize text-white" href="products.html">Products</a>
                             </li>
                             <li class="nav-item">
                                 <a class="nav-link text-capitalize text-white" href="gigafactory.html">Gigafactory</a>
@@ -69,8 +69,10 @@
                             <div class="home-content px-4 px-sm-0">
                                 <h1 class="text-white">Powering the Worlds Transition to <br>Clean Energy Now and For Many Lifecycles.|</h1>
                                 <p>Built in America, for the World</p>
-                                <a href="#" class="home-page-btn btn-1 d-block d-sm-inline-block">learn more</a>
-                                <a href="contact.html" class="home-page-btn btn-2 mt-3 mt-sm-0">contact us</a>
+                                <div class="home-btn p-0">
+                                    <a href="#" class="home-page-btn btn-1">learn more</a>
+                                    <a href="contact.html" class="home-page-btn btn-2">contact us</a>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -114,7 +116,7 @@
                         <h2>Our Products</h2>
                     </div>
                     <div class="row justify-content-center align-items-center">
-                        <div class="col-sm-5 col-md-5 col-lg-5">
+                        <div class="col-sm-5 col-md-5 col-lg-4">
                             <div class="product-img text-center">
                                 <img src="assets/images/batteries.webp" class="img-fluid" alt="lithium_batteries">
                             </div>
@@ -136,21 +138,21 @@
                             <div class="col-sm-4 col-md-4 col-lg-4">
                                 <div class="products-content-2 text-center">
                                     <img src="/assets/images/lightning-bolt.webp" class="first-img" alt="lightning-strike">
-                                    <h2>1200+</h2>
+                                    <h2 class="lightning-bolt"></h2>
                                     <p>MWh/yr</p>
                                 </div>
                             </div>
                             <div class="col-sm-4 col-md-4 col-lg-4">
                                 <div class="products-content-2 text-center middle">
                                     <img src="/assets/images/cloud.webp" class="second-img" alt="Co2-Clouds">
-                                    <h2>60 kg</h2>
+                                    <h2 class="cloud"></h2>
                                     <p>CO2/kWh</p>
                                 </div>
                             </div>
                             <div class="col-sm-4 col-md-4 col-lg-4">
                                 <div class="products-content-2 text-center">
                                     <img src="/assets/images/recyclable.webp" class="third-img" alt="recycle-icon">
-                                    <h2>99%</h2>
+                                    <h2 class="recyclable"></h2>
                                     <p>recyclable components</p>
                                 </div>
                             </div>
@@ -235,7 +237,7 @@
                 <div class="solutions-wrapper">
                     <div class="container">
                         <div class="solutions-content-wrapper">
-                        <div class="row justify-content-lg-evenly">
+                        <div class="row justify-content-lg-between">
                             <div class="col-sm-4 col-md-4 col-lg-3">
                                 <div class="title">
                                     <h2>Our Solutions</h2>
@@ -267,8 +269,10 @@
                                 </div>
                                 </div>
                             </div>
+                            <div class="col-1  d-none d-lg-block"></div>
                         </div>
-                        <div class="row justify-content-lg-evenly mt-4 mt-lg-5">
+                        <div class="solution-cards-row-2">
+                        <div class="row justify-content-lg-between">
                             <div class="col-sm-4 col-md-4 col-lg-3">
                                 <div class="solutions-card-wrapper">
                                 <div class="solutions-card ">
@@ -296,7 +300,9 @@
                                 </div>
                             </div>
                             <div class="col-sm-3"></div>
+                            <div class="col-sm-1 d-none d-lg-block"></div>
                         </div>
+                    </div>
                         <div class="solution-btn">
                             <a href="#">more details</a>
                         </div>
@@ -445,7 +451,7 @@
         <footer>
             <div class="container">
                 <div class="row">
-                    <div class="col-sm-2">
+                    <div class="col-sm-3">
                         <a href="index.html" class="footer-logo"><img src="/assets/images/footer-logo.webp" alt="iM3NY-logo"></a>
                     </div>
                     <div class="col-sm-6">
@@ -473,19 +479,21 @@
                             </ul>
                         </div>
                         <div class="col-sm-4">
-                            <div class="row">
-                                <div class="col-6">
-                                    <ul class="footer-links p-0">
-                                        <li><a href="about.html">About Us</a></li>
-                                        <li><a href="products.html">Products</a></li>
-                                        <li><a href="media.html">Media</a></li>
-                                    </ul>
-                                </div>
-                                <div class="col-6">
-                                    <ul class="footer-links">
-                                        <li><a href="#">Careers</a></li>
-                                        <li><a href="contact.html">Contact Us</a></li>
-                                    </ul>
+                            <div class="footer-links-wrapper">
+                                <div class="row">
+                                    <div class="col-5">
+                                        <ul class="footer-links p-0">
+                                            <li><a href="about.html">About Us</a></li>
+                                            <li><a href="products.html">Products</a></li>
+                                            <li><a href="media.html">Media</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-7">
+                                        <ul class="footer-links">
+                                            <li><a href="#">Careers</a></li>
+                                            <li><a href="contact.html">Contact Us</a></li>
+                                        </ul>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -507,6 +515,7 @@
     </section>
     <!-- Bootstrap Javascript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/main.js"></script>
 </body>
 
 </html

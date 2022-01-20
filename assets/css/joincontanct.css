@@ -49,7 +49,6 @@ html {
     box-sizing: border-box;
 }
 
-
 /*=======NAVBAR STYLING STARTS======== */
 
 .navbar {
@@ -129,7 +128,7 @@ html {
 /*=======HERO SECTION STYLING STARTS======== */
 
 .join-contact-title {
-    margin-top: 9rem;
+    margin-top: 6rem;
     text-align: center;
 }
 
@@ -175,6 +174,7 @@ html {
 }
 
 .contact-form-wrapper .message-box textarea {
+    padding-top:.8rem;
     height: 7.5rem;
     resize: unset;
 }
@@ -356,7 +356,7 @@ footer .footer-contact-info li {
 }
 
 footer .footer-contact li:nth-child(2) {
-    margin: .3rem 0;
+    margin: .8rem 0 .3rem 0;
 }
 
 footer .footer-contact li:nth-child(2) a,
@@ -365,17 +365,19 @@ footer .footer-contact li:nth-child(3) a {
 }
 
 footer .footer-links li:nth-child(2) {
-    margin: .5rem 0;
+    margin: 1.1rem 0;
 }
 
 footer .footer-links li a,
 footer .footer-mailbox li:nth-child(1) {
-    font: 1.2rem gentona-bold;
+    font: 1.2rem gentona-medium;
     color: #fff;
 }
 
+
 footer .footer-mailbox li:nth-child(2) {
     display: flex;
+    margin-top: .375rem;
 }
 
 footer .footer-mailbox li:nth-child(2) button[type="submit"] {
@@ -422,8 +424,22 @@ footer .footer-mailbox li:nth-child(2) i {
     .navbar .navbar-nav .nav-item {
         margin-right: 0.3rem;
     }
+    /* footer {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+    } */
+    
     .footer-icons {
         margin-left: 1.5rem;
+    }
+
+    footer .footer-links li a,
+    footer .footer-mailbox li:nth-child(1),
+    footer .footer-contact li,
+    footer .footer-contact li a {
+        font-size: 1.3rem;
     }
 }
 
@@ -440,11 +456,33 @@ footer .footer-mailbox li:nth-child(2) i {
     .navbar .navbar-brand img {
         width: 110px;
     }
+    /* footer {
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        height: 20vh;
+    } */
     footer .footer-logo img {
         width: 90px;
     }
-    .footer-icons {
-        margin-left: 1.5rem;
+
+    footer .footer-links li a,
+    footer .footer-mailbox li:nth-child(1),
+    footer .footer-contact li,
+    footer .footer-contact li a {
+        font-size: 1.1rem;
+    }
+
+    footer .footer-links li a,
+    footer .footer-mailbox li:nth-child(1),
+    footer .footer-contact li,
+    footer .footer-contact li a {
+        font-size: 1.3rem;
+    }
+
+    footer .footer-icons {
+        margin-left: 2rem;
     }
 }
 
@@ -493,15 +531,22 @@ footer .footer-mailbox li:nth-child(2) i {
     .input-checkbox label {
         font-size: 8px;
     }
-    .footer-links {
-        margin: 1.25rem 0;
+    footer{
+        padding: 3.5rem 2.8rem 3.5rem 2.8rem;
     }
+
+    .footer-links-wrapper {
+        margin: 2.6rem 0 1.4rem 0;
+    }
+
     footer .footer-icons {
         margin-top: 1.5rem;
     }
+
     footer .footer-icons a {
         margin-right: 1rem;
     }
+
     footer .footer-content {
         margin-top: 2.375rem;
     }
