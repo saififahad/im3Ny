@@ -14,7 +14,7 @@ setInterval(() =>{
         counter += 1;
         number.innerHTML = counter + "+";
     }
-}, 60);
+},0.1);
 setInterval(() =>{
     if(counter2 == 60){
         clearInterval();
@@ -23,7 +23,7 @@ setInterval(() =>{
         counter2 += 1;
         number2.innerHTML = counter2 + " kg";
     }
-}, 60);
+},89);
 setInterval(() =>{
     if(counter3 == 99){
         clearInterval();
@@ -32,4 +32,4 @@ setInterval(() =>{
         counter3 += 1;
         number3.innerHTML = counter3 + "%";
     }
-}, 60);
+},51);

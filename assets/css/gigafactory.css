@@ -188,6 +188,15 @@
          font: 1.2rem gentona-book;
          margin-top: .5rem;
      }
+
+     .factory-title{
+         text-align: center;
+         margin-top: .6rem
+     }
+
+     .factory-title p{
+         font: 1.3rem gentona-book;
+     }
      /*=======DESCRIPTION SECTION STYLING ENDS======== */
      /*=======COURTS SECTION STYLING STARTS======== */
      /* .courts {

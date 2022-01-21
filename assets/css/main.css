@@ -79,7 +79,7 @@
     }
 
     .navbar .navbar-nav .nav-item .nav-link {
-        font: 1.02rem gentona-medium;
+        font: 1.02rem gentona-bold;
     }
 
     .navbar .nav-contact {
@@ -625,6 +625,8 @@
     /* footer styling ends */
     /* Media query for tablets ipads portrait mode */
 
+    
+
     @media (min-width: 768px) and (max-width: 1024px) {
         html {
             font-size: 13px;
@@ -649,9 +651,9 @@
             margin-right: 0.3rem;
         }
 
-        .navbar .nav-contact .icon-border {
+        /* .navbar .nav-contact .icon-border {
             padding: 2px;
-        }
+        } */
 
         .products-content-2 .first-img {
             width: 36px;
@@ -695,6 +697,12 @@
         }
     }
 
+    @media(min-width: 993px) and (max-width: 1024px){
+        .solution-cards-row-2 {
+            margin-top: 4.5rem;
+        }
+    }
+
     /* Media query for low resolution tablets */
 
     @media (min-width: 576px) and (max-width: 767px) {
@@ -707,9 +715,9 @@
             margin-left: 1rem;
         }
 
-        .navbar .nav-contact {
+        /* .navbar .nav-contact {
             margin-right: 1rem;
-        }
+        } */
 
         .navbar .navbar-brand img {
             width: 110px;
@@ -773,8 +781,7 @@
             width: 100px;
         }
 
-        .navbar .navbar-nav .nav-item .nav-link,
-        .navbar .nav-contact .nav-contact-info a {
+        .navbar .navbar-nav .nav-item .nav-link{
             font-family: gentona-medium;
             font-size: 1.4rem;
         }
@@ -784,11 +791,11 @@
             margin-right: 0;
         }
 
-        .navbar .nav-contact {
+        /* .navbar .nav-contact {
             justify-content: center;
             margin-right: unset;
             margin-top: 10px;
-        }
+        } */
 
         .home-content-container .home-content .home-page-btn {
             width: 19.875rem;
@@ -808,6 +815,11 @@
         .homepage .overlay h3 {
             font-size: 2.5rem;
             line-height: 24px;
+        }
+
+        .solutions .solutions-card .solutions-card-overlay .solutions-card-icon .cell-img {
+            width: 1.4rem;
+            height: auto;
         }
 
         .wrapper {

@@ -1,33 +1,33 @@
         /* Importing fonts */
-        
+
         @font-face {
             font-family: gentona-bold;
             src: url("/assets/fonts/Gentona\ Bold.otf");
         }
-        
+
         @font-face {
             font-family: gentona-medium;
             src: url("/assets/fonts/Gentona\ Medium.otf");
         }
-        
+
         @font-face {
             font-family: gentona-thin;
             src: url("/assets/fonts/Gentona\ Thin.otf");
         }
-        
+
         @font-face {
             font-family: gentona-book;
             src: url("/assets/fonts/Gentona\ Book.otf");
         }
 
-        html{
+        html {
             font-size: 16px;
         }
-        
+
         * {
             box-sizing: border-box;
         }
-        
+
         .our-products-section {
             width: 100%;
             height: 75vh;
@@ -35,7 +35,7 @@
             background-size: cover;
             position: relative;
         }
-        
+
         .navbar {
             padding: 0;
             background-color: rgba(0, 0, 0, .305);
@@ -43,33 +43,33 @@
             border-bottom: .125rem solid #fff;
             z-index: 1000;
         }
-        
+
         .navbar .navbar-brand {
             margin-left: 4rem;
         }
-        
+
         .navbar .navbar-brand img {
             width: 140px;
         }
-        
+
         .navbar .navbar-nav .nav-item {
             margin-right: 1rem;
         }
-        
+
         .navbar .navbar-nav .nav-item:last-child {
             margin-right: 0;
         }
-        
+
         .navbar .navbar-nav .nav-item .nav-link {
             font: 1.02rem gentona-bold;
         }
-        
+
         .navbar .nav-contact {
             display: flex;
             align-items: center;
             margin-right: 4rem;
         }
-        
+
         .navbar .nav-contact .icon-border {
             display: inline-block;
             width: 3.375rem;
@@ -82,7 +82,7 @@
             padding: .1875rem;
             text-decoration: none;
         }
-        
+
         .navbar .nav-contact i {
             height: 100%;
             display: flex;
@@ -93,12 +93,12 @@
             background-color: #ED2024;
             border-radius: 50%;
         }
-        
+
         .navbar .nav-contact .nav-contact-info a {
             display: block;
             font: 1.125rem gentona-medium;
         }
-        
+
         .navbar .navbar-toggler {
             font-size: 2.6rem;
             color: #fff;
@@ -106,12 +106,12 @@
             border: none;
             padding: 0;
         }
-        
+
         .navbar .navbar-toggler:active,
         .navbar .navbar-toggler:focus {
             box-shadow: none;
         }
-        
+
         .products-content .content {
             width: 100%;
             position: absolute;
@@ -119,19 +119,19 @@
             right: 0;
             padding: 0 8.5rem;
         }
-        
+
         .products-content .content img {
-            margin-bottom: -3rem!important;
+            margin-bottom: -3rem !important;
         }
-        
+
         .products-carousel {
             margin-top: 5rem;
         }
 
-        .products-title-wrapper{
+        .products-title-wrapper {
             padding-bottom: 1rem;
         }
-        
+
         .products-content h1,
         .products .title h2 {
             font: 2.5rem gentona-bold;
@@ -140,7 +140,7 @@
             position: relative;
         }
 
-        
+
         .products-content .content h1::after,
         .products .title h2::after {
             content: '';
@@ -153,19 +153,20 @@
             left: 0;
         }
 
-        .products-content .content h1::after{
+        .products-content .content h1::after {
             width: 5rem;
         }
-        
+
         .nav-pills {
             margin-top: 4.5rem;
             margin-bottom: 4.375rem;
         }
-        
+
         .nav-item {
             position: relative;
             padding: 0;
         }
+
         /* .nav-pills .nav-link {
         font: 2rem gentona-book;
         color: #000;
@@ -173,21 +174,21 @@
         transition: 0.2s ease;
         text-transform: capitalize;
     } */
-        
+
         .nav-pills .nav-link {
             font: 1.625rem gentona-book;
-            color: #000!important;
+            color: #000 !important;
             text-transform: capitalize;
             line-height: 2rem;
             transition: 0.5s ease;
         }
-        
+
         .nav-pills .nav-link.active {
             font-family: gentona-bold;
             color: #000;
             background: transparent;
         }
-        
+
         .nav-pills .nav-link.active::after {
             content: '';
             display: inline-block;
@@ -198,38 +199,41 @@
             left: 0;
             background: #ED2024;
         }
+
         /* carousel styling starts */
-        
+
         .carousel-wrapper {
             display: flex;
             align-items: center;
         }
 
-        .carousel-content{
+        .carousel-content {
             padding: 0 3.5rem 0 5.5rem;
         }
-        
+
         .carousel-item img {
             max-width: 19rem;
             width: 100%;
             height: auto;
         }
+
         .carousel-content p:nth-child(1) {
             font: 1.3rem gentona-book;
             text-transform: capitalize;
             margin: 0;
         }
-        
+
         .carousel-content h2 {
             font: 2rem gentona-bold;
             /* margin: 1rem 0 .5rem 0; */
             margin: .5rem 0;
         }
-        
+
         .carousel-content p:nth-child(3) {
             font: 1.3rem gentona-book;
             margin: 0;
         }
+
         /* .caraousel-prev-btn button,
         .carousel-next-btn button {
             padding: 0 8px;
@@ -249,28 +253,28 @@
             background: #fff;
             border-radius: 50%;
         } */
-        
+
         .carousel-buttons {
             display: none;
             justify-content: center;
             align-items: center;
             margin-top: 18px;
         }
-        
+
         .carousel-buttons .caraousel-prev-btn {
             margin-right: 2rem;
         }
-        
+
         .carousel-buttons .caraousel-next-btn {
             margin-left: 2rem;
         }
-        
+
         .caraousel-prev-btn button,
         .carousel-next-btn button {
             border: none;
             background: transparent;
         }
-        
+
         .caraousel-prev-btn button i,
         .carousel-next-btn button i {
             width: 3rem;
@@ -283,22 +287,22 @@
             background: #fff;
             border-radius: 50%;
         }
-        
+
         .carousel-indicators {
             bottom: -4.75rem;
         }
-        
+
         .carousel-indicators [data-bs-target] {
             width: .625rem;
             height: .625rem;
             background-color: #C4E0FF;
             border-radius: 50%;
         }
-        
+
         .carousel-indicators [data-bs-target].active {
             background-color: #ED2024;
         }
-        
+
         .carousel-content a {
             display: inline-block;
             width: 12.5rem;
@@ -313,43 +317,44 @@
             text-align: center;
             line-height: 2.25rem;
         }
-        
+
         .carousel-content a:nth-child(4) {
             background-color: #ED2024;
             margin-right: 1.25rem;
         }
-        
+
         .carousel-content a:nth-child(5) {
             background: transparent;
             border: .125rem solid #ED2024;
             color: #ED2024;
         }
+
         /* Carousel styling ends */
         /* our products styling starts*/
-        
+
         .products {
             display: none;
             margin-top: 8rem;
         }
-        
+
         /* .products .title h1 span {
             font-size: 2.1875rem;
         } */
-        
+
         .our-products-content h3 {
             font: 1.6rem gentona-bold;
             text-transform: capitalize;
         }
-        
+
         .our-products-content p {
             font: 1.3rem gentona-book;
             text-transform: capitalize;
         }
-        
+
         .products-btn {
             margin-top: 2.25rem;
         }
-        
+
         .products-btn a {
             display: block;
             font: .875rem gentona-medium;
@@ -362,9 +367,10 @@
             line-height: 15px;
             text-decoration: none;
         }
+
         /* our products styling ends */
         /* products middle section styling starts */
-        
+
         .products-middle-section {
             background-image: linear-gradient(to right, rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)), url("/assets/images/products_middle.webp");
             background-size: cover;
@@ -373,31 +379,33 @@
             padding: 3rem 0 2rem 0;
             color: #fff;
         }
-        
+
         .product-middle-content h2 {
             font: 6.25rem gentona-bold;
         }
-        
+
         .product-middle-content p {
             font: 1.6875rem gentona-book;
         }
+
         /* products middle section styling ends */
         /* table section styling starts */
-        
+
         .table-section {
             margin-top: 7.4rem;
         }
-        .table-responsive{
+
+        .table-responsive {
             margin-top: 3.875rem;
             padding: 0 4.5rem;
         }
-        
+
         .table-section .title h3 {
             font: 1.8rem gentona-bold;
             line-height: 2.5rem;
             text-transform: capitalize;
         }
-        
+
         .table-section .title h3::after {
             content: '';
             width: 6rem;
@@ -405,7 +413,7 @@
             display: block;
             background-color: #ED2024;
         }
-        
+
         .table,
         th,
         td {
@@ -413,108 +421,114 @@
             text-transform: capitalize;
             text-align: center;
         }
-        
+
         th {
             font: 1.375rem gentona-bold;
             text-align: center;
         }
-        
+
         td {
             color: #000;
             font: 1.1rem gentona-book;
         }
+
         /* table section styling ends */
-        
+
         .solutions-tabs-wrapper .nav-tabs,
         .nav-link {
-            border: none!important;
+            border: none !important;
         }
-        
+
         .solutions-tabs-wrapper .nav-item {
             margin-right: 30px;
         }
-        
+
         .solutions-tabs-wrapper .tab-content {
             margin-top: 6.625rem;
         }
-        
+
         .solutions-tab {
             text-align: center;
         }
-        
+
         .solutions-tab .red-img {
             display: none;
         }
-        
+
         .solutions-tab-img .first-img,
         .solutions-tab-img .fourth-img {
             width: 34px;
         }
-        
+
         .solutions-tab-img .third-img {
             width: 28px;
         }
-        
+
         .solutions-tab-img .second-img {
             width: 39px;
         }
-        
+
+        .solutions-tab-img .fifth-img {
+            width: 18.5px;
+        }
+
         .solutions-tabs-wrapper .nav-tabs .nav-link.active .solutions-tab-img img:nth-child(1) {
             display: none;
         }
-        
+
         .solutions-tabs-wrapper .nav-tabs .nav-link.active .solutions-tab-img img:nth-child(2) {
             display: inline-block;
         }
-        
+
         .solutions-tabs-wrapper .nav-tabs .nav-link.active .solutions-tab-title h2 {
             font-family: gentona-bold;
             color: #000;
         }
 
-        .solutions-tab-content{
+        .solutions-tab-content {
             height: 100%;
             display: flex;
             flex-direction: column;
             justify-content: center;
         }
-        
+
         .solutions-tab-title h2 {
             font: 2rem gentona-book;
             color: #B1B1B1;
         }
-        
+
         .solutions-tab-content h2 {
             color: #ED2024;
             font: 2rem gentona-bold;
         }
-        
+
         .solutions-tab-content p {
             font: 1.38rem gentona-book;
         }
-        
+
         .solutions-info-section {
             margin-top: 7.25rem;
         }
-        
+
         .carousel-container {
             display: none;
             padding: 0 3.75rem;
         }
-        
+
         .carousel-container .solutions-tab-title h2 {
             color: #000;
         }
-        
+
         .carousel-container .solutions-tab-content {
             margin-top: 2rem;
         }
-        
+
         .carousel-container .carousel-item .solutions-tab-content-img img {
             max-width: unset;
         }
+
         /* footer styling starts*/
-        
+
         footer {
             margin-top: 6.25rem;
             background-image: linear-gradient(to right, rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url("/assets/images/footer.webp");
@@ -522,21 +536,21 @@
             background-position: center;
             padding: 5rem 2.5rem 5rem 2.5rem;
         }
-    
+
         .footer-logo img {
             width: 110px;
         }
-    
+
         footer .footer-icons a {
             margin-right: 1.5rem;
             color: #000;
             text-decoration: none;
         }
-    
+
         footer .footer-icons a:nth-child(4) {
             margin-right: 0;
         }
-    
+
         footer .footer-icons i {
             width: 2.5rem;
             height: 2.5rem;
@@ -547,69 +561,69 @@
             text-align: center;
             cursor: pointer;
         }
-    
+
         footer .footer-content {
             margin-top: 3.375rem;
         }
-    
+
         footer ul {
             margin: 0;
         }
-    
+
         footer ul li {
             list-style: none;
             padding: 0;
         }
-    
+
         footer ul li a {
             text-decoration: none;
         }
-    
+
         footer .footer-contact {
             padding: 0;
         }
-    
+
         footer .footer-contact li,
         footer .footer-contact li a {
             color: #fff;
             font: 1.2rem gentona-book;
         }
-    
+
         footer .footer-contact-info li {
             line-height: 1.25rem;
         }
-    
+
         footer .footer-contact li:nth-child(2) {
             margin: .8rem 0 .3rem 0;
         }
-    
+
         footer .footer-contact li:nth-child(2) a,
         footer .footer-contact li:nth-child(3) a {
             color: #ED2024;
         }
-    
+
         footer .footer-links li:nth-child(2) {
             margin: 1.1rem 0;
         }
-    
+
         footer .footer-links li a,
         footer .footer-mailbox li:nth-child(1) {
             font: 1.2rem gentona-medium;
             color: #fff;
         }
-    
-    
+
+
         footer .footer-mailbox li:nth-child(2) {
             display: flex;
             margin-top: .375rem;
         }
-    
+
         footer .footer-mailbox li:nth-child(2) button[type="submit"] {
             border: none;
             border-radius: 0 .25rem .25rem 0;
             overflow: hidden;
         }
-    
+
         footer .footer-mailbox li:nth-child(2) input[type="email"] {
             width: 12.4rem;
             border: none;
@@ -618,7 +632,7 @@
             height: 2.8125rem;
             padding: 0 1rem;
         }
-    
+
         footer .footer-mailbox li:nth-child(2) i {
             color: #fff;
             width: 3.125rem;
@@ -628,56 +642,75 @@
             text-align: center;
             cursor: pointer;
         }
+
         /* footer styling ends */
         /* Media queries for tablets ipads portrait mode */
-        
+
         @media (min-width: 768px) and (max-width: 1024px) {
             html {
                 font-size: 12px;
             }
+
             .our-products-section {
                 height: 45vh;
             }
+
             .navbar .navbar-brand img {
                 width: 130px;
             }
+
             .navbar .navbar-brand {
                 margin-left: 1.5rem;
             }
+
             .navbar .nav-contact {
                 margin-right: 1.5rem;
             }
-            .products-content .content h1::after{
+
+            .products-content .content h1::after {
                 width: 9rem;
             }
-            .carousel-content{
+
+            .solutions-tab-title h2 {
+                font: 1.8rem gentona-book;
+            }
+
+            .carousel-content {
                 padding: 0 1.5rem 0 2.5rem;
             }
+
             .carousel-indicators {
                 bottom: -3.4rem;
             }
+
             .products {
                 display: block;
             }
+
             .products-content .content {
                 padding: 0 5.5rem;
             }
+
             .products-middle-section {
                 margin-top: 6rem;
             }
+
             .product-middle-content .first-img {
                 width: 36px;
             }
+
             .product-middle-content .second-img {
                 width: 98px;
             }
+
             .product-middle-content .third-img {
                 width: 70px;
             }
+
             .footer-icons {
                 margin-left: 1.5rem;
             }
-    
+
             footer .footer-links li a,
             footer .footer-mailbox li:nth-child(1),
             footer .footer-contact li,
@@ -685,183 +718,225 @@
                 font-size: 1.3rem;
             }
         }
+
         /* Media queries for tablets ipad landscape mode */
-        
+
         @media (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
             .our-products-section {
                 height: 75vh;
             }
         }
+
         /* Media queries for small resolution tablets */
-        
+
         @media (min-width: 576px) and (max-width: 767px) {
             html {
                 font-size: 10px;
             }
+
             .our-products-section {
                 height: 45vh;
             }
+
             .navbar .navbar-brand {
                 margin-left: 1.5rem;
             }
+
             .navbar .navbar-brand img {
                 width: 110px;
             }
+
+            .solutions-tab-title h2 {
+                font: 1.8rem gentona-book;
+            }
+
             .navbar .nav-contact {
                 margin-right: 1.5rem;
             }
+
             .products {
                 display: block;
             }
+
             .product-middle-content .first-img {
                 width: 36px;
             }
+
             .product-middle-content .second-img {
                 width: 98px;
             }
+
             .product-middle-content .third-img {
                 width: 70px;
             }
-            .carousel-content{
+
+            .carousel-content {
                 padding: 0 .5rem 0 1.5rem;
             }
+
             .carousel-indicators {
                 bottom: -5.75rem;
             }
+
+
             footer .footer-logo img {
                 width: 90px;
             }
-    
+
             footer .footer-links li a,
             footer .footer-mailbox li:nth-child(1),
             footer .footer-contact li,
             footer .footer-contact li a {
                 font-size: 1.1rem;
             }
-    
+
             footer .footer-links li a,
             footer .footer-mailbox li:nth-child(1),
             footer .footer-contact li,
             footer .footer-contact li a {
                 font-size: 1.3rem;
             }
-    
+
             footer .footer-icons {
                 margin-left: 2rem;
             }
         }
-        
+
         @media (min-width: 576px) and (max-width: 767px) and (orientation: landscape) {
             .our-products-section {
                 height: 75vh;
             }
         }
+
         /* Media queries for mobile devices */
-        
+
         @media (max-width: 575px) {
             html {
                 font-size: 11px;
             }
+
             .our-products-section {
                 height: 30vh;
             }
+
             .navbar .navbar-brand {
                 margin-left: 1.3rem;
             }
+
             .navbar .navbar-brand img {
                 width: 100px;
             }
+
             .navbar .navbar-nav .nav-item .nav-link,
             .navbar .nav-contact .nav-contact-info a {
                 font-family: gentona-medium;
                 font-size: 1.4rem;
             }
+
             .navbar .nav-contact {
                 justify-content: center;
                 margin-right: unset;
                 margin-top: 10px;
             }
+
             .navbar .nav-contact .icon-border {
                 padding: 2px;
             }
+
             .navbar .navbar-nav .nav-item {
                 margin-top: .6rem;
                 margin-right: 0;
             }
 
-            .products-content h1{
+            .products-content h1 {
                 font-size: 1.9rem;
             }
 
-            .products-content .content h1::after{
+            .products-content .content h1::after {
                 width: 9rem;
             }
+
             .products-content .content {
                 padding: 0 2.5rem;
             }
+
             .products-content .content h1 span::after {
                 width: 60%;
             }
+
             .product-middle-content.middle {
                 margin: 30px 0;
             }
+
             .product-middle-content .first-img {
                 width: 36px;
             }
+
             .product-middle-content .second-img {
                 width: 98px;
             }
+
             .product-middle-content .third-img {
                 width: 70px;
             }
+
             .solutions-tabs-wrapper {
                 display: none;
             }
+
             .solutions-tab-content-img {
                 margin-top: 1.4rem;
             }
-            .carousel-content{
+
+            .carousel-content {
                 padding: 0;
             }
+
             .carousel-wrapper {
                 display: block;
                 padding: 0 2.3rem;
                 align-items: unset;
             }
+
             .carousel-container {
                 display: block;
             }
+
             .carousel-buttons {
                 display: flex;
             }
+
             .carousel-indicators {
                 display: none;
             }
+
             .product-middle-content {
                 padding: 0 5rem;
             }
-            footer{
+
+            footer {
                 padding: 3.5rem 2.8rem 3.5rem 2.8rem;
             }
-    
+
             .footer-links-wrapper {
                 margin: 2.6rem 0 1.4rem 0;
             }
-    
+
             footer .footer-icons {
                 margin-top: 1.5rem;
             }
-    
+
             footer .footer-icons a {
                 margin-right: 1rem;
             }
-    
+
             footer .footer-content {
                 margin-top: 2.375rem;
             }
         }
+
         /* Media queries for mobile devices landscape mode */
-        
+
         @media (max-width: 575px) and (orientation: landscape) {
             .our-products-section {
                 height: 60vh;
