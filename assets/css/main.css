@@ -60,18 +60,26 @@
         backdrop-filter: blur(.2rem);
         border-bottom: .125rem solid #fff;
         z-index: 1000;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 60px;
     }
 
     .navbar .navbar-brand {
-        margin-left: 4rem;
+        margin-left: 4.01rem;
+        display: flex;
+        align-items: center;
     }
 
     .navbar .navbar-brand img {
         width: 140px;
+        position: absolute;
     }
 
     .navbar .navbar-nav .nav-item {
-        margin-right: 1rem;
+        margin-right: 1.0625rem;
     }
 
     .navbar .navbar-nav .nav-item:last-child {
@@ -79,42 +87,7 @@
     }
 
     .navbar .navbar-nav .nav-item .nav-link {
-        font: 1.02rem gentona-bold;
-    }
-
-    .navbar .nav-contact {
-        display: flex;
-        align-items: center;
-        margin-right: 4rem;
-    }
-
-    .icon-border {
-        width: 3rem;
-        height: 3rem;
-        border-radius: 50%;
-        margin-right: .5rem;
-        border: 3px solid #fff;
-    }
-
-    .icon-border .a {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        width: 100%;
-        height: 100%;
-        background: #ED2024;
-        text-decoration: none;
-        border-radius: 50%;
-        color: #fff;
-    }
-
-    .icon-border .a i {
-        color: #fff;
-    }
-
-    .navbar .nav-contact .nav-contact-info a {
-        display: block;
-        font: 1.125rem gentona-medium;
+        font: 1.09rem gentona-bold;
     }
 
     .navbar .navbar-toggler {
@@ -773,11 +746,16 @@
             font-size: 11px;
         }
 
+        .navbar {
+            height: auto;
+        }
+
         .navbar .navbar-brand {
             margin-left: 1.3rem;
         }
 
         .navbar .navbar-brand img {
+            position: unset;
             width: 100px;
         }
 

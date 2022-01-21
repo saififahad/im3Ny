@@ -55,14 +55,22 @@
     backdrop-filter: blur(.2rem);
     border-bottom: .125rem solid #fff;
     z-index: 1000;
+    height: 60px;
+    position: absolute;
+    top:0;
+    left: 0;
+    width: 100%;
 }
 
 .navbar .navbar-brand {
     margin-left: 4rem;
+    display: flex;
+    align-items: center;
 }
 
 .navbar .navbar-brand img {
     width: 140px;
+    position: absolute;
 }
 
 .navbar .navbar-nav .nav-item {
@@ -416,7 +424,7 @@ footer .footer-mailbox li:nth-child(2) i {
         font-size: 13px;
     }
     .navbar .navbar-brand {
-        margin-left: 1rem;
+        margin-left: 1.5rem;
     }
     .navbar .navbar-brand img {
         width: 130px;
@@ -450,7 +458,7 @@ footer .footer-mailbox li:nth-child(2) i {
         font-size: 10px;
     }
     .navbar .navbar-brand {
-        margin-left: 1rem;
+        margin-left: 1.3rem;
     }
     .navbar .navbar-brand img {
         width: 110px;
@@ -494,10 +502,14 @@ footer .footer-mailbox li:nth-child(2) i {
     html {
         font-size: 11px;
     }
+    .navbar{
+        height: auto;
+    }
     .navbar .navbar-brand {
-        margin-left: 1.3rem;
+        margin-left: 1.5rem;
     }
     .navbar .navbar-brand img {
+        position: unset;
         width: 100px;
     }
     .navbar .navbar-nav .nav-item .nav-link,
