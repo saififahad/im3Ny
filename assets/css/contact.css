@@ -75,8 +75,24 @@
  }
 
  .navbar .navbar-nav .nav-item .nav-link {
-     font: 1.02rem gentona-bold;
+     font: 1.2rem gentona-bold;
+     position: relative;
  }
+
+ .navbar .navbar-nav .nav-link::after{
+    content: '';
+    width: 0;
+    height: 3px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    transition: 0.2s ease;
+    background: #ed2024;
+} 
+
+.navbar .navbar-nav .nav-link:hover::after{
+      width: 100%;
+  }
 
  .navbar .nav-contact {
      display: flex;
@@ -462,7 +478,8 @@
      .navbar .navbar-nav .nav-item .nav-link,
      .navbar .nav-contact .nav-contact-info a {
          font-family: gentona-medium;
-         font-size: 1.4rem;
+         font-size: 1.5rem;
+         display: inline-block;
      }
 
      .navbar .navbar-nav .nav-item {

@@ -76,8 +76,24 @@
 }
 
 .navbar .navbar-nav .nav-item .nav-link {
-    font: 1.02rem gentona-bold;
+    font: 1.2rem gentona-bold;
+    position: relative;
 }
+
+.navbar .navbar-nav .nav-link::after{
+    content: '';
+    width: 0;
+    height: 3px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    transition: 0.2s ease;
+    background: #ed2024;
+} 
+
+.navbar .navbar-nav .nav-link:hover::after{
+      width: 100%;
+  }
 
 .navbar .nav-contact {
     display: flex;
@@ -181,6 +197,7 @@
     cursor: pointer;
 }
 
+
 .media-card-wrapper .media-card:hover {
     box-shadow: 0 0 14px rgba(0, 0, 0, 0.25);
 }
@@ -193,8 +210,12 @@
     width: 1rem;
     margin-right: .25rem;
     cursor: pointer;
+    transition: all 0.2s ease;
 }
 
+#down-arrow.active{
+    transform: rotate(180deg);
+}
 .media-cards-container .icons img:nth-child(2) {
     width: 1.625rem;
     cursor: pointer;
@@ -496,9 +517,6 @@ footer .footer-mailbox li:nth-child(2) i {
     .navbar{
         padding: .2rem 1rem;
     }
-    .navbar .navbar-brand {
-        margin-left: 1.5rem;
-    }
     .navbar .navbar-brand img {
         position: unset;
         width: 100px;
@@ -506,7 +524,8 @@ footer .footer-mailbox li:nth-child(2) i {
     .navbar .navbar-nav .nav-item .nav-link,
     .navbar .nav-contact .nav-contact-info a {
         font-family: gentona-medium;
-        font-size: 1.4rem;
+        font-size: 1.5rem;
+        display: inline-block;
     }
     .navbar .navbar-nav .nav-item {
         margin-top: .6rem;

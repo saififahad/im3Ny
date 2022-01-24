@@ -74,7 +74,23 @@ video {
 }
 
 .navbar .navbar-nav .nav-item {
+  position: relative;
   margin-right: 1.0625rem;
+}
+
+.navbar .navbar-nav .nav-link::after{
+  content: '';
+  width: 0;
+  height: 3px;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transition: 0.2s ease;
+  background: #ed2024;
+} 
+
+.navbar .navbar-nav .nav-link:hover::after{
+  width: 100%;
 }
 
 .navbar-nav{
@@ -86,7 +102,9 @@ video {
 }
 
 .navbar .navbar-nav .nav-item .nav-link {
-  font: 1.09rem gentona-bold;
+  font: 1.2rem gentona-bold;
+  position: relative;
+  /* padding: 0; */
 }
 
 .navbar .navbar-toggler {
@@ -766,12 +784,17 @@ footer .footer-mailbox li:nth-child(2) i {
 
   .navbar .navbar-nav .nav-item .nav-link {
     font-family: gentona-medium;
-    font-size: 1.4rem;
+    font-size: 1.5rem;
+    display: inline-block;
   }
 
   .navbar .navbar-nav .nav-item {
     margin-top: 0.6rem;
     margin-right: 0;
+  }
+
+  .navbar .navbar-nav .nav-link{
+    display: inline-block;
   }
 
   .home-content-container .home-content .home-page-btn {
