@@ -30,38 +30,34 @@
 
         .our-products-section {
             width: 100%;
-            height: 75vh;
-            background-image: url("/assets/images/banner2.webp");
             background-size: cover;
             position: relative;
         }
 
         .navbar {
-            padding: 0;
-            background-color: rgba(0, 0, 0, .305);
-            backdrop-filter: blur(.2rem);
-            border-bottom: .125rem solid #fff;
-            z-index: 1000;
-            height: 60px;
+            width: 100%;
+            padding: 0.5rem 3rem;
             position: absolute;
             top: 0;
             left: 0;
-            width: 100%;
+            z-index: 1000;
         }
 
         .navbar .navbar-brand {
-            margin-left: 4rem;
             display: flex;
             align-items: center;
         }
 
         .navbar .navbar-brand img {
             width: 140px;
-            position: absolute;
         }
 
         .navbar .navbar-nav .nav-item {
             margin-right: 1rem;
+        }
+
+        .navbar .navbar-nav{
+            margin-left: auto;
         }
 
         .navbar .navbar-nav .nav-item:last-child {
@@ -72,45 +68,9 @@
             font: 1.02rem gentona-bold;
         }
 
-        /* .navbar .nav-contact {
-            display: flex;
-            align-items: center;
-            margin-right: 4rem;
-        }
-
-        .navbar .nav-contact .icon-border {
-            display: inline-block;
-            width: 3.375rem;
-            height: 3.375rem;
-            border: 2px solid #fff;
-            border-radius: 50%;
-            margin-right: .625rem;
-            cursor: pointer;
-            box-sizing: content-box;
-            padding: .1875rem;
-            text-decoration: none;
-        }
-
-        .navbar .nav-contact i {
-            height: 100%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-size: 1rem;
-            color: #fff;
-            background-color: #ED2024;
-            border-radius: 50%;
-        }
-
-        .navbar .nav-contact .nav-contact-info a {
-            display: block;
-            font: 1.125rem gentona-medium;
-        } */
-
         .navbar .navbar-toggler {
             font-size: 2.6rem;
             color: #fff;
-            margin-right: 1.3rem;
             border: none;
             padding: 0;
         }
@@ -119,6 +79,17 @@
         .navbar .navbar-toggler:focus {
             box-shadow: none;
         }
+
+        .landing-section-img{
+            height: 70vh;
+        }
+
+        .landing-section-img img{
+            width: 100%;
+            height: 100%;
+        }
+
+        /* .products-title-wrapper */
 
         .products-content .content {
             width: 100%;
@@ -137,7 +108,10 @@
         }
 
         .products-title-wrapper {
-            padding-bottom: 1rem;
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            padding: 0 0 4rem 5rem;
         }
 
         .products-content h1,
@@ -659,20 +633,12 @@
                 font-size: 12px;
             }
 
-            .our-products-section {
-                height: 45vh;
-            }
-
             .navbar .navbar-brand img {
                 width: 130px;
             }
 
-            .navbar .navbar-brand {
-                margin-left: 1.5rem;
-            }
-
-            .navbar .nav-contact {
-                margin-right: 1.5rem;
+            .landing-section-img{
+                height: unset;
             }
 
             .products-content .content h1::after {
@@ -727,14 +693,6 @@
             }
         }
 
-        /* Media queries for tablets ipad landscape mode */
-
-        @media (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
-            .our-products-section {
-                height: 75vh;
-            }
-        }
-
         /* Media queries for small resolution tablets */
 
         @media (min-width: 576px) and (max-width: 767px) {
@@ -742,24 +700,16 @@
                 font-size: 10px;
             }
 
-            .our-products-section {
-                height: 45vh;
-            }
-
-            .navbar .navbar-brand {
-                margin-left: 1.5rem;
-            }
-
             .navbar .navbar-brand img {
                 width: 110px;
             }
 
-            .solutions-tab-title h2 {
-                font: 1.8rem gentona-book;
+            .landing-section-img{
+                height: unset;
             }
 
-            .navbar .nav-contact {
-                margin-right: 1.5rem;
+            .solutions-tab-title h2 {
+                font: 1.8rem gentona-book;
             }
 
             .products {
@@ -809,13 +759,6 @@
                 margin-left: 2rem;
             }
         }
-
-        @media (min-width: 576px) and (max-width: 767px) and (orientation: landscape) {
-            .our-products-section {
-                height: 75vh;
-            }
-        }
-
         /* Media queries for mobile devices */
 
         @media (max-width: 575px) {
@@ -823,45 +766,29 @@
                 font-size: 11px;
             }
             .navbar {
-                height: auto;
-            }
+                padding: .2rem 1rem;
+              }
     
             .navbar .navbar-brand img {
                 width: 140px;
-                position: unset;
-            }
-
-            .our-products-section {
-                height: 30vh;
-            }
-
-            .navbar .navbar-brand {
-                margin-left: 1.3rem;
             }
 
             .navbar .navbar-brand img {
                 width: 100px;
             }
 
-            .navbar .navbar-nav .nav-item .nav-link,
-            .navbar .nav-contact .nav-contact-info a {
+            .navbar .navbar-nav .nav-item .nav-link {
                 font-family: gentona-medium;
                 font-size: 1.4rem;
-            }
-
-            .navbar .nav-contact {
-                justify-content: center;
-                margin-right: unset;
-                margin-top: 10px;
-            }
-
-            .navbar .nav-contact .icon-border {
-                padding: 2px;
             }
 
             .navbar .navbar-nav .nav-item {
                 margin-top: .6rem;
                 margin-right: 0;
+            }
+
+            .landing-section-img{
+                height: unset;
             }
 
             .products-content h1 {
@@ -878,6 +805,10 @@
 
             .products-content .content h1 span::after {
                 width: 60%;
+            }
+
+            .products-title-wrapper{
+                padding: 0 0 2rem 1.8rem;
             }
 
             .product-middle-content.middle {
@@ -948,13 +879,5 @@
 
             footer .footer-content {
                 margin-top: 2.375rem;
-            }
-        }
-
-        /* Media queries for mobile devices landscape mode */
-
-        @media (max-width: 575px) and (orientation: landscape) {
-            .our-products-section {
-                height: 60vh;
             }
         }

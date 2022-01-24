@@ -47,12 +47,8 @@
      }
      
      .navbar {
-         padding: 0;
-         background-color: rgba(0, 0, 0, .305);
-         backdrop-filter: blur(.2rem);
-         border-bottom: .125rem solid #fff;
+         padding: .5rem 3rem;
          z-index: 1000;
-         height: 60px;
          position: absolute;
          top: 0;
          left: 0;
@@ -60,14 +56,12 @@
      }
 
      .navbar .navbar-brand{
-         margin-left: 4rem;
          display: flex;
          align-items: center;
      }
      
      .navbar .navbar-brand img {
          width: 140px;
-         position: absolute;
      }
      
      .navbar .navbar-nav .nav-item {
@@ -81,39 +75,9 @@
      .navbar .navbar-nav .nav-item .nav-link {
          font: 1.02rem gentona-bold;
      }
-     
-     .navbar .nav-contact {
-         display: flex;
-         align-items: center;
-     }
-     
-     .navbar .nav-contact .icon-border {
-         display: inline-block;
-         width: 3.375rem;
-         height: 3.375rem;
-         border: 2px solid #fff;
-         border-radius: 50%;
-         margin-right: .625rem;
-         cursor: pointer;
-         box-sizing: content-box;
-         padding: .1875rem;
-     }
-     
-     .navbar .nav-contact .fas {
-         width: 100%;
-         height: 100%;
-         display: flex;
-         justify-content: center;
-         align-items: center;
-         font-size: 1rem;
-         color: #fff;
-         background-color: #ED2024;
-         border-radius: 50%;
-     }
-     
-     .navbar .nav-contact .nav-contact-info a {
-         display: block;
-         font: 1.125rem gentona-medium;
+
+     .navbar-nav{
+         margin-left: auto;
      }
      
      .navbar .navbar-toggler {
@@ -121,7 +85,6 @@
          color: #fff;
          border: none;
          padding: 0;
-         margin-right: 1.3rem;
      }
      
      .navbar .navbar-toggler:active,
@@ -211,39 +174,6 @@
          font: 1.3rem gentona-medium;
      }
      /*=======DESCRIPTION SECTION STYLING ENDS======== */
-     /*=======COURTS SECTION STYLING STARTS======== */
-     /* .courts {
-         background-image: linear-gradient(to right, rgba(0, 0, 0, .5), rgba(0, 0, 0, .5)), url('/assets/images/products_middle.webp');
-         background-size: cover;
-         background-position: center;
-         padding: 3.125rem 0;
-         margin-top: 4.375rem;
-     } */
-     /* .court-img {
-         width: 100%;
-         height: 100%;
-         display: flex;
-         justify-content: center;
-         align-items: center;
-         flex-direction: column;
-         border-left: .3125rem solid #fff;
-     } */
-     /* .court-img img {
-         max-width: 250px;
-         width: 100%;
-         height: auto;
-     } */
-     /* .court-img h2:nth-child(2) {
-         font: 2.5rem gentona-bold;
-         color: #fff;
-     }
-     
-     .court-img h2:nth-child(3) {
-         font: 1.75rem gentona-bold;
-         line-height: 1.75rem;
-         color: #fff;
-     } */
-     /*=======COURTS SECTION STYLING ENDS======== */
      /*=======CLOCK SECTION STYLING STARTS======== */
      
      .clock {
@@ -402,9 +332,6 @@
          html {
              font-size: 13px;
          }
-         .navbar .navbar-brand {
-            margin-left: 1.5rem;
-        }
          .navbar .navbar-brand img {
              width: 130px;
          }
@@ -420,18 +347,6 @@
         .clock-section-row{
             padding: 0 .8rem;
         }
-         /* .description-content h2 {
-             font: 1.5rem gentona-bold;
-         }
-         .description-content p {
-             font: 1.2rem gentona-book;
-         } */
-         .cell-img img {
-             width: 100px;
-         }
-         .clock-img img {
-             width: 115px;
-         }
          .footer-icons {
             margin-left: 1.5rem;
         }
@@ -450,10 +365,6 @@
              font-size: 10px;
          }
 
-         .navbar .navbar-brand{
-             margin-left: 1.3rem;
-         }
-
          .navbar .navbar-brand img {
              width: 110px;
          }
@@ -466,12 +377,6 @@
         .clock-section-row{
             padding: 0 3.1875rem;
         }
-         .cell-img img {
-             width: 70px;
-         }
-         .clock-img img {
-             width: 80px;
-         }
          footer .footer-logo img {
             width: 90px;
         }
@@ -501,12 +406,9 @@
              font-size: 11px;
          }
          .navbar {
-             height: auto;
-         }
+            padding: .2rem 1rem;
+          }
 
-         .navbar .navbar-brand{
-             margin-left: 1.5rem;
-         }
          .navbar .navbar-brand img {
              width: 100px;
              position: unset;
@@ -560,23 +462,12 @@
          .description-content {
              padding: 0 0 0 3rem;
          }
-         .cell-img img {
-             width: 88px;
-         }
-         .clock-img img {
-             width: 100px;
-         }
          .clock-left-section {
              padding: 0 30px;
          }
          .clock-section-content {
              padding: 0 16px;
          }
-         /* .clock-img h2,
-         .cell-img h2 {
-             font: 2.5rem gentona-bold;
-             text-transform: lowercase;
-         } */
          footer{
             padding: 3.5rem 2.8rem 3.5rem 2.8rem;
         }
@@ -597,12 +488,4 @@
             margin-top: 2.375rem;
         }
      }
-     
-     @media(max-width: 355px) {
-         .cell-img img {
-             width: 80px;
-         }
-         .clock-img img {
-             width: 80px;
-         }
-     }
+    

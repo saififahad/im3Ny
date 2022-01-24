@@ -50,12 +50,8 @@
 }
 
 .navbar {
-    padding: 0;
-    background-color: rgba(0, 0, 0, .305);
-    backdrop-filter: blur(.2rem);
-    border-bottom: .125rem solid #fff;
+    padding: .5rem 3rem;
     z-index: 1000;
-    height: 60px;
     position: absolute;
     top:0;
     left: 0;
@@ -63,14 +59,12 @@
 }
 
 .navbar .navbar-brand {
-    margin-left: 4rem;
     display: flex;
     align-items: center;
 }
 
 .navbar .navbar-brand img {
     width: 140px;
-    position: absolute;
 }
 
 .navbar .navbar-nav .nav-item {
@@ -123,9 +117,12 @@
 .navbar .navbar-toggler {
     font-size: 2.6rem;
     color: #fff;
-    margin-right: 1.3rem;
     border: none;
     padding:0;
+}
+
+.navbar-nav{
+    margin-left: auto;
 }
 
 .navbar .navbar-toggler:active,
@@ -423,9 +420,6 @@ footer .footer-mailbox li:nth-child(2) i {
     html {
         font-size: 13px;
     }
-    .navbar .navbar-brand {
-        margin-left: 1.5rem;
-    }
     .navbar .navbar-brand img {
         width: 130px;
     }
@@ -456,9 +450,6 @@ footer .footer-mailbox li:nth-child(2) i {
 @media (min-width: 576px) and (max-width: 767px) {
     html {
         font-size: 10px;
-    }
-    .navbar .navbar-brand {
-        margin-left: 1.3rem;
     }
     .navbar .navbar-brand img {
         width: 110px;
@@ -503,7 +494,7 @@ footer .footer-mailbox li:nth-child(2) i {
         font-size: 11px;
     }
     .navbar{
-        height: auto;
+        padding: .2rem 1rem;
     }
     .navbar .navbar-brand {
         margin-left: 1.5rem;
