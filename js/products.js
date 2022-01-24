@@ -1,34 +1,62 @@
-let num1 = document.querySelector('.lightning-bolt3');
-let num2 = document.querySelector('.cloud3');
-let num3 = document.querySelector('.recyclable3');
+let num1 = document.querySelector(".lightning-bolt3");
+let num2 = document.querySelector(".cloud3");
+let num3 = document.querySelector(".recyclable3");
 let count1 = 0;
-let count2= 0;
+let count2 = 0;
 let count3 = 0;
 
-setInterval(() =>{
-    if(count1 == 1200){
-        clearInterval();
-    }
-    else{
-        count1 += 1;
-        num1.innerHTML = counter + "+";
-    }
-},0);
-setInterval(() =>{
-    if(count2 == 60){
-        clearInterval();
-    }
-    else{
-        count2 += 1;
-        num2.innerHTML = counter2 + " kg";
-    }
-},82);
-setInterval(() =>{
-    if(count3 == 99){
-        clearInterval();
-    }
-    else{
-        count3 += 1;
-        num3.innerHTML = counter3 + "%";
-    }
-},49);
+setInterval(() => {
+  if (count1 == 1200) {
+    clearInterval();
+  } else {
+    count1 += 1;
+    num1.innerHTML = counter + "+";
+  }
+}, 0);
+setInterval(() => {
+  if (count2 == 60) {
+    clearInterval();
+  } else {
+    count2 += 1;
+    num2.innerHTML = counter2 + " kg";
+  }
+}, 82);
+setInterval(() => {
+  if (count3 == 99) {
+    clearInterval();
+  } else {
+    count3 += 1;
+    num3.innerHTML = counter3 + "%";
+  }
+}, 49);
+
+let idNames = [
+  "automotive-tab",
+  "grid-tab",
+  "industrial-tab",
+  "disruptors-tab",
+  "devices-tab",
+];
+
+let activeMenu = window.location.href.split("#")[1];
+
+let button = document.getElementById("solve");
+let idName = `${activeMenu}-tab`;
+
+if (activeMenu) {
+  //   console.log(activeMenu);
+  button.ariaSelected = true;
+  document.getElementById("pills-home-tab").classList.remove("active");
+  document.getElementById("pills-home-tab").ariaSelected = "false";
+  button.classList.add("active");
+  document.getElementById("pills-home").classList.remove("active", "show");
+  document.getElementById("pills-profile").classList.add("active", "show");
+
+  idNames.forEach((el) => {
+    let id = el.split("-")[0];
+    document.getElementById(el).classList.remove("active");
+    document.getElementById(id).classList.remove("show", "active");
+  });
+  document.getElementById(idName).classList.add("active");
+  document.getElementById(activeMenu).classList.add("active", "show");
+}
