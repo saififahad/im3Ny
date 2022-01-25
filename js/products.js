@@ -39,12 +39,14 @@ let idNames = [
 ];
 
 let activeMenu = window.location.href.split("#")[1];
+// console.log(window.location.href.split("#")[1]);
 
 let button = document.getElementById("solve");
 let idName = `${activeMenu}-tab`;
+// console.log(idName);
 
 if (activeMenu) {
-  //   console.log(activeMenu);
+    // console.log(activeMenu);
   button.ariaSelected = true;
   document.getElementById("pills-home-tab").classList.remove("active");
   document.getElementById("pills-home-tab").ariaSelected = "false";
