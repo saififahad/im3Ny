@@ -617,14 +617,6 @@ footer .footer-mailbox li:nth-child(2) i {
     width: 110px;
   }
 
-  .navbar .nav-contact {
-    margin-right: 2rem;
-  }
-
-  .navbar .navbar-nav .nav-item {
-    margin-right: 0.1rem;
-  }
-
   .cell-section-content p {
     margin-top: 2rem;
     font-size: 1.3rem;

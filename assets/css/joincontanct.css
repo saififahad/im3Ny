@@ -77,7 +77,7 @@ html {
 }
 
 .navbar .navbar-nav .nav-item .nav-link {
-  font: 1.02rem gentona-bold;
+  font: 1.2rem gentona-bold;
   position: relative;
 }
 
@@ -96,7 +96,7 @@ html {
   width: 100%;
 }
 
-.navbar .nav-contact {
+/* .navbar .nav-contact {
   display: flex;
   align-items: center;
 }
@@ -128,7 +128,7 @@ html {
 .navbar .nav-contact .nav-contact-info a {
   display: block;
   font: 1.125rem gentona-medium;
-}
+} */
 
 .navbar-nav {
   margin-left: auto;

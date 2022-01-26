@@ -46,7 +46,7 @@ let idName = `${activeMenu}-tab`;
 // console.log(idName);
 
 if (activeMenu) {
-    // console.log(activeMenu);
+  // console.log(activeMenu);
   button.ariaSelected = true;
   document.getElementById("pills-home-tab").classList.remove("active");
   document.getElementById("pills-home-tab").ariaSelected = "false";
@@ -61,4 +61,48 @@ if (activeMenu) {
   });
   document.getElementById(idName).classList.add("active");
   document.getElementById(activeMenu).classList.add("active", "show");
+}
+
+// Selecting All The Required Elements
+let slide1 = document.querySelector(".slide1");
+let slide2 = document.querySelector(".slide2");
+let slide3 = document.querySelector(".slide3");
+let slide4 = document.querySelector(".slide4");
+console.log(slide4);
+let slide5 = document.querySelector(".slide5");
+
+if (activeMenu == "automotive") {
+  slide1.classList.add("active");
+  slide2.classList.remove("active");
+  slide3.classList.remove("active");
+  slide4.classList.remove("active");
+  slide5.classList.remove("active");
+}
+if (activeMenu == "grid") {
+  slide1.classList.remove("active");
+  slide2.classList.add("active");
+  slide3.classList.remove("active");
+  slide4.classList.remove("active");
+  slide5.classList.remove("active");
+}
+if (activeMenu == "industrial") {
+  slide1.classList.remove("active");
+  slide2.classList.remove("active");
+  slide3.classList.add("active");
+  slide4.classList.remove("active");
+  slide5.classList.remove("active");
+}
+if (activeMenu == "distuptors") {
+  slide1.classList.remove("active");
+  slide2.classList.remove("active");
+  slide3.classList.remove("active");
+  slide4.classList.add("active");
+  slide5.classList.remove("active");
+}
+if (activeMenu == "devices") {
+  slide1.classList.remove("active");
+  slide2.classList.remove("active");
+  slide3.classList.remove("active");
+  slide4.classList.remove("active");
+  slide5.classList.add("active");
 }
