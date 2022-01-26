@@ -37,6 +37,7 @@ html {
 .navbar {
   width: 100%;
   padding: 0.5rem 3rem;
+  background-color: rgba(0,0,0,.4);
   position: absolute;
   top: 0;
   left: 0;
@@ -118,10 +119,6 @@ html {
 .products-content .content img {
   margin-bottom: -3rem !important;
 }
-
-/* .products-carousel {
-            margin-top: 5rem;
-        } */
 
 .products-title-wrapper {
   position: absolute;
@@ -245,12 +242,6 @@ html {
   height: auto;
 }
 
-/* .carousel-content p:nth-child(1) {
-  font: 1.3rem gentona-book;
-  text-transform: capitalize;
-  margin: 0;
-} */
-
 .carousel-content h2 {
   font: 2rem gentona-bold;
   /* margin: 1rem 0 .5rem 0; */
@@ -332,8 +323,15 @@ html {
   background-color: #ed2024;
 }
 
-.carousel-content a {
-  display: inline-block;
+.slider-btn {
+  display: flex;
+  align-items: center;
+}
+
+.slider-btn a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   width: 12.5rem;
   height: 2.5rem;
   font: 1.125rem gentona-bold;
@@ -343,16 +341,14 @@ html {
   border-radius: 0.24rem;
   border: none;
   text-decoration: none;
-  text-align: center;
-  line-height: 2.25rem;
 }
 
-.carousel-content a:nth-child(3) {
+.slider-btn a:nth-child(1) {
   background-color: #ed2024;
   margin-right: 1.25rem;
 }
 
-.carousel-content a:nth-child(4) {
+.slider-btn a:nth-child(2) {
   background: transparent;
   border: 0.125rem solid #ed2024;
   color: #ed2024;
@@ -365,10 +361,6 @@ html {
   display: none;
   margin-top: 8rem;
 }
-
-/* .products .title h1 span {
-            font-size: 2.1875rem;
-        } */
 
 .our-products-content h3 {
   font: 1.6rem gentona-bold;
@@ -807,22 +799,6 @@ footer .footer-mailbox li:nth-child(2) i {
     padding: 0 1rem;
   }
 
-  /* .products-middle-section {
-                margin-top: 6rem;
-            } */
-
-  /* .product-middle-content .first-img {
-                width: 36px;
-            }
-
-            .product-middle-content .second-img {
-                width: 98px;
-            }
-
-            .product-middle-content .third-img {
-                width: 70px;
-            } */
-
   .footer-icons {
     margin-left: 1.5rem;
   }
@@ -861,19 +837,6 @@ footer .footer-mailbox li:nth-child(2) i {
   .table-responsive {
     padding: 0 1rem;
   }
-
-
-  /* .product-middle-content .first-img {
-    width: 36px;
-  }
-
-  .product-middle-content .second-img {
-    width: 98px;
-  }
-
-  .product-middle-content .third-img {
-    width: 70px;
-  } */
 
   .carousel-content {
     padding: 0 0.5rem 0 1.5rem;
@@ -916,10 +879,6 @@ footer .footer-mailbox li:nth-child(2) i {
   }
 
   .navbar .navbar-brand img {
-    width: 140px;
-  }
-
-  .navbar .navbar-brand img {
     width: 100px;
   }
 
@@ -927,7 +886,6 @@ footer .footer-mailbox li:nth-child(2) i {
     font-family: gentona-medium;
     font-size: 1.5rem;
     display: inline-block;
-    border: 1px solid red;
   }
 
   .navbar .navbar-nav .nav-item {
@@ -967,21 +925,8 @@ footer .footer-mailbox li:nth-child(2) i {
     padding: 0 1rem;
   }
 
-
-  /* .product-middle-content .first-img {
-    width: 36px;
-  }
-
-  .product-middle-content .second-img {
-    width: 98px;
-  }
-
-  .product-middle-content .third-img {
-    width: 70px;
-  } */
-
-  .products-icon-cards-wrapper:not(.first-card){
-      margin-top: 3.125rem;
+  .products-icon-cards-wrapper:not(.first-card) {
+    margin-top: 3.125rem;
   }
 
   .solutions-tabs-wrapper {
@@ -997,8 +942,8 @@ footer .footer-mailbox li:nth-child(2) i {
   }
 
   .p-series-img,
-  .cell-chemistry-content{
-      margin-top: 30px;
+  .cell-chemistry-content {
+    margin-top: 30px;
   }
 
   .carousel-wrapper,
@@ -1008,6 +953,26 @@ footer .footer-mailbox li:nth-child(2) i {
     display: block;
     padding: 0 2.3rem;
     align-items: unset;
+  }
+
+  .p-series-prismetic-cells-section {
+    margin-top: 2rem;
+  }
+
+  .p-series-row {
+    flex-direction: column-reverse !important;
+  }
+
+  .prismetic-cells-img img,
+  .p-series-img img {
+    max-width: 70%;
+    display: block;
+    margin: 0 auto;
+  }
+
+  tbody th {
+    width: 90px;
+    background-color: #fdd1d2;
   }
 
   .carousel-container {

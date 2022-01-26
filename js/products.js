@@ -10,7 +10,7 @@ setInterval(() => {
     clearInterval();
   } else {
     count1 += 1;
-    num1.innerHTML = counter + "+";
+    num1.innerHTML = count1 + "+";
   }
 }, 0);
 setInterval(() => {
@@ -18,7 +18,7 @@ setInterval(() => {
     clearInterval();
   } else {
     count2 += 1;
-    num2.innerHTML = counter2 + " kg";
+    num2.innerHTML = count2 + " kg";
   }
 }, 82);
 setInterval(() => {
@@ -26,7 +26,7 @@ setInterval(() => {
     clearInterval();
   } else {
     count3 += 1;
-    num3.innerHTML = counter3 + "%";
+    num3.innerHTML = count3 + "%";
   }
 }, 49);
 
