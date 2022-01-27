@@ -20,6 +20,10 @@
   src: url("/assets/fonts/Gentona\ Book.otf");
 }
 
+html {
+  font-size: 14.5px;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -40,8 +44,8 @@
 
 .navbar {
   width: 100%;
-  padding: .5rem 3rem;
-  background-color: rgba(0,0,0,.4);
+  padding: 0.5rem 3rem;
+  background-color: rgba(0, 0, 0, 0.4);
   position: absolute;
   top: 0;
   left: 0;
@@ -70,8 +74,8 @@
   position: relative;
 }
 
-.navbar .navbar-nav .nav-link::after{
-  content: '';
+.navbar .navbar-nav .nav-link::after {
+  content: "";
   width: 0;
   height: 3px;
   position: absolute;
@@ -79,10 +83,10 @@
   bottom: 0;
   transition: 0.2s ease;
   background: #ed2024;
-} 
+}
 
-.navbar .navbar-nav .nav-link:hover::after{
-    width: 100%;
+.navbar .navbar-nav .nav-link:hover::after {
+  width: 100%;
 }
 
 /* .navbar .nav-contact {
@@ -127,7 +131,7 @@
   padding: 0;
 }
 
-.navbar-nav{
+.navbar-nav {
   margin-left: auto;
 }
 
@@ -153,14 +157,14 @@
   padding: 0 0 2rem 5rem;
 }
 
-.landing-section-title h1{
+.landing-section-title h1 {
   color: #fff;
 }
 
 .landing-section-title h1,
 .our-team-title h2 {
   font: 3.125rem gentona-bold;
-  text-transform: capitalize;
+  /**/
   position: relative;
   padding-bottom: 0.375rem;
 }
@@ -202,7 +206,7 @@
   font: 1.5rem gentona-book;
   margin-top: 2.3rem;
   padding-left: 0.625rem;
-  text-transform: capitalize;
+  /**/
   position: relative;
 }
 
@@ -299,15 +303,15 @@
 
 .our-team-card-content h3,
 .our-team-card-overlay-content h3 {
-  font: 2.25rem gentona-medium;
-  text-transform: capitalize;
+  font: 2rem gentona-medium;
+  /**/
   color: #fff;
 }
 
 .our-team-card-content p,
 .our-team-card-overlay-content p {
-  font: 1.2rem gentona-book;
-  text-transform: capitalize;
+  font: 1.1rem gentona-book;
+  /**/
   color: #fff;
 }
 
@@ -315,7 +319,7 @@
   display: inline-block;
   color: #fff;
   text-decoration: none;
-  margin-top: 1.25rem;
+  margin-top: 1rem;
 }
 
 .our-team-card-overlay-content a i {
@@ -363,11 +367,11 @@
 
 /* our team section styling ends */
 
-.owl-carousel-container {
+.our-team-container {
   margin-top: 3.75rem;
 }
 
-.owl-carousel {
+/* .owl-carousel {
   position: relative;
 }
 
@@ -411,7 +415,7 @@
 
 .owl-carousel .owl-nav button span {
   display: none;
-}
+} */
 
 /* footer styling starts*/
 
@@ -554,9 +558,10 @@ footer .footer-mailbox li:nth-child(2) i {
     font-size: 13px;
   }
 
-  .cell-section-content {
+  /* .cell-section-content {
     margin-left: -1rem;
-  }
+    border: 1px solid red;
+  } */
 
   .cell-section-content p {
     margin-top: 2.1rem;
@@ -583,17 +588,22 @@ footer .footer-mailbox li:nth-child(2) i {
   }
 
   .our-team-card-overlay-content h3 {
-    font-size: 1.8rem;
+    font-size: 1.5rem;
   }
 
+  .our-team-card-content p,
   .our-team-card-overlay-content p {
-    font-size: 0.9rem;
+    font: .8rem gentona-book;
   }
 
   .our-team-card-overlay-content a {
     margin-top: 0.4rem;
   }
 
+  .our-team-card-overlay-content a i {
+    font-size: 1.5rem;
+  }
+  
   .footer-icons {
     margin-left: 1.5rem;
   }
@@ -615,6 +625,10 @@ footer .footer-mailbox li:nth-child(2) i {
 
   .navbar .navbar-brand img {
     width: 110px;
+  }
+
+  .landing-section-img {
+    height: unset;
   }
 
   .cell-section-content p {
@@ -692,7 +706,7 @@ footer .footer-mailbox li:nth-child(2) i {
   }
 
   .navbar {
-    padding: .2rem 1rem;
+    padding: 0.2rem 1rem;
   }
 
   .navbar .navbar-brand img {
@@ -733,7 +747,7 @@ footer .footer-mailbox li:nth-child(2) i {
     width: 5rem;
   }
 
-  .owl-carousel-container {
+  .our-team-container {
     display: none;
   }
 
@@ -757,7 +771,7 @@ footer .footer-mailbox li:nth-child(2) i {
   .our-team-card-content p,
   .our-team-card-overlay-content p {
     font: 1.3rem gentona-book;
-    text-transform: capitalize;
+    /**/
     color: #fff;
   }
 

@@ -21,7 +21,6 @@
  h3,
  p {
      margin: 0;
-     text-transform: capitalize;
  }
  
  ul {
@@ -30,13 +29,12 @@
  }
  
  a {
-     text-transform: capitalize;
      text-decoration: none;
  }
  /*============BASE============= */
  
  html {
-     font-size: 16px;
+     font-size: 14.5px;
  }
  
  * {

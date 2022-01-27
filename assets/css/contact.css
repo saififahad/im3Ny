@@ -20,6 +20,10 @@
      src: url("/assets/fonts/Gentona\ Book.otf");
  }
 
+ html{
+     font-size: 14.5px;
+ }
+
  * {
      box-sizing: border-box;
  }
@@ -155,7 +159,6 @@
  .landing-section-title h1 {
      font: 3.125rem gentona-bold;
      color: #000;
-     text-transform: capitalize;
      position: relative;
      padding-bottom: .375rem;
      color: #fff;
@@ -183,7 +186,6 @@
  .nav-pills .nav-link {
      font: 1.625rem gentona-book;
      color: #000 !important;
-     text-transform: capitalize;
      line-height: 1.5rem;
      transition: 0.5s ease;
  }
