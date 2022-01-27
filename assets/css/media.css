@@ -19,7 +19,9 @@
   font-family: gentona-book;
   src: url("/assets/fonts/Gentona\ Book.otf");
 }
-
+html{
+  font-size: 14.5px;
+}
 * {
   box-sizing: border-box;
 }
@@ -157,7 +159,7 @@
 .landing-section-content h1 {
   font: 3.125rem gentona-bold;
   color: #000;
-  text-transform: capitalize;
+  /**/
   position: relative;
   padding-bottom: 0.375rem;
   color: #fff;
@@ -231,18 +233,18 @@
   font: 1.4rem gentona-medium;
   color: #cbcdcf;
   margin: 0;
-  text-transform: capitalize;
+  /**/
 }
 
 .media-cards-container .media-card-content h2:nth-child(2) {
-  font: 1.3rem gentona-bold;
+  font: 1.4rem gentona-bold;
   margin: 0.8rem 0;
-  text-transform: capitalize;
+  /**/
 }
 
 .media-cards-container .media-card-content p {
-  font: 1.25rem gentona-book;
-  text-transform: capitalize;
+  font: 1.3rem gentona-book;
+  /**/
 }
 
 .media-cards-container .media-card-content .arrow {

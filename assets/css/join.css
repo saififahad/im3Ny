@@ -22,7 +22,7 @@ h2,
 h3,
 p {
   margin: 0;
-  text-transform: capitalize;
+  /**/
 }
 
 ul {
@@ -31,14 +31,14 @@ ul {
 }
 
 a {
-  text-transform: capitalize;
+  /**/
   text-decoration: none;
 }
 
 /*============BASE============= */
 
 html {
-  font-size: 16px;
+  font-size: 14.5px;
 }
 
 * {
@@ -379,7 +379,7 @@ html {
 }
 
 .clip-img-content p {
-  font: 1.2rem gentona-book;
+  font: 1.3rem gentona-book;
   margin-top: 0.625rem;
 }
 
@@ -460,7 +460,7 @@ html {
 .news-card .news-card-content h2 {
   font: 1.6rem gentona-medium;
   color: #cbcdcf;
-  text-transform: capitalize;
+  /**/
 }
 
 .news-card .news-card-content h2:nth-child(2) {
@@ -470,7 +470,7 @@ html {
 
 .news-card .news-card-content p {
   font: 1.3rem gentona-book;
-  text-transform: capitalize;
+  /**/
 }
 
 .news-card .news-card-content .arrow {

@@ -21,23 +21,23 @@ h2,
 h3,
 p {
   margin: 0;
-  text-transform: capitalize;
+  /**/
 }
 
 ul {
   margin: 0;
   list-style: none;
-  text-transform: capitalize;
+  /**/
 }
 
 a {
-  text-transform: capitalize;
+  /**/
   text-decoration: none;
 }
 /*============BASE============= */
 
 html {
-  font-size: 16px;
+  font-size: 14.5px;
 }
 
 * {
@@ -49,7 +49,7 @@ html {
 .navbar {
   width: 100%;
   padding: 0.5rem 3rem;
-  background-color: rgba(0,0,0,.4);
+  background-color: rgba(0, 0, 0, 0.4);
   position: absolute;
   top: 0;
   left: 0;
@@ -123,16 +123,6 @@ html {
   height: 100%;
 }
 
-/* .hero-section-img::after {
-         content: '';
-         width: 100%;
-         height: 100%;
-         position: absolute;
-         top: 0;
-         left: 0;
-         background-color: rgba(255, 255, 255, .45);
-     } */
-
 .hero-section-title {
   position: absolute;
   left: 0;
@@ -179,7 +169,7 @@ html {
 }
 
 .description-content p {
-  font: 1.2rem gentona-book;
+  font: 1.3rem gentona-book;
   margin-top: 0.5rem;
 }
 
@@ -195,38 +185,23 @@ html {
 /*=======CLOCK SECTION STYLING STARTS======== */
 
 .clock {
-  margin-top: 7.25rem;
+  margin-top: 5rem;
 }
 
 .clock-section-row {
   padding: 0 4.5rem;
 }
 
-.clock-img h2,
+.clock-battery-img img {
+  max-width: 35%;
+}
+
+/* .clock-img h2,
 .cell-img h2 {
   font: 3rem gentona-bold;
   text-transform: lowercase;
-}
+} */
 
-.equal-sign h2 {
-  font: 9.375rem gentona-bold;
-}
-
-.cell-img img {
-  width: 150px;
-}
-
-.clock-img img {
-  width: 170px;
-}
-
-.clock-section-content {
-  padding-left: 1.25rem;
-}
-
-.clock-section-content p {
-  font: 1.2rem gentona-book;
-}
 /*=======CLOCK SECTION STYLING ENDS======== */
 /*========FOOTER STYLING STARTS========= */
 
@@ -437,8 +412,7 @@ footer .footer-mailbox li:nth-child(2) i {
     width: 100px;
     position: unset;
   }
-  .navbar .navbar-nav .nav-item .nav-link,
-  .navbar .nav-contact .nav-contact-info a {
+  .navbar .navbar-nav .nav-item .nav-link {
     font-family: gentona-medium;
     font-size: 1.5rem;
     display: inline-block;
@@ -446,11 +420,6 @@ footer .footer-mailbox li:nth-child(2) i {
   .navbar .navbar-nav .nav-item {
     margin-top: 0.6rem;
     margin-right: 0;
-  }
-  .navbar .nav-contact {
-    justify-content: center;
-    margin-right: unset;
-    margin-top: 10px;
   }
   .hero-section-title {
     padding: 0 0 1rem 2rem;
@@ -468,17 +437,14 @@ footer .footer-mailbox li:nth-child(2) i {
   .description.second {
     margin-top: 3rem;
   }
-  .clock-battery-img {
+  /* .clock-battery-img {
     padding: 0 3rem;
-  }
+  } */
   .clock {
     margin-top: 3rem;
   }
-  .clock-section-row {
-    padding: 0 0.5rem;
-  }
-  .clock-section-content {
-    margin-top: 2rem;
+  .clock-battery-img img {
+    max-width: 70%;
   }
   .description-img {
     display: none;
