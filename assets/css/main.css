@@ -191,7 +191,7 @@ video {
 }
 
 .overlay-logos {
-  width: 100%;
+  width: 150%;
   display: flex;
   align-items: center;
 }
@@ -211,15 +211,19 @@ video {
 .overlay-logos .logo img {
   max-width: 100%;
   height: auto;
-  animation: move 9s linear infinite;
+  animation: move 5s linear infinite;
+}
+
+.a{
+  transform: translateX(780%);
 }
 
 @keyframes move {
   0% {
-    transform: translateX(550%);
+    transform: translateX(805%);
   }
   100% {
-    transform: translateX(-500%);
+    transform: translateX(-600%);
   }
 }
 
@@ -659,7 +663,7 @@ footer .footer-mailbox li:nth-child(2) i {
   html {
     font-size: 13px;
   }
-/* 
+  /* 
   .navbar {
     padding: 0.5rem 3rem;
   } */

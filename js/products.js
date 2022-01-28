@@ -4,31 +4,65 @@ let num3 = document.querySelector(".recyclable3");
 let count1 = 0;
 let count2 = 0;
 let count3 = 0;
+let flag = false;
+let statics = document.querySelector(".tab-content");
+console.log(statics.clientHeight);
+window.addEventListener("scroll", function () {
+  if (window.scrollY >= statics.clientHeight + 550) {
+    if (flag == false) {
+      flag = true;
+      setInterval(() => {
+        if (count1 == 1200) {
+          clearInterval();
+        } else {
+          count1 += 2;
+          num1.innerHTML = count1 + "+";
+        }
+      }, 1);
+      setInterval(() => {
+        if (count2 == 60) {
+          clearInterval();
+        } else {
+          count2 += 1;
+          num2.innerHTML = count2 + " kg";
+        }
+      }, 44);
+      setInterval(() => {
+        if (count3 == 99) {
+          clearInterval();
+        } else {
+          count3 += 1;
+          num3.innerHTML = count3 + "%";
+        }
+      }, 28);
+    }
+  }
+});
 
-setInterval(() => {
-  if (count1 == 1200) {
-    clearInterval();
-  } else {
-    count1 += 1;
-    num1.innerHTML = count1 + "+";
-  }
-}, 0);
-setInterval(() => {
-  if (count2 == 60) {
-    clearInterval();
-  } else {
-    count2 += 1;
-    num2.innerHTML = count2 + " kg";
-  }
-}, 82);
-setInterval(() => {
-  if (count3 == 99) {
-    clearInterval();
-  } else {
-    count3 += 1;
-    num3.innerHTML = count3 + "%";
-  }
-}, 49);
+// setInterval(() => {
+//   if (count1 == 1200) {
+//     clearInterval();
+//   } else {
+//     count1 += 1;
+//     num1.innerHTML = count1 + "+";
+//   }
+// }, 0);
+// setInterval(() => {
+//   if (count2 == 60) {
+//     clearInterval();
+//   } else {
+//     count2 += 1;
+//     num2.innerHTML = count2 + " kg";
+//   }
+// }, 82);
+// setInterval(() => {
+//   if (count3 == 99) {
+//     clearInterval();
+//   } else {
+//     count3 += 1;
+//     num3.innerHTML = count3 + "%";
+//   }
+// }, 49);
 
 let idNames = [
   "automotive-tab",
