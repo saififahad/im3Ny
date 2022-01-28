@@ -368,11 +368,8 @@ html {
   font: 2rem gentona-bold;
   margin-top: 0;
   color: #ed2024;
+  text-transform: capitalize;
 }
-
-/* .clip-img-content h2:nth-child(1) span {
-         color: #ED2024;
-     } */
 
 .clip-img-content h2:nth-child(2) {
   font: 1.7rem gentona-bold;

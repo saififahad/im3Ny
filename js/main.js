@@ -107,3 +107,39 @@ const fetchNews = async () => {
   appendHtml(data.data);
 };
 fetchNews();
+let flag = false;
+let statics = document.querySelector(".products");
+window.addEventListener("scroll", function () {
+  if (window.scrollY >= statics.clientHeight + 400) {
+    if (flag == false) {
+      flag = true;
+      counter = 0;
+      const timer1 = setInterval(() => {
+        if (counter == 1200) {
+          clearInterval(timer1);
+        } else {
+          counter += 2;
+          number.innerHTML = counter + "+";
+          console.log(counter);
+        }
+      }, 1);
+      setInterval(() => {
+        if (counter2 == 60) {
+          clearInterval();
+        } else {
+          counter2 += 1;
+          number2.innerHTML = counter2 + " kg";
+        }
+      }, 44);
+      setInterval(() => {
+        if (counter3 == 99) {
+          clearInterval();
+        } else {
+          counter3 += 1;
+          number3.innerHTML = counter3 + "%";
+          ("%");
+        }
+      }, 28);
+    }
+  }
+});

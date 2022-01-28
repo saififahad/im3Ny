@@ -168,7 +168,7 @@ html{
 .landing-section-content h1::after {
   content: "";
   display: inline-block;
-  width: 18rem;
+  width: 7.5rem;
   height: 0.1875rem;
   position: absolute;
   bottom: 0;
@@ -554,7 +554,7 @@ footer .footer-mailbox li:nth-child(2) i {
   }
 
   .landing-section-content h1::after {
-    width: 8rem;
+    width: 4rem;
   }
   .media-cards-container .horizontal-cards {
     display: none;
