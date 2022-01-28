@@ -49,6 +49,7 @@ const appendHtml = (data) => {
           </div>
         </div>`;
   });
+  // console.log(html);
 
   document.getElementById("vacancy-list").innerHTML = html;
 };

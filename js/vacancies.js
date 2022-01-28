@@ -1,33 +1,6 @@
 let params = new URLSearchParams(location.search);
 const jobId = params.get("id");
 
-// var support = (function () {
-//   if (!window.DOMParser) return false;
-//   var parser = new DOMParser();
-//   try {
-//     parser.parseFromString("x", "text/html");
-//   } catch (err) {
-//     return false;
-//   }
-//   return true;
-// })();
-
-var textToHTML = function (str) {
-  // check for DOMParser support
-  // if (support) {
-  var parser = new DOMParser();
-  var doc = parser.parseFromString(str, "text/html");
-  return doc.body.innerHTML;
-  // }
-
-  // Otherwise, create div and append HTML
-  // var dom = document.createElement("div");
-  // dom.innerHTML = str;
-  // console.log(dom);
-  // console.log(dom);
-  // return dom;
-};
-
 const appendInHtml = (data) => {
   // console.log(data.attributes.about);
   document.getElementById(
@@ -47,11 +20,11 @@ const appendInHtml = (data) => {
   ).innerText = `Location: Endicott, New York: ${data.attributes.reportsTo}`;
 
   // convert HTML to Markdown
-  const markdown = textToHTML(data.attributes.about);
+
+  var md = new Remarkable();
+  const markdown = md.render(data.attributes.about);
   console.log(markdown);
 
-  // var doc =new DOMParser();
-  // parseFromString();
   document.getElementById("job-about").innerHTML = markdown;
 };
 
