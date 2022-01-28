@@ -13,11 +13,11 @@ const appendInHtml = (data) => {
 
   document.getElementById(
     "job-location"
-  ).innerText = `Location: Endicott, New York: ${data.attributes.location}`;
+  ).innerText = `Location:  ${data.attributes.location}`;
 
   document.getElementById(
     "job-reporting"
-  ).innerText = `Location: Endicott, New York: ${data.attributes.reportsTo}`;
+  ).innerText = `Reports To :  ${data.attributes.reportsTo}`;
 
   // convert HTML to Markdown
 
