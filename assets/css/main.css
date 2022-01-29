@@ -211,7 +211,7 @@ video {
 .overlay-logos .logo img {
   max-width: 100%;
   height: auto;
-  animation: move 5s linear infinite;
+  animation: move 8s linear infinite;
 }
 
 .a{
