@@ -191,7 +191,7 @@ video {
 }
 
 .overlay-logos {
-  width: 150%;
+  width: 200%;
   display: flex;
   align-items: center;
 }
@@ -211,19 +211,19 @@ video {
 .overlay-logos .logo img {
   max-width: 100%;
   height: auto;
-  animation: move 5s linear infinite;
+  animation: move 8s linear infinite;
 }
 
 .a{
-  transform: translateX(780%);
+  transform: translateX(260%);
 }
 
 @keyframes move {
   0% {
-    transform: translateX(805%);
+    transform: translateX(260%);
   }
   100% {
-    transform: translateX(-600%);
+    transform: translateX(-550%);
   }
 }
 
@@ -697,6 +697,10 @@ footer .footer-mailbox li:nth-child(2) i {
   .solutions-content-wrapper {
     padding-left: 0;
   }
+
+  .a{
+  transform: translateX(100%);
+}
 
   .solution-cards-row-2 {
     margin-top: 1.4rem;

@@ -49,9 +49,9 @@ const appendHtml = (data) => {
           </div>
         </div>`;
   });
-  // console.log(html);
+  console.log(html);
 
-  document.getElementById("vacancy-list").innerHTML = html;
+  document.getElementById("vacancy-list").innerHTML = html.join("");
 };
 
 const fetchJobs = async () => {

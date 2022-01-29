@@ -8,22 +8,12 @@ let cloudCounter = 0;
 let recycleCounter = 0;
 let flag = false;
 
-// window.addEventListener("scroll", function () {
-//   if (window.scrollY >= home.clientHeight - 120) {
-//     staticHeight.style.border = '2px solid red';
-//   }
-//   else{
-//     staticHeight.style.border = '2px solid green';
-//   }
-// });
-
 setInterval(() => {
     if (boltCounter == 1200) {
       clearInterval();
     } else {
       boltCounter += 2;
       bolt.innerHTML = boltCounter + "+";
-      console.log(counter);
     }
   }, 1);
   setInterval(() => {

@@ -112,6 +112,7 @@ if (activeMenu == "automotive") {
   slide4.classList.remove("active");
   slide5.classList.remove("active");
   slide1.id = "automative";
+  slide1.scrollIntoView();
 }
 if (activeMenu == "grid") {
   slide1.classList.remove("active");
@@ -119,6 +120,7 @@ if (activeMenu == "grid") {
   slide3.classList.remove("active");
   slide4.classList.remove("active");
   slide5.classList.remove("active");
+  slide2.scrollIntoView();
 }
 if (activeMenu == "industrial") {
   slide1.classList.remove("active");
