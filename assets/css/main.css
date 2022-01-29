@@ -521,9 +521,14 @@ video {
   text-decoration: none;
 }
 
-.news-card-heading {
+.news-card-date {
   font: 1.4rem gentona-medium;
   color: #cbcdcf;
+}
+
+.news-card-heading {
+  margin: 0.6rem 0;
+  color: #000;
 }
 
 .news-card-paragraph {

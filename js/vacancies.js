@@ -1,6 +1,8 @@
 let params = new URLSearchParams(location.search);
 const jobId = params.get("id");
 
+document.getElementById("apply-now-btn").href = `joincontact.html?id=${jobId}`;
+
 const appendInHtml = (data) => {
   // console.log(data.attributes.about);
   document.getElementById(

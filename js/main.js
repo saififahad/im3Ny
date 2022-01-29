@@ -34,17 +34,40 @@ setInterval(() => {
 }, 49);
 
 const appendHtml = (data) => {
-  console.log(data);
   const desktopHtml = data.map((el) => {
+    let desc = el.attributes.description.substring(0, 90);
+    let url = "";
+
+    if (el?.attributes?.url) {
+      url = el?.attributes?.url;
+    } else if (el?.attributes?.attachment?.attributes?.url) {
+      url = el?.attributes?.attachment?.attributes?.url;
+    } else {
+      url = `/news.html?id=${el.id}`;
+    }
+    let imgUrl =
+      "http://35.173.61.233:1337" +
+      el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
+
+    let date = new Date(el.attributes.publishedAt);
+    date = date.toLocaleString("en-US");
+
     return ` <div class="col-sm-4 col-md-4 col-lg-3">
   
         <div class="news-card-wrapper">
         <div class="news-card">
-        <a href="/news.html?id=${el.id}">
-            <img src="assets/images/latest_news_card.webp" class="img-fluid w-100" alt="lithium_ion_batteries ">
+        <a href=${url}>
+            <img src=${imgUrl} class="img-fluid w-100" alt="lithium_ion_batteries ">
             <div class="news-card-content">
-                <h2 class="news-card-heading">${el.attributes.Title}</h2>
-                <p class="news-card-paragraph">${el.attributes.description}</p>
+            <h2 class="news-card-date">${date}</h2>
+            <h2 class="news-card-heading">${el.attributes.Title.substring(
+              0,
+              30
+            )}</h2>
+           
+            <p class="news-card-paragraph">
+            ${desc}
+            </p>
                 <div class="arrow">
                     <i class="fas fa-arrow-right"></i>
                 </div>
@@ -56,25 +79,46 @@ const appendHtml = (data) => {
     </div>`;
   });
 
-  console.log(desktopHtml);
-
   document.getElementById("news-desktop").innerHTML = desktopHtml;
 
   const mobileHtml = data.map((el, i) => {
     let html = "";
+    let desc = el.attributes.description.substring(0, 130);
+    let url = "";
+    if (el?.attributes?.url) {
+      url = el?.attributes?.url;
+    } else if (el?.attributes?.attachment?.attributes?.url) {
+      url = el?.attributes?.attachment?.attributes?.url;
+    } else {
+      url = `/news.html?id=${el.id}`;
+    }
+
+    let imgUrl =
+      "http://35.173.61.233:1337" +
+      el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
+
+    let date = new Date(el.attributes.publishedAt);
+    date = date.toLocaleString("en-US");
 
     if (i === 0) {
       html += `<div class="carousel-item active">
             <div class="news-card">
-            <a href="/news.html?id=${el.id}">
+            <a href=${url}>
                 <div class="row">
                     <div class="col-12">
-                        <img src="/assets/images/latest_news_card.webp" class="d-block w-100" alt="li-ion-batteries">
+                        <img src=${imgUrl} class="d-block w-100" alt="li-ion-batteries">
                     </div>
                     <div class="col-12">
                         <div class="news-card-content ">
-                        <h2 class="news-card-heading">${el.attributes.Title}</h2>
-                        <p class="news-card-paragraph">${el.attributes.description}</p>
+                        <h2 class="news-card-date">${date}</h2>
+                        <h2 class="news-card-heading">${el.attributes.Title.substring(
+                          0,
+                          30
+                        )}</h2>
+                       
+                        <p class="news-card-paragraph">
+                        ${desc}
+                        </p>
                             <div class="arrow ">
                                 <i class="fas fa-arrow-right "></i>
                             </div>
@@ -87,15 +131,22 @@ const appendHtml = (data) => {
     } else {
       html += `<div class="carousel-item">
           <div class="news-card">
-          <a href="/news.html?id=${el.id}">
+          <a href=${url}>
               <div class="row">
                   <div class="col-12">
-                      <img src="/assets/images/latest_news_card.webp" class="d-block w-100" alt="li-ion-batteries">
+                      <img src=${imgUrl} class="d-block w-100" alt="li-ion-batteries">
                   </div>
                   <div class="col-12">
                       <div class="news-card-content ">
-                      <h2 class="news-card-heading">${el.attributes.Title}</h2>
-                      <p class="news-card-paragraph">${el.attributes.description}</p>
+                      <h2 class="news-card-date">${date}</h2>
+                      <h2 class="news-card-heading">${el.attributes.Title.substring(
+                        0,
+                        30
+                      )}</h2>
+                     
+                      <p class="news-card-paragraph">
+                      ${desc}
+                      </p>
                           <div class="arrow ">
                               <i class="fas fa-arrow-right "></i>
                           </div>
@@ -113,10 +164,10 @@ const appendHtml = (data) => {
 };
 
 const fetchNews = async () => {
-  console.log("called");
-  const res = await fetch(`http://35.173.61.233:1337/api/news-and-medias`);
+  const res = await fetch(
+    `http://35.173.61.233:1337/api/news-and-medias?pagination[limit]=3&populate=%2A`
+  );
   const data = await res.json();
-  console.log(data.data);
   appendHtml(data.data);
 };
 fetchNews();
