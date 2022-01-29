@@ -204,7 +204,7 @@ video {
 }
 
 .overlay-logos {
-  width: 200%;
+  width: 100%;
   display: flex;
   align-items: center;
 }
@@ -213,7 +213,7 @@ video {
   overflow: hidden;
 }
 .overlay-logos .logo {
-  width: calc(100% / 4);
+  width: 400px;
   margin-right: 1.5rem;
 }
 
@@ -222,21 +222,81 @@ video {
 }
 
 .overlay-logos .logo img {
-  max-width: 100%;
+  width: 160px;
   height: auto;
   animation: move 8s linear infinite;
 }
 
-.a {
+/* .a {
   transform: translateX(260%);
+} */
+
+/* @keyframes move {
+  from {
+    transform: translateX(30%);
+  }
+  to {
+    transform: translateX(-585%);
+  }
+} */
+
+* {
+  box-sizing: border-box;
 }
 
-@keyframes move {
-  0% {
-    transform: translateX(260%);
+body {
+  margin: 0;
+}
+
+.marquee {
+  overflow: hidden;
+}
+
+.marquee-content {
+  display: flex;
+  animation: scrolling 10s linear infinite;
+}
+
+.marquee-item {
+  flex: 0 0 8vw;
+  margin: 0 1vw;
+/*   flex: 0 0 20vw; */
+/*   margin: 0 2vw; */
+}
+
+.marquee-item img {
+  display: block;
+  width: 100px;
+/*   padding: 0 20px; */
+}
+
+@keyframes scrolling {
+  0% { transform: translateX(0vw); }
+  100% { transform: translatex(-100vw); }
+}
+
+.marquee {
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  width: 100%;
+}
+.coin1 {
+  padding-right: 50px;
+  display: inline-block;
+  align-items: center;
+}
+.coin1 a img {
+  width: 240px;
+  height: 100%;
+  animation: marquee 15s linear infinite;
+}
+@keyframes marquee {
+  from {
+    transform: translateX(100%);
   }
-  100% {
-    transform: translateX(-550%);
+  to {
+    transform: translateX(-1500%);
   }
 }
 
@@ -712,6 +772,15 @@ footer .footer-mailbox li:nth-child(2) i {
     width: 36px;
   }
 
+  /* .overlay {
+    width: 100%;
+  } */
+
+  @keyframes scrolling {
+    0% { transform: translateX(2vw); }
+    100% { transform: translatex(-110vw); }
+  }
+
   .products-content-2 .second-img {
     width: 98px;
   }
@@ -725,10 +794,10 @@ footer .footer-mailbox li:nth-child(2) i {
   .solutions-content-wrapper {
     padding-left: 0;
   }
-
+/* 
   .a {
     transform: translateX(100%);
-  }
+  } */
 
   .solution-cards-row-2 {
     margin-top: 1.4rem;
@@ -736,6 +805,10 @@ footer .footer-mailbox li:nth-child(2) i {
 
   .news-card-wrapper {
     padding: 0 0.6rem;
+  }
+
+  .overlay {
+    width: 100%;
   }
 
   .news {
@@ -905,7 +978,10 @@ footer .footer-mailbox li:nth-child(2) i {
   .products-content-2 {
     padding: 0 4.375rem;
   }
-
+  
+  .overlay {
+    width: 100%;
+  }
   .products .products-btn {
     margin: unset;
   }
