@@ -19,7 +19,7 @@
   font-family: gentona-book;
   src: url("/assets/fonts/Gentona\ Book.otf");
 }
-html{
+html {
   font-size: 14.5px;
 }
 * {
@@ -163,6 +163,21 @@ html{
   position: relative;
   padding-bottom: 0.375rem;
   color: #fff;
+}
+
+.news-card-media a {
+  text-decoration: none;
+}
+
+.news-card-heading {
+  font: 1.4rem gentona-medium;
+  color: #cbcdcf;
+}
+
+.news-card-paragraph {
+  margin: 0.6rem 0;
+  color: #000 !important;
+  font: 1.3rem gentona-book;
 }
 
 .landing-section-content h1::after {

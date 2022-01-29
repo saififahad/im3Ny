@@ -128,13 +128,15 @@ if (activeMenu == "industrial") {
   slide3.classList.add("active");
   slide4.classList.remove("active");
   slide5.classList.remove("active");
+  slide3.scrollIntoView();
 }
-if (activeMenu == "distuptors") {
+if (activeMenu == "innovator") {
   slide1.classList.remove("active");
   slide2.classList.remove("active");
   slide3.classList.remove("active");
   slide4.classList.add("active");
   slide5.classList.remove("active");
+  slide4.scrollIntoView();
 }
 if (activeMenu == "devices") {
   slide1.classList.remove("active");
@@ -142,4 +144,5 @@ if (activeMenu == "devices") {
   slide3.classList.remove("active");
   slide4.classList.remove("active");
   slide5.classList.add("active");
+  slide5.scrollIntoView();
 }

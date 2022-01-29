@@ -214,7 +214,7 @@ video {
   animation: move 8s linear infinite;
 }
 
-.a{
+.a {
   transform: translateX(260%);
 }
 
@@ -504,9 +504,24 @@ video {
   /**/
 }
 
+.news-card a {
+  text-decoration: none;
+}
+
+.news-card-heading {
+  font: 1.4rem gentona-medium;
+  color: #cbcdcf;
+}
+
+.news-card-paragraph {
+  margin: 0.6rem 0;
+  color: #000 !important;
+  font: 1.3rem gentona-book;
+}
+
 .news-card .news-card-content h2:nth-child(2) {
   margin: 0.6rem 0;
-  color: #000;
+  color: #000 !important;
 }
 
 .news-card .news-card-content p {
@@ -698,9 +713,9 @@ footer .footer-mailbox li:nth-child(2) i {
     padding-left: 0;
   }
 
-  .a{
-  transform: translateX(100%);
-}
+  .a {
+    transform: translateX(100%);
+  }
 
   .solution-cards-row-2 {
     margin-top: 1.4rem;

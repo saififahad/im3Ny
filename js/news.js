@@ -1,0 +1,24 @@
+let params = new URLSearchParams(location.search);
+const newsId = params.get("id");
+
+const fetchNews = async () => {
+  const res = await fetch(
+    `http://35.173.61.233:1337/api/news-and-medias/${newsId}`
+  );
+  let resData = await res.json();
+  let data = resData.data;
+  console.log(data);
+
+  var md = new Remarkable();
+  const markdown = md.render(data.attributes.description);
+  console.log(markdown);
+
+  document.getElementById("news-title").innerHTML = data.attributes.Title;
+  document.getElementById(
+    "news-date"
+  ).innerHTML = `Published on : ${data.attributes.published}`;
+
+  document.getElementById("news").innerHTML = markdown;
+};
+
+fetchNews();
