@@ -68,7 +68,7 @@ let idNames = [
   "automotive-tab",
   "grid-tab",
   "industrial-tab",
-  "disruptors-tab",
+  "innovator-tab",
   "devices-tab",
 ];
 
@@ -111,7 +111,7 @@ if (activeMenu == "automotive") {
   slide3.classList.remove("active");
   slide4.classList.remove("active");
   slide5.classList.remove("active");
-  slide1.id="automative";
+  slide1.id = "automative";
 }
 if (activeMenu == "grid") {
   slide1.classList.remove("active");
