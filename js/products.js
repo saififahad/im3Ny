@@ -5,10 +5,11 @@ let count1 = 0;
 let count2 = 0;
 let count3 = 0;
 let flag = false;
+let height = 550;
 let statics = document.querySelector(".tab-content");
 console.log(statics.clientHeight);
 window.addEventListener("scroll", function () {
-  if (window.scrollY >= statics.clientHeight + 550) {
+  if (window.scrollY >= statics.clientHeight + height) {
     if (flag == false) {
       flag = true;
       setInterval(() => {
@@ -38,6 +39,16 @@ window.addEventListener("scroll", function () {
     }
   }
 });
+
+if (window.innerWidth <= 1024) {
+  height = 0;
+}
+if (window.innerWidth <= 767) {
+  height = -1000;
+}
+if (window.innerWidth <= 575) {
+  height = 1000;
+}
 
 // setInterval(() => {
 //   if (count1 == 1200) {

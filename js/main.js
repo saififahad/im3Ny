@@ -2,6 +2,7 @@
 let number = document.querySelector(".lightning-bolt");
 let number2 = document.querySelector(".cloud");
 let number3 = document.querySelector(".recyclable");
+let a = document.querySelector(".products-content-2.middle");
 let counter = 0;
 let counter2 = 0;
 let counter3 = 0;
@@ -132,7 +133,6 @@ window.addEventListener("scroll", function () {
         } else {
           counter += 2;
           number.innerHTML = counter + "+";
-          console.log(counter);
         }
       }, 1);
       setInterval(() => {

@@ -20,6 +20,19 @@
   src: url("/assets/fonts/Gentona\ Book.otf");
 }
 
+@font-face {
+  font-family: avenir-bold;
+  src: url("/assets/fonts/AvenirNextLTPro-Bold.otf");
+}
+@font-face {
+  font-family: avenir-italic;
+  src: url("/assets/fonts/AvenirNextLTPro-It.otf");
+}
+@font-face {
+  font-family: avenir-regular;
+  src: url("/assets/fonts/AvenirNextLTPro-Regular.otf");
+}
+
 html {
   font-size: 14.5px;
 }
