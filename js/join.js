@@ -43,7 +43,7 @@ const appendHtml = (data) => {
             </div>
             <div class="col-6">
               <div class="apply-btn text-center">
-                <a href="vacancies.html?id=${el.id}">apply</a>
+                <a href="vacancies.html?id=${el.id}">Apply</a>
               </div>
             </div>
           </div>
