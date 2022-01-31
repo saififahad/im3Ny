@@ -266,13 +266,13 @@ html {
   font: 1.4rem gentona-medium;
   color: #cbcdcf;
   margin: 0;
-  /**/
+  text-transform: capitalize;
 }
 
 .media-cards-container .media-card-content h2:nth-child(2) {
   font: 1.4rem gentona-bold;
   margin: 0.8rem 0;
-  /**/
+  text-transform: capitalize;
 }
 
 .media-cards-container .media-card-content p {

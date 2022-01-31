@@ -227,7 +227,7 @@ html {
   font: 3.96rem gentona-book;
 }
 .statistics-content p {
-  font: 1.6rem gentona-book;
+  font: 1.4rem gentona-book;
 }
 
 .statistics-content img {
@@ -285,6 +285,16 @@ html {
 .football-pitch-heading p:nth-child(3) {
   font-size: 1.4rem;
   margin-top: 0.725rem;
+}
+
+.statistics-content .first-img {
+  width: 50px;
+}
+.statistics-content .second-img {
+  width: 55px;
+}
+.statistics-content .third-img {
+  width: 46px;
 }
 
 /* .clock-img h2,
@@ -438,16 +448,16 @@ footer .footer-mailbox li:nth-child(2) i {
     padding: 0 0.8rem;
   }
   .statistics-content .first-img {
-    width: 30%;
+    width: 50px;
   }
   .statistics-content .second-img {
-    width: 80%;
+    width: 55px;
   }
   .statistics-content .third-img {
-    width: 54%;
+    width: 44px;
   }
   .statistics-content h2 {
-    font: 4rem gentona-book;
+    font: 3rem gentona-book;
   }
   .footer-icons {
     margin-left: 1.5rem;
@@ -479,17 +489,20 @@ footer .footer-mailbox li:nth-child(2) i {
   .clock-section-row {
     padding: 0 3.1875rem;
   }
-  .statistics-content h2 {
+  /* .statistics-content h2 {
     font: 3.6rem gentona-book;
-  }
+  } */
   .statistics-content .first-img {
-    width: 30%;
+    width: 50px;
   }
   .statistics-content .second-img {
-    width: 80%;
+    width: 55px;
   }
   .statistics-content .third-img {
-    width: 54%;
+    width: 44px;
+  }
+  .statistics-content h2 {
+    font: 3rem gentona-book;
   }
   footer .footer-logo img {
     width: 90px;
@@ -552,13 +565,16 @@ footer .footer-mailbox li:nth-child(2) i {
     margin-top: 3rem;
   }
   .statistics-content .first-img {
-    width: 36px;
+    width: 50px;
   }
   .statistics-content .second-img {
-    width: 98px;
+    width: 55px;
   }
   .statistics-content .third-img {
-    width: 70px;
+    width: 44px;
+  }
+  .statistics-content h2 {
+    font: 3rem gentona-book;
   }
   .statistics-content.middle {
     margin: 2.375rem 0;

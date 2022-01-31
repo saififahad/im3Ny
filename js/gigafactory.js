@@ -15,30 +15,30 @@ window.addEventListener('scroll', function(){
     if(flag == false){
       flag = true;
       setInterval(() => {
-        if (boltCounter == 1200) {
+        if (boltCounter == 235000) {
           clearInterval();
         } else {
-          boltCounter += 2;
+          boltCounter += 250;
           bolt.innerHTML = boltCounter + "+";
         }
-      }, 1)
+      }, 0)
       setInterval(() => {
-        if (cloudCounter == 60) {
+        if (cloudCounter == 175) {
           clearInterval();
         } else {
           cloudCounter += 1;
-          cloud.innerHTML = cloudCounter + " kg";
+          cloud.innerHTML = cloudCounter;
         }
-      }, 44);
+      }, 22);
       setInterval(() => {
-        if (recycleCounter == 99) {
+        if (recycleCounter == 95) {
           clearInterval();
         } else {
           recycleCounter += 1;
           recycle.innerHTML = recycleCounter + "%";
           ("%");
         }
-      }, 28);
+      }, 38);
     }
   }
 });
