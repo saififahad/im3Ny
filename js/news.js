@@ -3,7 +3,7 @@ const newsId = params.get("id");
 
 const fetchNews = async () => {
   const res = await fetch(
-    `http://35.173.61.233:1337/api/news-and-medias/${newsId}`
+    `http://35.173.61.233:1337/api/news-and-medias/${newsId}?populate=%2A`
   );
   let resData = await res.json();
   let data = resData.data;
@@ -17,6 +17,10 @@ const fetchNews = async () => {
   document.getElementById(
     "news-date"
   ).innerHTML = `Published on : ${data.attributes.published}`;
+
+  document.getElementById("news-image").src =
+    "http://35.173.61.233:1337" +
+    data.attributes.cover.data.attributes.formats.large.url;
 
   document.getElementById("news").innerHTML = markdown;
 };

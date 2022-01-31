@@ -40,11 +40,14 @@ const appendHtml = (data) => {
 
     if (el?.attributes?.url) {
       url = el?.attributes?.url;
-    } else if (el?.attributes?.attachment?.attributes?.url) {
-      url = el?.attributes?.attachment?.attributes?.url;
+    } else if (el?.attributes?.attachment?.data?.attributes?.url) {
+      url =
+        "http://35.173.61.233:1337" +
+        el?.attributes?.attachment?.data?.attributes?.url;
     } else {
       url = `/news.html?id=${el.id}`;
     }
+
     let imgUrl =
       "http://35.173.61.233:1337" +
       el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
@@ -87,8 +90,10 @@ const appendHtml = (data) => {
     let url = "";
     if (el?.attributes?.url) {
       url = el?.attributes?.url;
-    } else if (el?.attributes?.attachment?.attributes?.url) {
-      url = el?.attributes?.attachment?.attributes?.url;
+    } else if (el?.attributes?.attachment?.data?.attributes?.url) {
+      url =
+        "http://35.173.61.233:1337" +
+        el?.attributes?.attachment?.data?.attributes?.url;
     } else {
       url = `/news.html?id=${el.id}`;
     }
