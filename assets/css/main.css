@@ -24,10 +24,12 @@
   font-family: avenir-bold;
   src: url("/assets/fonts/AvenirNextLTPro-Bold.otf");
 }
+
 @font-face {
   font-family: avenir-italic;
   src: url("/assets/fonts/AvenirNextLTPro-It.otf");
 }
+
 @font-face {
   font-family: avenir-regular;
   src: url("/assets/fonts/AvenirNextLTPro-Regular.otf");
@@ -144,6 +146,7 @@ video {
   font: 3.125rem gentona-bold;
   line-height: 3.8rem;
 }
+
 .home-content {
   position: absolute;
   bottom: 6.7rem;
@@ -186,6 +189,7 @@ video {
   border: 0.125rem solid #fff;
   margin-right: 1.3rem;
 }
+
 .overlay {
   width: 58%;
   margin-left: auto;
@@ -195,6 +199,7 @@ video {
   align-items: center;
   height: 4.5rem;
 }
+
 .overlay h3 {
   font: 2rem gentona-bold;
   line-height: 2.2rem;
@@ -208,10 +213,12 @@ video {
   display: flex;
   align-items: center;
 }
+
 .overlay-logos-wrapper,
 .overlay-logos {
   overflow: hidden;
 }
+
 .overlay-logos .logo {
   width: 400px;
   margin-right: 1.5rem;
@@ -274,6 +281,7 @@ body {
   0% {
     transform: translateX(0vw);
   }
+
   100% {
     transform: translatex(-100vw);
   }
@@ -285,20 +293,24 @@ body {
   position: relative;
   width: 100%;
 }
+
 .coin1 {
   padding-right: 50px;
   display: inline-block;
   align-items: center;
 }
+
 .coin1 a img {
   width: 240px;
   height: 100%;
   animation: marquee 15s linear infinite;
 }
+
 @keyframes marquee {
   from {
     transform: translateX(100%);
   }
+
   to {
     transform: translateX(-1500%);
   }
@@ -462,11 +474,7 @@ body {
   height: auto;
 }
 
-.solutions
-  .solutions-card
-  .solutions-card-overlay
-  .solutions-card-icon
-  .icons_img {
+.solutions .solutions-card .solutions-card-overlay .solutions-card-icon .icons_img {
   width: 1.5rem;
   height: auto;
 }
@@ -582,7 +590,7 @@ body {
 }
 
 .home-news-img {
-  height: 35vh;
+  height: 25vh;
 }
 
 .news-card a {
@@ -603,7 +611,8 @@ body {
   display: -webkit-box;
   /* line-height: 16px;     */
   /* max-height: 32px; */
-  -webkit-line-clamp: 2; /* Write the number of 
+  -webkit-line-clamp: 2;
+  /* Write the number of 
                             lines you want to be 
                             displayed */
   -webkit-box-orient: vertical;
@@ -619,7 +628,8 @@ body {
   display: -webkit-box;
   /* line-height: 16px;     */
   /* max-height: 32px; */
-  -webkit-line-clamp: 4; /* Write the number of 
+  -webkit-line-clamp: 4;
+  /* Write the number of 
                             lines you want to be 
                             displayed */
   -webkit-box-orient: vertical;
@@ -659,11 +669,9 @@ body {
 
 footer {
   margin-top: 6.25rem;
-  background-image: linear-gradient(
-      to right,
+  background-image: linear-gradient(to right,
       rgba(0, 0, 0, 0.65),
-      rgba(0, 0, 0, 0.65)
-    ),
+      rgba(0, 0, 0, 0.65)),
     url("/assets/images/footer.webp");
   background-size: cover;
   background-position: center;
@@ -784,6 +792,7 @@ footer .footer-mailbox li:nth-child(2) i {
   html {
     font-size: 13px;
   }
+
   /* 
   .navbar {
     padding: 0.5rem 3rem;
@@ -813,6 +822,7 @@ footer .footer-mailbox li:nth-child(2) i {
     0% {
       transform: translateX(2vw);
     }
+
     100% {
       transform: translatex(-110vw);
     }
@@ -831,6 +841,7 @@ footer .footer-mailbox li:nth-child(2) i {
   .solutions-content-wrapper {
     padding-left: 0;
   }
+
   /* 
   .a {
     transform: translateX(100%);
@@ -987,11 +998,7 @@ footer .footer-mailbox li:nth-child(2) i {
     line-height: 24px;
   }
 
-  .solutions
-    .solutions-card
-    .solutions-card-overlay
-    .solutions-card-icon
-    .cell-img {
+  .solutions .solutions-card .solutions-card-overlay .solutions-card-icon .cell-img {
     width: 1.4rem;
     height: auto;
   }
@@ -1019,6 +1026,7 @@ footer .footer-mailbox li:nth-child(2) i {
   .overlay {
     width: 100%;
   }
+
   .products .products-btn {
     margin: unset;
   }
