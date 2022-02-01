@@ -1,6 +1,19 @@
+let asc = true;
+
 const arrow = document.getElementById("down-arrow");
 arrow.addEventListener("click", function () {
   arrow.classList.toggle("active");
+
+  if (asc === true) {
+    asc = false;
+
+    fetchNews(
+      "http://35.173.61.233:1337/api/news-and-medias?sort[0]=published%3Adesc&populate=%2A"
+    );
+  } else {
+    asc = true;
+    fetchNews();
+  }
 });
 
 const appendHtml = (data) => {
@@ -18,7 +31,7 @@ const appendHtml = (data) => {
       url = `/news.html?id=${el.id}`;
     }
     let date = new Date(el.attributes.publishedAt);
-    date = date.toLocaleString("en-US");
+    date = date.toLocaleDateString("en-IN");
 
     let imgUrl =
       "http://35.173.61.233:1337" +
@@ -77,7 +90,7 @@ const appendHtml = (data) => {
     let html = "";
 
     let date = new Date(el.attributes.publishedAt);
-    date = date.toLocaleString("en-US");
+    date = date.toLocaleDateString("en-IN");
 
     if (i === 0) {
       html += `  <div class="carousel-item active">
@@ -148,11 +161,26 @@ const appendHtml = (data) => {
   document.getElementById("media-card-mobile").innerHTML = mobileHtml;
 };
 
-const fetchNews = async () => {
+const fetchNews = async (
+  url = "http://35.173.61.233:1337/api/news-and-medias?sort[0]=published%3Aasc&populate=%2A"
+) => {
   console.log("called");
-  const res = await fetch(
-    `http://35.173.61.233:1337/api/news-and-medias?populate=%2A`
-  );
+
+  document.getElementById(
+    "media-card-desktop"
+  ).innerHTML = `<div class="d-flex justify-content-center">
+  <div class="spinner-border" role="status">
+    <span class="visually-hidden">Loading...</span>
+  </div>
+</div>`;
+  document.getElementById(
+    "media-card-mobile"
+  ).innerHTML = `<div class="d-flex justify-content-center">
+  <div class="spinner-border" role="status">
+    <span class="visually-hidden">Loading...</span>
+  </div>
+</div>`;
+  const res = await fetch(url);
   const data = await res.json();
   // console.log(data.data);
   appendHtml(data.data);

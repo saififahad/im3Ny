@@ -2,6 +2,13 @@ let params = new URLSearchParams(location.search);
 const newsId = params.get("id");
 
 const fetchNews = async () => {
+  document.getElementById(
+    "news-image-container"
+  ).innerHTML = `<div class="d-flex justify-content-center">
+  <div class="spinner-border" role="status">
+    <span class="visually-hidden">Loading...</span>
+  </div>
+</div>`;
   const res = await fetch(
     `http://35.173.61.233:1337/api/news-and-medias/${newsId}?populate=%2A`
   );
@@ -17,6 +24,9 @@ const fetchNews = async () => {
   document.getElementById(
     "news-date"
   ).innerHTML = `Published on : ${data.attributes.published}`;
+  document.getElementById(
+    "news-image-container"
+  ).innerHTML = `<img src="" alt="" id="news-image" />`;
 
   document.getElementById("news-image").src =
     "http://35.173.61.233:1337" +

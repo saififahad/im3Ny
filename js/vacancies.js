@@ -7,7 +7,12 @@ const appendInHtml = (data) => {
   // console.log(data.attributes.about);
   document.getElementById(
     "job-title"
-  ).innerText = `position title: ${data.attributes.Title}`;
+  ).innerText = `Position Title: ${data.attributes.Title}`;
+  document.getElementById(
+    "job-title-top"
+  ).innerText = `${data.attributes.Title}`;
+
+  document.getElementById("linkedin-btn").href = `${data.attributes.linkedin}`;
 
   document.getElementById(
     "job-department"
@@ -31,6 +36,13 @@ const appendInHtml = (data) => {
 };
 
 const fetchJobs = async () => {
+  document.getElementById(
+    "job-about"
+  ).innerHTML = `<div class="d-flex justify-content-center">
+  <div class="spinner-border" role="status">
+    <span class="visually-hidden">Loading...</span>
+  </div>
+</div>`;
   const res = await fetch(`http://35.173.61.233:1337/api/jobs/${jobId}`);
   const data = await res.json();
   //   console.log(data.data);

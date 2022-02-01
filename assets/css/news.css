@@ -3,6 +3,11 @@
   color: #cbcdcf;
 }
 
+.news-section-title {
+  margin-top: 7rem;
+  text-align: center;
+}
+
 .news-card-heading {
   margin: 0.6rem 0;
   color: #000;
@@ -12,4 +17,10 @@
   margin: 0.6rem 0;
   color: #000 !important;
   font: 1.3rem gentona-book;
+}
+
+#news-image-container,
+#news-image {
+  height: 65vh;
+  width: 100%;
 }

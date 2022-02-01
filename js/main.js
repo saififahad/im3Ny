@@ -53,14 +53,14 @@ const appendHtml = (data) => {
       el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
 
     let date = new Date(el.attributes.publishedAt);
-    date = date.toLocaleString("en-US");
+    date = date.toLocaleDateString("en-IN");
 
     return ` <div class="col-sm-4 col-md-4 col-lg-3">
   
         <div class="news-card-wrapper">
         <div class="news-card">
         <a href=${url}>
-            <img src=${imgUrl} class="img-fluid w-100" alt="lithium_ion_batteries ">
+            <img src=${imgUrl} class="img-fluid w-100 home-news-img" alt="lithium_ion_batteries ">
             <div class="news-card-content">
             <h2 class="news-card-date">${date}</h2>
             <h2 class="news-card-heading">${el.attributes.Title.substring(
@@ -103,7 +103,7 @@ const appendHtml = (data) => {
       el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
 
     let date = new Date(el.attributes.publishedAt);
-    date = date.toLocaleString("en-US");
+    date = date.toLocaleDateString("en-IN");
 
     if (i === 0) {
       html += `<div class="carousel-item active">
@@ -169,11 +169,28 @@ const appendHtml = (data) => {
 };
 
 const fetchNews = async () => {
+  document.getElementById(
+    "news-desktop"
+  ).innerHTML = `<div class="d-flex justify-content-center">
+  <div class="spinner-border" role="status">
+    <span class="visually-hidden">Loading...</span>
+  </div>
+</div>`;
+  document.getElementById(
+    "news-mobile"
+  ).innerHTML = `<div class="d-flex justify-content-center">
+  <div class="spinner-border" role="status">
+    <span class="visually-hidden">Loading...</span>
+  </div>
+</div>`;
   const res = await fetch(
     `http://35.173.61.233:1337/api/news-and-medias?pagination[limit]=3&populate=%2A`
   );
+
   const data = await res.json();
-  appendHtml(data.data);
+  setTimeout(() => {
+    appendHtml(data.data);
+  }, 3000);
 };
 fetchNews();
 let flag = false;
