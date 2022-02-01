@@ -9,21 +9,22 @@ const fetchNews = async () => {
     <span class="visually-hidden">Loading...</span>
   </div>
 </div>`;
+
   const res = await fetch(
     `http://35.173.61.233:1337/api/news-and-medias/${newsId}?populate=%2A`
   );
   let resData = await res.json();
   let data = resData.data;
   console.log(data);
+  let date = new Date(data.attributes.published);
+  date = date.toLocaleDateString("en-IN");
 
   var md = new Remarkable();
   const markdown = md.render(data.attributes.description);
   console.log(markdown);
 
   document.getElementById("news-title").innerHTML = data.attributes.Title;
-  document.getElementById(
-    "news-date"
-  ).innerHTML = `Published on : ${data.attributes.published}`;
+  document.getElementById("news-date").innerHTML = `Published on : ${date}`;
   document.getElementById(
     "news-image-container"
   ).innerHTML = `<img src="" alt="" id="news-image" />`;

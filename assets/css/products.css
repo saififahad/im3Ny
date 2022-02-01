@@ -24,10 +24,12 @@
   font-family: avenir-bold;
   src: url("/assets/fonts/AvenirNextLTPro-Bold.otf");
 }
+
 @font-face {
   font-family: avenir-italic;
   src: url("/assets/fonts/AvenirNextLTPro-It.otf");
 }
+
 @font-face {
   font-family: avenir-regular;
   src: url("/assets/fonts/AvenirNextLTPro-Regular.otf");
@@ -168,6 +170,7 @@ html {
 .prismetic-cell-section {
   margin-top: 3.2rem;
 }
+
 .prismetic-cells-content {
   height: 100%;
   display: flex;
@@ -179,6 +182,7 @@ html {
   font: 2rem gentona-bold;
   /* font: 1.5rem gentona-bold; */
 }
+
 .prismetic-cells-content p {
   font: 1.3rem gentona-book;
 }
@@ -193,6 +197,7 @@ html {
   font: 1.3rem gentona-book;
   margin-top: 0.625rem;
 }
+
 /* Products icon section styling ends */
 
 .nav-pills {
@@ -257,7 +262,7 @@ html {
   margin: 0;
 }
 
-.bold{
+.bold {
   font-family: gentona-bold;
 }
 
@@ -438,10 +443,12 @@ html {
   color: #fff;
   margin-right: 1.25rem;
 }
+
 .p-series-btns a:nth-child(2) {
   border: 0.125rem solid #ed2024;
   color: #ed2024;
 }
+
 /* P series prismatic cells section styling ends */
 /* cell chemistries prismatic cells section styling starts */
 .cell-chemistries-section {
@@ -455,6 +462,7 @@ html {
 .cell-chemistry-content p {
   font: 1.3rem gentona-book;
 }
+
 /* cell chemistries prismatic cells section styling ends */
 /* products middle section styling starts */
 
@@ -591,19 +599,11 @@ td {
   width: 18.5px;
 }
 
-.solutions-tabs-wrapper
-  .nav-tabs
-  .nav-link.active
-  .solutions-tab-img
-  img:nth-child(1) {
+.solutions-tabs-wrapper .nav-tabs .nav-link.active .solutions-tab-img img:nth-child(1) {
   display: none;
 }
 
-.solutions-tabs-wrapper
-  .nav-tabs
-  .nav-link.active
-  .solutions-tab-img
-  img:nth-child(2) {
+.solutions-tabs-wrapper .nav-tabs .nav-link.active .solutions-tab-img img:nth-child(2) {
   display: inline-block;
 }
 
@@ -658,11 +658,9 @@ td {
 
 footer {
   margin-top: 6.25rem;
-  background-image: linear-gradient(
-      to right,
+  background-image: linear-gradient(to right,
       rgba(0, 0, 0, 0.65),
-      rgba(0, 0, 0, 0.65)
-    ),
+      rgba(0, 0, 0, 0.65)),
     url("/assets/images/footer.webp");
   background-size: cover;
   background-position: center;
@@ -893,12 +891,14 @@ footer .footer-mailbox li:nth-child(2) i {
     margin-left: 2rem;
   }
 }
+
 /* Media queries for mobile devices */
 
 @media (max-width: 575px) {
   html {
     font-size: 11px;
   }
+
   .navbar {
     padding: 0.2rem 1rem;
   }
@@ -953,9 +953,11 @@ footer .footer-mailbox li:nth-child(2) i {
   .products-icon-cards-wrapper:not(.first-card) {
     margin-top: 3.125rem;
   }
+
   .landing-section-img {
     height: unset;
   }
+
   .solutions-tabs-wrapper {
     display: none;
   }

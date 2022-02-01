@@ -30,7 +30,7 @@ const appendHtml = (data) => {
     } else {
       url = `/news.html?id=${el.id}`;
     }
-    let date = new Date(el.attributes.publishedAt);
+    let date = new Date(el.attributes.published);
     date = date.toLocaleDateString("en-IN");
 
     let imgUrl =
@@ -89,7 +89,7 @@ const appendHtml = (data) => {
       el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
     let html = "";
 
-    let date = new Date(el.attributes.publishedAt);
+    let date = new Date(el.attributes.published);
     date = date.toLocaleDateString("en-IN");
 
     if (i === 0) {
@@ -164,8 +164,6 @@ const appendHtml = (data) => {
 const fetchNews = async (
   url = "http://35.173.61.233:1337/api/news-and-medias?sort[0]=published%3Aasc&populate=%2A"
 ) => {
-  console.log("called");
-
   document.getElementById(
     "media-card-desktop"
   ).innerHTML = `<div class="d-flex justify-content-center">

@@ -53,10 +53,10 @@ const appendHtml = (data) => {
       "http://35.173.61.233:1337" +
       el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
 
-    let date = new Date(el.attributes.publishedAt);
+    let date = new Date(el.attributes.published);
     date = date.toLocaleDateString("en-IN");
 
-    return ` <div class="col-sm-4 col-md-4 col-lg-3">
+    return `<div class="col-sm-4 col-md-4 col-lg-3">
   
         <div class="news-card-wrapper">
         <div class="news-card">
@@ -100,7 +100,7 @@ const appendHtml = (data) => {
       "http://35.173.61.233:1337" +
       el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
 
-    let date = new Date(el.attributes.publishedAt);
+    let date = new Date(el.attributes.published);
     date = date.toLocaleDateString("en-IN");
 
     if (i === 0) {
