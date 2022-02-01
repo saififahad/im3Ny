@@ -35,7 +35,8 @@ let counter3 = 0;
 
 const appendHtml = (data) => {
   const desktopHtml = data.map((el) => {
-    let desc = el.attributes.description.substring(0, 90);
+    // let desc = el.attributes.description.substring(0, 80) + "...";
+    let desc = el.attributes.description;
     let url = "";
 
     if (el?.attributes?.url) {
@@ -63,10 +64,7 @@ const appendHtml = (data) => {
             <img src=${imgUrl} class="img-fluid w-100 home-news-img" alt="lithium_ion_batteries ">
             <div class="news-card-content">
             <h2 class="news-card-date">${date}</h2>
-            <h2 class="news-card-heading">${el.attributes.Title.substring(
-              0,
-              30
-            )}</h2>
+            <h2 class="news-card-heading">${el.attributes.Title}</h2>
            
             <p class="news-card-paragraph">
             ${desc}
@@ -86,7 +84,7 @@ const appendHtml = (data) => {
 
   const mobileHtml = data.map((el, i) => {
     let html = "";
-    let desc = el.attributes.description.substring(0, 130);
+    let desc = el.attributes.description.substring(0, 110);
     let url = "";
     if (el?.attributes?.url) {
       url = el?.attributes?.url;
@@ -118,7 +116,7 @@ const appendHtml = (data) => {
                         <h2 class="news-card-date">${date}</h2>
                         <h2 class="news-card-heading">${el.attributes.Title.substring(
                           0,
-                          30
+                          20
                         )}</h2>
                        
                         <p class="news-card-paragraph">

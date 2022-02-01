@@ -127,7 +127,7 @@
           </div>
         </nav>
         <div class="join-contact-title">
-          <h1>Financial Controller</h1>
+          <h1 id="jobpost-title"></h1>
         </div>
       </div>
       <!--HERO SECTION ENDS -->
@@ -150,7 +150,7 @@
                       id="first_name"
                       name="first_name"
                       placeholder="First Name *"
-                      required
+                      required="true"
                       class="input"
                     />
                   </div>
@@ -162,7 +162,7 @@
                       id="last_name"
                       name="last_name"
                       placeholder="Last Name *"
-                      required
+                      required="true"
                       class="input"
                     />
                   </div>
@@ -178,7 +178,7 @@
                       id="user_email"
                       name="user_email"
                       placeholder="Email ID *"
-                      required
+                      required="true"
                       class="input"
                     />
                   </div>
@@ -186,11 +186,11 @@
                 <div class="col-sm-5">
                   <div class="input-field">
                     <input
-                      type="tel"
+                      type="number"
                       id="mobile_num"
                       name="mobile_num"
                       placeholder="Mobile No *"
-                      required
+                      required="true"
                       class="input"
                     />
                   </div>
@@ -202,11 +202,11 @@
                 <div class="col-sm-5">
                   <div class="input-field">
                     <input
-                      type="tel"
+                      type="text"
                       id="country"
                       name="country"
                       placeholder="Current Country"
-                      required
+                      required="true"
                       class="input"
                     />
                   </div>
@@ -221,7 +221,7 @@
                         accept="image/png, image/jpeg"
                         id="input_file"
                         placeholder="Attach Resume"
-                        required
+                        required="true"
                       />
                     </label>
                   </div>
@@ -235,7 +235,7 @@
                     name="message"
                     id="about"
                     placeholder="About"
-                    required
+                    required="true"
                     class="w-100"
                   ></textarea>
                 </div>
@@ -244,7 +244,7 @@
             <div class="row justify-content-sm-center">
               <div class="col-sm-10">
                 <div class="input-checkbox d-flex align-items-center">
-                  <input type="checkbox" name="" id="check" required />
+                  <input type="checkbox" name="" id="check" required="true" />
                   <label for="check"
                     >By using this form you agree with the storage and handling
                     of your data by this website.*</label
@@ -345,6 +345,29 @@
           </div>
         </div>
       </footer>
+
+      <!-- Button trigger modal -->
+      <button
+        type="button"
+        class="btn btn-primary"
+        data-bs-toggle="modal"
+        data-bs-target="#exampleModal"
+        id="jobalert"
+        hidden
+      >
+        Modal
+      </button>
+
+      <!-- Modal -->
+      <div
+        class="modal fade"
+        id="exampleModal"
+        tabindex="-1"
+        aria-labelledby="exampleModalLabel"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog" id="modal"></div>
+      </div>
     </section>
     <!-- Footer section ends -->
     <!-- Bootstrap Javascript -->
