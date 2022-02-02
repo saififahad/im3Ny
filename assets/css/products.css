@@ -566,9 +566,9 @@ td {
   border: none !important;
 }
 
-.solutions-tabs-wrapper .nav-item {
+/* .solutions-tabs-wrapper .nav-item {
   margin-right: 30px;
-}
+} */
 
 .solutions-tabs-wrapper .tab-content {
   margin-top: 6.625rem;

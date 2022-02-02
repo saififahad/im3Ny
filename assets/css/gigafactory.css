@@ -19,14 +19,17 @@
   font-family: avenir-bold;
   src: url("/assets/fonts/AvenirNextLTPro-Bold.otf");
 }
+
 @font-face {
   font-family: avenir-italic;
   src: url("/assets/fonts/AvenirNextLTPro-It.otf");
 }
+
 @font-face {
   font-family: avenir-regular;
   src: url("/assets/fonts/AvenirNextLTPro-Regular.otf");
 }
+
 /*============GENERAL============= */
 
 h1,
@@ -47,6 +50,7 @@ a {
   /**/
   text-decoration: none;
 }
+
 /*============BASE============= */
 
 html {
@@ -121,6 +125,7 @@ html {
 .navbar .navbar-toggler:focus {
   box-shadow: none;
 }
+
 /*=======HERO SECTION STYLING STARTS======== */
 
 .hero {
@@ -164,6 +169,7 @@ html {
   border-radius: 0.1rem;
   background-color: #ed2024;
 }
+
 /*=======HERO SECTION STYLING ENDS======== */
 /*=======DESCRIPTION SECTION STYLING STARTS======== */
 
@@ -203,29 +209,36 @@ html {
   position: relative;
   padding-bottom: 0.375rem;
 }
+
 /*=======DESCRIPTION SECTION STYLING ENDS======== */
 /*=======CLOCK SECTION STYLING STARTS======== */
 
 .clock {
-  margin-top: 5rem;
+  margin-top: 10rem;
+  margin-bottom: 10rem;
 }
 
 .clock-section-row {
   padding: 0 4.5rem;
 }
 
-.clock-battery-img img {
+/* .clock-battery-img img {
   max-width: 100%;
+} */
+.clock-battery-img img {
+  width: 85%;
 }
 
 .clock-battery-img-content p {
   font: 1.4rem gentona-book;
-  margin-top: 0.825rem;
+
 }
 
 .statistics-content h2 {
   font: 3.96rem gentona-book;
+  margin-top: .9375rem;
 }
+
 .statistics-content p {
   font: 1.4rem gentona-book;
 }
@@ -233,9 +246,11 @@ html {
 .statistics-content img {
   width: 30%;
 }
+
 .statistics-content .second-img {
   width: 80%;
 }
+
 .statistics-content .third-img {
   width: 54%;
 }
@@ -253,11 +268,12 @@ html {
 .future-gigafactory-title h2::after {
   width: 21rem;
 }
+
 .future-gigafactory-img {
   margin-top: 4rem;
 }
 
-.future-gigafactory-text p{
+.future-gigafactory-text p {
   font: 1.3rem gentona-book;
   margin-top: 2.2rem;
 }
@@ -277,6 +293,7 @@ html {
 .football-pitch-heading h2 {
   font: 5rem gentona-bold;
 }
+
 .football-pitch-heading p {
   font: 1.8rem gentona-book;
   color: #ed2024;
@@ -290,11 +307,13 @@ html {
 .statistics-content .first-img {
   width: 50px;
 }
+
 .statistics-content .second-img {
-  width: 55px;
+  width: 50px;
 }
+
 .statistics-content .third-img {
-  width: 46px;
+  width: 50px;
 }
 
 /* .clock-img h2,
@@ -308,11 +327,9 @@ html {
 
 footer {
   margin-top: 6.25rem;
-  background-image: linear-gradient(
-      to right,
+  background-image: linear-gradient(to right,
       rgba(0, 0, 0, 0.65),
-      rgba(0, 0, 0, 0.65)
-    ),
+      rgba(0, 0, 0, 0.65)),
     url("/assets/images/footer.webp");
   background-size: cover;
   background-position: center;
@@ -425,6 +442,7 @@ footer .footer-mailbox li:nth-child(2) i {
   text-align: center;
   cursor: pointer;
 }
+
 /*=========FOOTER STYLING ENDS========== */
 /*=========MEDIA QUERY FOR TABLET IPADS PROTRAT MODE==========*/
 
@@ -432,33 +450,43 @@ footer .footer-mailbox li:nth-child(2) i {
   html {
     font-size: 13px;
   }
+
   .navbar .navbar-brand img {
     width: 130px;
   }
+
   .navbar .navbar-nav .nav-item {
     margin-right: 0.3rem;
   }
+
   .hero-section-img {
     height: unset;
   }
+
   .description-content {
     padding-left: 0rem;
   }
+
   .clock-section-row {
     padding: 0 0.8rem;
   }
+
   .statistics-content .first-img {
     width: 50px;
   }
+
   .statistics-content .second-img {
     width: 55px;
   }
+
   .statistics-content .third-img {
     width: 44px;
   }
+
   .statistics-content h2 {
     font: 3rem gentona-book;
   }
+
   .footer-icons {
     margin-left: 1.5rem;
   }
@@ -470,6 +498,7 @@ footer .footer-mailbox li:nth-child(2) i {
     font-size: 1.3rem;
   }
 }
+
 /*=========MEDIA QUERY FOR SMALL DEVICES LANDSCAPE MODE==========*/
 
 @media (min-width: 576px) and (max-width: 767px) {
@@ -480,30 +509,38 @@ footer .footer-mailbox li:nth-child(2) i {
   .navbar .navbar-brand img {
     width: 110px;
   }
+
   .hero-section-img {
     height: unset;
   }
+
   .description-content {
     padding-left: 0rem;
   }
+
   .clock-section-row {
     padding: 0 3.1875rem;
   }
+
   /* .statistics-content h2 {
     font: 3.6rem gentona-book;
   } */
   .statistics-content .first-img {
     width: 50px;
   }
+
   .statistics-content .second-img {
     width: 55px;
   }
+
   .statistics-content .third-img {
     width: 44px;
   }
+
   .statistics-content h2 {
     font: 3rem gentona-book;
   }
+
   footer .footer-logo img {
     width: 90px;
   }
@@ -526,12 +563,14 @@ footer .footer-mailbox li:nth-child(2) i {
     margin-left: 2rem;
   }
 }
+
 /*========MEDIA QUERY FOR SMALL DEVICES (MOBILE DEVICES)========== */
 
 @media (max-width: 575px) {
   html {
     font-size: 11px;
   }
+
   .navbar {
     padding: 0.2rem 1rem;
   }
@@ -539,74 +578,96 @@ footer .footer-mailbox li:nth-child(2) i {
   .navbar .navbar-brand img {
     width: 100px;
   }
+
   .navbar .navbar-nav .nav-item .nav-link {
     font-family: gentona-medium;
     font-size: 1.5rem;
     display: inline-block;
   }
+
   .navbar .navbar-nav .nav-item {
     margin-top: 0.6rem;
     margin-right: 0;
   }
+
   .hero-section-title {
     padding: 0 0 1rem 2rem;
   }
+
   .hero-section-title h1 {
     font-size: 2rem;
   }
+
   .hero-section-title h1::after {
     width: 7rem;
   }
+
   .hero-section-img {
     height: unset;
   }
+
   .description,
   .description.second {
     margin-top: 3rem;
   }
+
   .statistics-content .first-img {
     width: 50px;
   }
+
   .statistics-content .second-img {
     width: 55px;
   }
+
   .statistics-content .third-img {
     width: 44px;
   }
+
   .statistics-content h2 {
     font: 3rem gentona-book;
   }
+
   .statistics-content.middle {
     margin: 2.375rem 0;
   }
+
   .statistics-section {
     margin-top: 4rem;
   }
+
   .clock {
     margin-top: 3rem;
   }
+
   .clock-battery-img img {
     max-width: 70%;
   }
+
   .football-pitch-section,
-  .future-gigafactory-section{
+  .future-gigafactory-section {
     padding: 0 1.875rem;
   }
-  .football-pitch-section .football-pitch-heading{
+
+  .football-pitch-section .football-pitch-heading {
     margin-top: 1.5rem;
   }
+
   .description-img {
     display: none;
   }
+
   .description-content {
     padding: 0 0 0 3rem;
   }
+
   .clock-left-section {
     padding: 0 30px;
   }
+
   .clock-section-content {
     padding: 0 16px;
   }
+
   footer {
     padding: 3.5rem 2.8rem 3.5rem 2.8rem;
   }

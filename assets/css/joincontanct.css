@@ -19,10 +19,12 @@
   font-family: avenir-bold;
   src: url("/assets/fonts/AvenirNextLTPro-Bold.otf");
 }
+
 @font-face {
   font-family: avenir-italic;
   src: url("/assets/fonts/AvenirNextLTPro-It.otf");
 }
+
 @font-face {
   font-family: avenir-regular;
   src: url("/assets/fonts/AvenirNextLTPro-Regular.otf");
@@ -323,11 +325,9 @@ html {
 
 footer {
   margin-top: 6.25rem;
-  background-image: linear-gradient(
-      to right,
+  background-image: linear-gradient(to right,
       rgba(0, 0, 0, 0.65),
-      rgba(0, 0, 0, 0.65)
-    ),
+      rgba(0, 0, 0, 0.65)),
     url("/assets/images/footer.webp");
   background-size: cover;
   background-position: center;
@@ -449,15 +449,20 @@ footer .footer-mailbox li:nth-child(2) i {
   html {
     font-size: 13px;
   }
+
   .navbar .navbar-brand img {
     width: 130px;
   }
+
   .navbar .navbar-nav .nav-item {
     margin-right: 0.3rem;
   }
+
   .footer-icons {
     margin-left: 1.5rem;
   }
+
+
 
   footer .footer-links li a,
   footer .footer-mailbox li:nth-child(1),
@@ -477,6 +482,7 @@ footer .footer-mailbox li:nth-child(2) i {
   .navbar .navbar-brand img {
     width: 110px;
   }
+
   footer .footer-logo img {
     width: 90px;
   }
@@ -506,6 +512,7 @@ footer .footer-mailbox li:nth-child(2) i {
   html {
     font-size: 11px;
   }
+
   .navbar {
     padding: 0.2rem 1rem;
   }
@@ -514,39 +521,48 @@ footer .footer-mailbox li:nth-child(2) i {
     width: 100px;
     position: unset;
   }
+
   .navbar .navbar-nav .nav-item .nav-link,
   .navbar .nav-contact .nav-contact-info a {
     font-family: gentona-medium;
     font-size: 1.5rem;
     display: inline-block;
   }
+
   .navbar .navbar-nav .nav-item {
     margin-top: 0.6rem;
     margin-right: 0;
   }
+
   .navbar .nav-contact {
     justify-content: center;
     margin-right: unset;
     margin-top: 10px;
   }
+
   .contact-form-wrapper .input-field-row.middle,
   .contact-form-wrapper .input-field-row.third-row {
     margin: unset;
   }
+
   .contact-form-wrapper {
     padding: 0 14px;
     margin-top: 4rem;
   }
+
   .input-field,
   .message-box {
     margin-top: 20px;
   }
+
   .input-field.first {
     margin-top: 0;
   }
+
   .input-checkbox label {
     font-size: 8px;
   }
+
   footer {
     padding: 3.5rem 2.8rem 3.5rem 2.8rem;
   }
