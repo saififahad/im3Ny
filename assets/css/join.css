@@ -161,7 +161,9 @@ html {
 
 /*=======NAVBAR STYLING ENDS======== */
 /*=======HERO SECTION STYLING STARTS======== */
-
+.main-wrapper{
+  position: relative;
+}
 .hero-section {
   position: relative;
 }
@@ -187,10 +189,10 @@ html {
 
 .hero-section-title {
   position: absolute;
-  left: 0;
-  bottom: 0;
+  left: 5rem;
+  bottom: 2rem;
   z-index: 10;
-  padding: 0 0 2rem 5rem;
+  /* padding: 0 0 2rem 5rem; */
 }
 
 .hero-section-title h1 {
@@ -509,19 +511,27 @@ html {
 }
 
 .apply-btn a {
-  display: inline-block;
+  display:block;
   width: 6.3rem;
   height: 2.1rem;
   font: 1.3rem gentona-book;
   color: #fff;
   background-color: #ed2024;
   line-height: 1.9rem;
+  text-align: center;
+  margin-left: auto;
 }
 
 .vacancy-row:not(.vacancy-row.first) {
   margin-top: 2.25rem;
 }
 
+
+.vacancy-row{
+  width: 70%;
+  margin: auto;
+  /* border: 1px solid red; */
+}
 /*=======VACANCY SECTION STYLING ENDS======== */
 /*=======FOOTER SECTION STYLING STARTS======== */
 
@@ -647,6 +657,18 @@ footer .footer-mailbox li:nth-child(2) i {
 
 /*=======FOOTER SECTION STYLING ENDS======== */
 /*=========MEDIA QUERY FOR TABLET IPADS PROTRAT MODE==========*/
+
+@media (min-width: 768px) and (max-width: 1024px) and (orientation: portrait){
+  .main-wrapper{
+    min-height: 100vh;
+  }
+  .footer-2{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+  }
+}
 
 @media (min-width: 768px) and (max-width: 1024px) {
   html {
@@ -840,7 +862,9 @@ footer .footer-mailbox li:nth-child(2) i {
   }
 
   .hero-section-title {
-    padding: 0 0 1rem 2rem;
+    left: 3rem;
+    bottom: .5rem;
+    /* padding: 0 0 1rem 2rem; */
   }
 
   .hero-section-title h1 {
@@ -908,6 +932,12 @@ footer .footer-mailbox li:nth-child(2) i {
 
   .overlay-content p {
     font: 1.4rem gentona-book;
+  }
+
+  .vacancy-row{
+    width: 90%;
+    margin: auto;
+    /* border: 1px solid red; */
   }
 
   footer {

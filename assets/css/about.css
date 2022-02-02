@@ -164,9 +164,9 @@ html {
 
 .landing-section-title {
   position: absolute;
-  left: 0;
-  bottom: 0;
-  padding: 0 0 2rem 5rem;
+  left: 5rem;
+  bottom: 2rem;
+  /* padding: 0 0 2rem 5rem; */
 }
 
 .landing-section-title h1 {
@@ -570,10 +570,23 @@ footer .footer-mailbox li:nth-child(2) i {
     font-size: 13px;
   }
 
-  /* .cell-section-content {
-    margin-left: -1rem;
-    border: 1px solid red;
-  } */
+  .our-team-card-content h3,
+.our-team-card-overlay-content h3 {
+  font-size: 1.5rem;
+}
+
+.our-team-card-content p,
+.our-team-card-overlay-content p {
+  font: .7rem gentona-book;
+}
+
+.our-team-card-overlay-content a {
+  margin-top: 1rem;
+}
+
+.our-team-card-overlay-content a i {
+  font-size: 1rem;
+}
 
   .cell-section-content p {
     margin-top: 2.1rem;
@@ -597,23 +610,6 @@ footer .footer-mailbox li:nth-child(2) i {
 
   .cell-section-content p::before {
     width: 13%;
-  }
-
-  .our-team-card-overlay-content h3 {
-    font-size: 1.5rem;
-  }
-
-  .our-team-card-content p,
-  .our-team-card-overlay-content p {
-    font: .8rem gentona-book;
-  }
-
-  .our-team-card-overlay-content a {
-    margin-top: 0.4rem;
-  }
-
-  .our-team-card-overlay-content a i {
-    font-size: 1.5rem;
   }
   
   .footer-icons {
@@ -652,12 +648,22 @@ footer .footer-mailbox li:nth-child(2) i {
     width: 8%;
   }
 
-  .our-team-card-overlay-content p {
-    font-size: 0.9rem;
+  .our-team-card-content h3,
+  .our-team-card-overlay-content h3 {
+    font-size: 1.2rem;
   }
-
+  
+  .our-team-card-content p,
+  .our-team-card-overlay-content p {
+    font: .7rem gentona-book;
+  }
+  
   .our-team-card-overlay-content a {
-    margin-top: 0.6rem;
+    margin-top: 1rem;
+  }
+  
+  .our-team-card-overlay-content a i {
+    font-size: 1rem;
   }
 
   .owl-carousel .owl-nav button {
@@ -748,7 +754,9 @@ footer .footer-mailbox li:nth-child(2) i {
   }
 
   .landing-section-title {
-    padding: 0 0 1rem 2rem;
+    left: 3rem;
+    bottom: .5rem;
+    /* padding: 0 0 1rem 2rem; */
   }
 
   .landing-section-title h1 {

@@ -39,7 +39,7 @@ const appendHtml = (data) => {
     return ` <div class="media-card">
     <div class="row">
     
-      <div class="col-sm-3">
+      <div class="col-sm-4 col-md-4 col-lg-3">
         <div class="card-img">
           <img
             src=${imgUrl}
@@ -48,7 +48,7 @@ const appendHtml = (data) => {
           />
         </div>
       </div>
-      <div class="col-sm-9 news-card-media">
+      <div class="col-sm-8 col-md-8 col-lg-9 news-card-media">
       <a href=${url}>
         <div class="media-card-content">
           <h2 class="news-card-date">${date}</h2>
