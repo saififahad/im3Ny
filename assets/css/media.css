@@ -163,10 +163,10 @@ html {
 
 .landing-section .landing-section-content {
   position: absolute;
-  left: 0;
-  bottom: 0;
+  left: 5rem;
+  bottom: 2rem;
   z-index: 100;
-  padding: 0 0 1rem 4rem;
+  /* padding: 0 0 1rem 4rem; */
 }
 
 .landing-section-content h1 {
@@ -579,7 +579,9 @@ footer .footer-mailbox li:nth-child(2) i {
     height: unset;
   }
   .landing-section .landing-section-content {
-    padding: 0 0 1rem 2rem;
+    left: 2rem;
+    bottom: 1rem;
+    /* padding: 0 0 1rem 2rem; */
   }
   .landing-section-content h1 {
     font: 2rem gentona-bold;

@@ -49,4 +49,3 @@ if(window.innerWidth <= 1024){
 if(window.innerWidth <= 575){
   height = 2;
 }
-
