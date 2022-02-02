@@ -2,7 +2,7 @@ let bolt = document.querySelector(".lightning-bolt");
 let cloud = document.querySelector(".cloud");
 let recycle = document.querySelector(".recyclable");
 let staticHeight = document.querySelector(".statistics-section");
-let home = document.querySelector('.hero');
+let home = document.querySelector(".hero");
 let boltCounter = 0;
 let cloudCounter = 0;
 let recycleCounter = 0;
@@ -10,9 +10,9 @@ let flag = false;
 
 let height = 2;
 
-window.addEventListener('scroll', function(){
-  if(window.scrollY >= home.clientHeight / height){
-    if(flag == false){
+window.addEventListener("scroll", function () {
+  if (window.scrollY >= home.clientHeight / height) {
+    if (flag == false) {
       flag = true;
       setInterval(() => {
         if (boltCounter == 235000) {
@@ -21,7 +21,7 @@ window.addEventListener('scroll', function(){
           boltCounter += 250;
           bolt.innerHTML = boltCounter + "+";
         }
-      }, 0)
+      }, 0);
       setInterval(() => {
         if (cloudCounter == 175) {
           clearInterval();
@@ -43,9 +43,9 @@ window.addEventListener('scroll', function(){
   }
 });
 
-if(window.innerWidth <= 1024){
+if (window.innerWidth <= 1024) {
   height = 100;
 }
-if(window.innerWidth <= 575){
+if (window.innerWidth <= 575) {
   height = 2;
 }
