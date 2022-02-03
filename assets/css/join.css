@@ -658,7 +658,7 @@ footer .footer-mailbox li:nth-child(2) i {
 /*=======FOOTER SECTION STYLING ENDS======== */
 /*=========MEDIA QUERY FOR TABLET IPADS PROTRAT MODE==========*/
 
-@media (min-width: 768px) and (max-width: 1024px) and (orientation: portrait){
+@media (min-width: 577px) and (max-width: 1200px) and (orientation: portrait){
   .main-wrapper{
     min-height: 100vh;
   }
@@ -958,5 +958,18 @@ footer .footer-mailbox li:nth-child(2) i {
 
   footer .footer-content {
     margin-top: 2.375rem;
+  }
+
+}
+
+@media(max-width: 575px) and (min-height: 790px){
+    .main-wrapper{
+    min-height: 100vh;
+  }
+  .footer-2{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
   }
 }

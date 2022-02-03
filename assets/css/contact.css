@@ -385,6 +385,7 @@
      cursor: pointer;
  }
  /* footer styling ends */
+
  /* Media query for tablets ipads portrait mode */
  
  @media (min-width: 768px) and (max-width: 1024px) {
@@ -419,6 +420,18 @@
          font-size: 1.3rem;
      }
  }
+ @media (min-width: 577px) and (max-width: 1024px) and (orientation: portrait){
+    .page-wrapper{
+      min-height: 100vh;
+      /* overflow: hidden; */
+    }
+    footer{
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+    }
+  }
  /* Media query for Mobile devices lanscape mode and for low resolution tablets */
  
  @media (min-width: 576px) and (max-width: 767px) {

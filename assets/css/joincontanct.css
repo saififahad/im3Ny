@@ -443,6 +443,19 @@ footer .footer-mailbox li:nth-child(2) i {
 
 /*=======FOOTER SECTION STYLING ENDS======= */
 
+@media (min-width: 577px) and (max-width: 1200px) and (orientation: portrait){
+  .main-wrapper{
+    min-height: 100vh;
+    overflow: hidden;
+  }
+  .footer{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+  }
+}
+
 /*=========MEDIA QUERY FOR TABLET IPADS PROTRAT MODE==========*/
 
 @media (min-width: 768px) and (max-width: 1024px) {
