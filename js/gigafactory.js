@@ -10,42 +10,42 @@ let flag = false;
 
 let height = 2;
 
-window.addEventListener("scroll", function () {
-  if (window.scrollY >= home.clientHeight / height) {
-    if (flag == false) {
-      flag = true;
-      setInterval(() => {
-        if (boltCounter == 235000) {
-          clearInterval();
-        } else {
-          boltCounter += 250;
-          bolt.innerHTML = boltCounter + "+";
+window.addEventListener("scroll", function() {
+    if (window.scrollY >= home.clientHeight / height) {
+        if (flag == false) {
+            flag = true;
+            setInterval(() => {
+                if (boltCounter == 235) {
+                    clearInterval();
+                } else {
+                    boltCounter += 1;
+                    bolt.innerHTML = boltCounter + "+";
+                }
+            }, 18);
+            setInterval(() => {
+                if (cloudCounter == 175) {
+                    clearInterval();
+                } else {
+                    cloudCounter += 1;
+                    cloud.innerHTML = cloudCounter;
+                }
+            }, 22);
+            setInterval(() => {
+                if (recycleCounter == 95) {
+                    clearInterval();
+                } else {
+                    recycleCounter += 1;
+                    recycle.innerHTML = recycleCounter + "%";
+                    ("%");
+                }
+            }, 38);
         }
-      }, 0);
-      setInterval(() => {
-        if (cloudCounter == 175) {
-          clearInterval();
-        } else {
-          cloudCounter += 1;
-          cloud.innerHTML = cloudCounter;
-        }
-      }, 22);
-      setInterval(() => {
-        if (recycleCounter == 95) {
-          clearInterval();
-        } else {
-          recycleCounter += 1;
-          recycle.innerHTML = recycleCounter + "%";
-          ("%");
-        }
-      }, 38);
     }
-  }
 });
 
 if (window.innerWidth <= 1024) {
-  height = 100;
+    height = 100;
 }
 if (window.innerWidth <= 575) {
-  height = 2;
+    height = 2;
 }
