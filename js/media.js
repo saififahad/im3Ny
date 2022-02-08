@@ -19,24 +19,24 @@ arrow.addEventListener("click", function () {
 const appendHtml = (data) => {
   // console.log(data);
   const desktopHtml = data.map((el) => {
-    let url = "";
+		let url = '';
 
-    if (el?.attributes?.url) {
-      url = el?.attributes?.url;
-    } else if (el?.attributes?.attachment?.data?.attributes?.url) {
-      url =
-        "http://35.173.61.233:1337" +
-        el?.attributes?.attachment?.data?.attributes?.url;
-    } else {
-      url = `/news.html?id=${el.id}`;
-    }
-    let date = new Date(el.attributes.published);
-    date = date.toLocaleDateString("en-IN");
+		if (el?.attributes?.url) {
+			url = el?.attributes?.url;
+		} else if (el?.attributes?.attachment?.data?.attributes?.url) {
+			url =
+				'http://35.173.61.233:1337' +
+				el?.attributes?.attachment?.data?.attributes?.url;
+		} else {
+			url = `/news.html?id=${el.id}`;
+		}
+		let date = new Date(el.attributes.published);
+		date = new Date(date).toLocaleDateString();
 
-    let imgUrl =
-      "http://35.173.61.233:1337" +
-      el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
-    return ` <div class="media-card">
+		let imgUrl =
+			'http://35.173.61.233:1337' +
+			el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
+		return ` <div class="media-card">
     <div class="row">
     
       <div class="col-sm-4 col-md-4 col-lg-3">
@@ -55,7 +55,7 @@ const appendHtml = (data) => {
           <h2 class="news-card-heading">${el.attributes.Title}</h2>
          
           <p class="news-card-paragraph">
-          ${el.attributes.description.substring(0, 370) + "..."}
+          ${el.attributes.description.substring(0, 370) + '...'}
           </p>
           <div class="arrow text-end">
             <i class="fas fa-arrow-right"></i>
@@ -69,31 +69,31 @@ const appendHtml = (data) => {
 
   // console.log(desktopHtml);
 
-  document.getElementById("media-card-desktop").innerHTML = desktopHtml;
+  document.getElementById('media-card-desktop').innerHTML = desktopHtml;
 
   const mobileHtml = data.map((el, i) => {
-    let url = "";
+		let url = '';
 
-    if (el?.attributes?.url) {
-      url = el?.attributes?.url;
-    } else if (el?.attributes?.attachment?.data?.attributes?.url) {
-      url =
-        "http://35.173.61.233:1337" +
-        el?.attributes?.attachment?.data?.attributes?.url;
-    } else {
-      url = `/news.html?id=${el.id}`;
-    }
+		if (el?.attributes?.url) {
+			url = el?.attributes?.url;
+		} else if (el?.attributes?.attachment?.data?.attributes?.url) {
+			url =
+				'http://35.173.61.233:1337' +
+				el?.attributes?.attachment?.data?.attributes?.url;
+		} else {
+			url = `/news.html?id=${el.id}`;
+		}
 
-    let imgUrl =
-      "http://35.173.61.233:1337" +
-      el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
-    let html = "";
+		let imgUrl =
+			'http://35.173.61.233:1337' +
+			el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
+		let html = '';
 
-    let date = new Date(el.attributes.published);
-    date = date.toLocaleDateString("en-IN");
+		let date = new Date(el.attributes.published);
+		date = new Date(date).toLocaleDateString();
 
-    if (i === 0) {
-      html += `  <div class="carousel-item active">
+		if (i === 0) {
+			html += `  <div class="carousel-item active">
       <div class="row news-card-media">
       <a href=${url}>
         <div class="col-12">
@@ -109,11 +109,11 @@ const appendHtml = (data) => {
           <div class="media-card-content">
           <h2 class="news-card-date">${date}</h2>
           <h2 class="news-card-heading">${
-            el.attributes.Title.substring(0, 30) + "..."
-          }</h2>
+				el.attributes.Title.substring(0, 30) + '...'
+			}</h2>
          
           <p class="news-card-paragraph">
-          ${el.attributes.description.substring(0, 130) + "..."}
+          ${el.attributes.description.substring(0, 130) + '...'}
           </p>
             <div class="arrow text-end">
               <i class="fas fa-arrow-right"></i>
@@ -123,8 +123,8 @@ const appendHtml = (data) => {
       </div>
       </a>
     </div>`;
-    } else {
-      html += ` <div class="carousel-item">
+		} else {
+			html += ` <div class="carousel-item">
       <div class="row news-card-media">
       <a href=${url}>
         <div class="col-12">
@@ -140,11 +140,11 @@ const appendHtml = (data) => {
           <div class="media-card-content">
           <h2 class="news-card-date">${date}</h2>
           <h2 class="news-card-heading">${
-            el.attributes.Title.substring(0, 30) + "..."
-          }</h2>
+				el.attributes.Title.substring(0, 30) + '...'
+			}</h2>
          
           <p class="news-card-paragraph">
-          ${el.attributes.description.substring(0, 130) + "..."}
+          ${el.attributes.description.substring(0, 130) + '...'}
           </p>
             <div class="arrow text-end">
               <i class="fas fa-arrow-right"></i>
@@ -154,8 +154,8 @@ const appendHtml = (data) => {
       </div>
       </a>
     </div>`;
-    }
-    return html;
+		}
+		return html;
   });
 
   document.getElementById("media-card-mobile").innerHTML = mobileHtml;

@@ -35,28 +35,28 @@ let counter3 = 0;
 
 const appendHtml = (data) => {
   const desktopHtml = data.map((el) => {
-    // let desc = el.attributes.description.substring(0, 80) + "...";
-    let desc = el.attributes.description;
-    let url = "";
+		// let desc = el.attributes.description.substring(0, 80) + "...";
+		let desc = el.attributes.description;
+		let url = '';
 
-    if (el?.attributes?.url) {
-      url = el?.attributes?.url;
-    } else if (el?.attributes?.attachment?.data?.attributes?.url) {
-      url =
-        "http://35.173.61.233:1337" +
-        el?.attributes?.attachment?.data?.attributes?.url;
-    } else {
-      url = `/news.html?id=${el.id}`;
-    }
+		if (el?.attributes?.url) {
+			url = el?.attributes?.url;
+		} else if (el?.attributes?.attachment?.data?.attributes?.url) {
+			url =
+				'http://35.173.61.233:1337' +
+				el?.attributes?.attachment?.data?.attributes?.url;
+		} else {
+			url = `/news.html?id=${el.id}`;
+		}
 
-    let imgUrl =
-      "http://35.173.61.233:1337" +
-      el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
+		let imgUrl =
+			'http://35.173.61.233:1337' +
+			el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
 
-    let date = new Date(el.attributes.published);
-    date = date.toLocaleDateString("en-IN");
+		let date = new Date(el.attributes.published);
+		date = new Date(date).toLocaleDateString();
 
-    return `<div class="col-sm-4 col-md-4 col-lg-3">
+		return `<div class="col-sm-4 col-md-4 col-lg-3">
   
         <div class="news-card-wrapper">
         <div class="news-card">
@@ -80,31 +80,31 @@ const appendHtml = (data) => {
     </div>`;
   });
 
-  document.getElementById("news-desktop").innerHTML = desktopHtml;
+  document.getElementById('news-desktop').innerHTML = desktopHtml;
 
   const mobileHtml = data.map((el, i) => {
-    let html = "";
-    let desc = el.attributes.description.substring(0, 110);
-    let url = "";
-    if (el?.attributes?.url) {
-      url = el?.attributes?.url;
-    } else if (el?.attributes?.attachment?.data?.attributes?.url) {
-      url =
-        "http://35.173.61.233:1337" +
-        el?.attributes?.attachment?.data?.attributes?.url;
-    } else {
-      url = `/news.html?id=${el.id}`;
-    }
+		let html = '';
+		let desc = el.attributes.description.substring(0, 110);
+		let url = '';
+		if (el?.attributes?.url) {
+			url = el?.attributes?.url;
+		} else if (el?.attributes?.attachment?.data?.attributes?.url) {
+			url =
+				'http://35.173.61.233:1337' +
+				el?.attributes?.attachment?.data?.attributes?.url;
+		} else {
+			url = `/news.html?id=${el.id}`;
+		}
 
-    let imgUrl =
-      "http://35.173.61.233:1337" +
-      el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
+		let imgUrl =
+			'http://35.173.61.233:1337' +
+			el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
 
-    let date = new Date(el.attributes.published);
-    date = date.toLocaleDateString("en-IN");
+		let date = new Date(el.attributes.published);
+		date = new Date(date).toLocaleDateString();
 
-    if (i === 0) {
-      html += `<div class="carousel-item active">
+		if (i === 0) {
+			html += `<div class="carousel-item active">
             <div class="news-card">
             <a href=${url}>
                 <div class="row">
@@ -115,9 +115,9 @@ const appendHtml = (data) => {
                         <div class="news-card-content ">
                         <h2 class="news-card-date">${date}</h2>
                         <h2 class="news-card-heading">${el.attributes.Title.substring(
-                          0,
-                          20
-                        )}</h2>
+							0,
+							20
+						)}</h2>
                        
                         <p class="news-card-paragraph">
                         ${desc}
@@ -131,8 +131,8 @@ const appendHtml = (data) => {
                 <a href="/news.html?id=${el.id}">
             </div>
         </div>`;
-    } else {
-      html += `<div class="carousel-item">
+		} else {
+			html += `<div class="carousel-item">
           <div class="news-card">
           <a href=${url}>
               <div class="row">
@@ -143,9 +143,9 @@ const appendHtml = (data) => {
                       <div class="news-card-content ">
                       <h2 class="news-card-date">${date}</h2>
                       <h2 class="news-card-heading">${el.attributes.Title.substring(
-                        0,
-                        30
-                      )}</h2>
+							0,
+							30
+						)}</h2>
                      
                       <p class="news-card-paragraph">
                       ${desc}
@@ -159,8 +159,8 @@ const appendHtml = (data) => {
               </a>
           </div>
       </div>`;
-    }
-    return html;
+		}
+		return html;
   });
 
   document.getElementById("news-mobile").innerHTML = mobileHtml;
