@@ -182,7 +182,7 @@ const fetchNews = async () => {
   </div>
 </div>`;
   const res = await fetch(
-    `http://35.173.61.233:1337/api/news-and-medias?pagination[limit]=3&populate=%2A`
+		`http://35.173.61.233:1337/api/news-and-medias?sort[0]=published%3Adesc&pagination[limit]=3&populate=%2A`
   );
 
   const data = await res.json();
