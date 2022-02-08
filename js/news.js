@@ -17,7 +17,7 @@ const fetchNews = async () => {
   let data = resData.data;
   console.log(data);
   let date = new Date(data.attributes.published);
-  date = new Date(date).toLocaleDateString();
+  date = new Date(date).toDateString().slice(4);
 
   var md = new Remarkable();
   const markdown = md.render(data.attributes.description);

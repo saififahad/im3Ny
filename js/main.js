@@ -54,7 +54,7 @@ const appendHtml = (data) => {
 			el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
 
 		let date = new Date(el.attributes.published);
-		date = new Date(date).toLocaleDateString();
+		date = new Date(date).toDateString().slice(4);
 
 		return `<div class="col-sm-4 col-md-4 col-lg-3">
   
@@ -101,7 +101,7 @@ const appendHtml = (data) => {
 			el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
 
 		let date = new Date(el.attributes.published);
-		date = new Date(date).toLocaleDateString();
+		date = new Date(date).toDateString().slice(4);
 
 		if (i === 0) {
 			html += `<div class="carousel-item active">
