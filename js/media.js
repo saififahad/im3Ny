@@ -31,7 +31,8 @@ const appendHtml = (data) => {
 			url = `/news.html?id=${el.id}`;
 		}
 		let date = new Date(el.attributes.published);
-		date = new Date(date).toDateString().slice(4);
+		let y = new Date(date).toDateString().split(' ');
+		date = y[1] + ' ' + y[2] + ',' + y[3];
 
 		let imgUrl =
 			'http://35.173.61.233:1337' +
@@ -90,7 +91,8 @@ const appendHtml = (data) => {
 		let html = '';
 
 		let date = new Date(el.attributes.published);
-		date = new Date(date).toDateString().slice(4);
+		let y = new Date(date).toDateString().split(' ');
+		date = y[1] + ' ' + y[2] + ',' + y[3];
 
 		if (i === 0) {
 			html += `  <div class="carousel-item active">
