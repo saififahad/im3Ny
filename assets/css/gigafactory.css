@@ -337,6 +337,19 @@ html {
     width: 50px;
 }
 
+.football-fields-subheading {
+    margin-top: 2rem;
+}
+
+.football-fields-subheading h2 {
+    font: 1.5rem gentona-bold;
+}
+
+.football-fields-text p {
+    font: 1.3rem gentona-book;
+    margin-top: .5rem;
+}
+
 
 /* .clock-img h2,
 .cell-img h2 {
