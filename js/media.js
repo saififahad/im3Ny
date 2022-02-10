@@ -1,31 +1,31 @@
 let asc = true;
 
 const arrow = document.getElementById("down-arrow");
-arrow.addEventListener("click", function () {
-  arrow.classList.toggle("active");
+arrow.addEventListener('click', function () {
+	arrow.classList.toggle('active');
 
-  if (asc === true) {
-    asc = false;
+	if (asc === true) {
+		asc = false;
 
-    fetchNews(
-      "http://35.173.61.233:1337/api/news-and-medias?sort[0]=published%3Adesc&populate=%2A"
-    );
-  } else {
-    asc = true;
-    fetchNews();
-  }
+		fetchNews(
+			'https://admin.imperium3.com/api/news-and-medias?sort[0]=published%3Adesc&populate=%2A'
+		);
+	} else {
+		asc = true;
+		fetchNews();
+	}
 });
 
 const appendHtml = (data) => {
-  // console.log(data);
-  const desktopHtml = data.map((el) => {
+	// console.log(data);
+	const desktopHtml = data.map((el) => {
 		let url = '';
 
 		if (el?.attributes?.url) {
 			url = el?.attributes?.url;
 		} else if (el?.attributes?.attachment?.data?.attributes?.url) {
 			url =
-				'http://35.173.61.233:1337' +
+				'https://admin.imperium3.com' +
 				el?.attributes?.attachment?.data?.attributes?.url;
 		} else {
 			url = `/news.html?id=${el.id}`;
@@ -35,7 +35,7 @@ const appendHtml = (data) => {
 		date = y[1] + ' ' + y[2] + ',' + y[3];
 
 		let imgUrl =
-			'http://35.173.61.233:1337' +
+			'https://admin.imperium3.com' +
 			el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
 		return ` <div class="media-card">
     <div class="row">
@@ -66,27 +66,27 @@ const appendHtml = (data) => {
       </div>
     </div>
   </div>`;
-  });
+	});
 
-  // console.log(desktopHtml);
+	// console.log(desktopHtml);
 
-  document.getElementById('media-card-desktop').innerHTML = desktopHtml;
+	document.getElementById('media-card-desktop').innerHTML = desktopHtml;
 
-  const mobileHtml = data.map((el, i) => {
+	const mobileHtml = data.map((el, i) => {
 		let url = '';
 
 		if (el?.attributes?.url) {
 			url = el?.attributes?.url;
 		} else if (el?.attributes?.attachment?.data?.attributes?.url) {
 			url =
-				'http://35.173.61.233:1337' +
+				'https://admin.imperium3.com' +
 				el?.attributes?.attachment?.data?.attributes?.url;
 		} else {
 			url = `/news.html?id=${el.id}`;
 		}
 
 		let imgUrl =
-			'http://35.173.61.233:1337' +
+			'https://admin.imperium3.com' +
 			el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
 		let html = '';
 
@@ -158,31 +158,31 @@ const appendHtml = (data) => {
     </div>`;
 		}
 		return html;
-  });
+	});
 
-  document.getElementById("media-card-mobile").innerHTML = mobileHtml;
+	document.getElementById('media-card-mobile').innerHTML = mobileHtml;
 };
 
 const fetchNews = async (
-  url = "http://35.173.61.233:1337/api/news-and-medias?sort[0]=published%3Aasc&populate=%2A"
+	url = 'https://admin.imperium3.com/api/news-and-medias?sort[0]=published%3Aasc&populate=%2A'
 ) => {
-  document.getElementById(
-    "media-card-desktop"
-  ).innerHTML = `<div class="d-flex justify-content-center">
+	document.getElementById(
+		'media-card-desktop'
+	).innerHTML = `<div class="d-flex justify-content-center">
   <div class="spinner-border" role="status">
     <span class="visually-hidden">Loading...</span>
   </div>
 </div>`;
-  document.getElementById(
-    "media-card-mobile"
-  ).innerHTML = `<div class="d-flex justify-content-center">
+	document.getElementById(
+		'media-card-mobile'
+	).innerHTML = `<div class="d-flex justify-content-center">
   <div class="spinner-border" role="status">
     <span class="visually-hidden">Loading...</span>
   </div>
 </div>`;
-  const res = await fetch(url);
-  const data = await res.json();
-  // console.log(data.data);
-  appendHtml(data.data);
+	const res = await fetch(url);
+	const data = await res.json();
+	// console.log(data.data);
+	appendHtml(data.data);
 };
 fetchNews();

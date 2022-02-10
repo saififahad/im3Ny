@@ -18,48 +18,48 @@ let about = document.getElementById("about");
 
 let uploadData = "";
 
-document.getElementById("input_file").addEventListener("change", async (e) => {
-  let resume = e.target.files[0];
+document.getElementById('input_file').addEventListener('change', async (e) => {
+	let resume = e.target.files[0];
 
-  let formData = new FormData();
+	let formData = new FormData();
 
-  formData.append("files", resume);
-  const res = await fetch("http://35.173.61.233:1337/api/upload", {
-    method: "POST",
-    body: formData,
-  });
-  const resData = await res.json();
-  uploadData = resData[0];
+	formData.append('files', resume);
+	const res = await fetch('https://admin.imperium3.com/api/upload', {
+		method: 'POST',
+		body: formData,
+	});
+	const resData = await res.json();
+	uploadData = resData[0];
 });
 
-document.getElementById("applyForm").addEventListener("submit", async (e) => {
-  e.preventDefault();
+document.getElementById('applyForm').addEventListener('submit', async (e) => {
+	e.preventDefault();
 
-  let data = {
-    firstName: firstName.value,
-    lastName: lastName.value,
-    email: email.value,
-    mobile: mobileNumber.value,
-    resume: `${uploadData.id}`,
-    currentCountry: country.value,
-    about: about.value,
-    job: jobId,
-  };
+	let data = {
+		firstName: firstName.value,
+		lastName: lastName.value,
+		email: email.value,
+		mobile: mobileNumber.value,
+		resume: `${uploadData.id}`,
+		currentCountry: country.value,
+		about: about.value,
+		job: jobId,
+	};
 
-  let senderData = JSON.stringify({
-    data: data,
-  });
-  try {
-    const res = await fetch("http://35.173.61.233:1337/api/applicants", {
-      method: "POST",
-      body: senderData,
-      headers: {
-        "Content-Type": "application/json",
-      },
-    });
-    const resData = await res.json();
+	let senderData = JSON.stringify({
+		data: data,
+	});
+	try {
+		const res = await fetch('https://admin.imperium3.com/api/applicants', {
+			method: 'POST',
+			body: senderData,
+			headers: {
+				'Content-Type': 'application/json',
+			},
+		});
+		const resData = await res.json();
 
-    document.getElementById("modal").innerHTML = `
+		document.getElementById('modal').innerHTML = `
 
       <div class="modal-content bg-success text-white">
         <div class="modal-header">
@@ -73,9 +73,9 @@ document.getElementById("applyForm").addEventListener("submit", async (e) => {
       </div>
     `;
 
-    document.getElementById("jobalert").click();
-  } catch (err) {
-    document.getElementById("modal").innerHTML = `
+		document.getElementById('jobalert').click();
+	} catch (err) {
+		document.getElementById('modal').innerHTML = `
     
     <div class="modal-content bg-danger text-white">
       <div class="modal-header">
@@ -88,23 +88,23 @@ document.getElementById("applyForm").addEventListener("submit", async (e) => {
       
     </div>
   `;
-  }
+	}
 
-  firstName.value = "";
-  lastName.value = "";
-  mobileNumber.value = "";
-  email.value = "";
-  country.value = "";
-  about.value = "";
+	firstName.value = '';
+	lastName.value = '';
+	mobileNumber.value = '';
+	email.value = '';
+	country.value = '';
+	about.value = '';
 });
 
 const fetchJobs = async () => {
-  const res = await fetch(`http://35.173.61.233:1337/api/jobs/${jobId}`);
-  const data = await res.json();
-  //   console.log(data.data);
+	const res = await fetch(`https://admin.imperium3.com/api/jobs/${jobId}`);
+	const data = await res.json();
+	//   console.log(data.data);
 
-  document.getElementById("jobpost-title").innerText =
-    data.data.attributes.Title;
+	document.getElementById('jobpost-title').innerText =
+		data.data.attributes.Title;
 };
 
 fetchJobs();

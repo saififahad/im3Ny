@@ -34,7 +34,7 @@ let counter3 = 0;
 // }, 49);
 
 const appendHtml = (data) => {
-  const desktopHtml = data.map((el) => {
+	const desktopHtml = data.map((el) => {
 		// let desc = el.attributes.description.substring(0, 80) + "...";
 		let desc = el.attributes.description;
 		let url = '';
@@ -43,14 +43,14 @@ const appendHtml = (data) => {
 			url = el?.attributes?.url;
 		} else if (el?.attributes?.attachment?.data?.attributes?.url) {
 			url =
-				'http://35.173.61.233:1337' +
+				'https://admin.imperium3.com' +
 				el?.attributes?.attachment?.data?.attributes?.url;
 		} else {
 			url = `/news.html?id=${el.id}`;
 		}
 
 		let imgUrl =
-			'http://35.173.61.233:1337' +
+			'https://admin.imperium3.com' +
 			el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
 
 		let date = new Date(el.attributes.published);
@@ -79,11 +79,11 @@ const appendHtml = (data) => {
         </div>
        
     </div>`;
-  });
+	});
 
-  document.getElementById('news-desktop').innerHTML = desktopHtml;
+	document.getElementById('news-desktop').innerHTML = desktopHtml;
 
-  const mobileHtml = data.map((el, i) => {
+	const mobileHtml = data.map((el, i) => {
 		let html = '';
 		let desc = el.attributes.description.substring(0, 110);
 		let url = '';
@@ -91,14 +91,14 @@ const appendHtml = (data) => {
 			url = el?.attributes?.url;
 		} else if (el?.attributes?.attachment?.data?.attributes?.url) {
 			url =
-				'http://35.173.61.233:1337' +
+				'https://admin.imperium3.com' +
 				el?.attributes?.attachment?.data?.attributes?.url;
 		} else {
 			url = `/news.html?id=${el.id}`;
 		}
 
 		let imgUrl =
-			'http://35.173.61.233:1337' +
+			'https://admin.imperium3.com' +
 			el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
 
 		let date = new Date(el.attributes.published);
@@ -163,34 +163,34 @@ const appendHtml = (data) => {
       </div>`;
 		}
 		return html;
-  });
+	});
 
-  document.getElementById("news-mobile").innerHTML = mobileHtml;
+	document.getElementById('news-mobile').innerHTML = mobileHtml;
 };
 
 const fetchNews = async () => {
-  document.getElementById(
-    "news-desktop"
-  ).innerHTML = `<div class="d-flex justify-content-center">
+	document.getElementById(
+		'news-desktop'
+	).innerHTML = `<div class="d-flex justify-content-center">
   <div class="spinner-border" role="status">
     <span class="visually-hidden">Loading...</span>
   </div>
 </div>`;
-  document.getElementById(
-    "news-mobile"
-  ).innerHTML = `<div class="d-flex justify-content-center">
+	document.getElementById(
+		'news-mobile'
+	).innerHTML = `<div class="d-flex justify-content-center">
   <div class="spinner-border" role="status">
     <span class="visually-hidden">Loading...</span>
   </div>
 </div>`;
-  const res = await fetch(
-		`http://35.173.61.233:1337/api/news-and-medias?sort[0]=published%3Adesc&pagination[limit]=3&populate=%2A`
-  );
+	const res = await fetch(
+		`https://admin.imperium3.com/api/news-and-medias?sort[0]=published%3Adesc&pagination[limit]=3&populate=%2A`
+	);
 
-  const data = await res.json();
-  setTimeout(() => {
-    appendHtml(data.data);
-  }, 3000);
+	const data = await res.json();
+	setTimeout(() => {
+		appendHtml(data.data);
+	}, 3000);
 };
 fetchNews();
 let flag = false;

@@ -11,7 +11,7 @@ const fetchNews = async () => {
 </div>`;
 
   const res = await fetch(
-    `http://35.173.61.233:1337/api/news-and-medias/${newsId}?populate=%2A`
+		`https://admin.imperium3.com/api/news-and-medias/${newsId}?populate=%2A`
   );
   let resData = await res.json();
   let data = resData.data;
@@ -24,15 +24,15 @@ const fetchNews = async () => {
   const markdown = md.render(data.attributes.description);
   console.log(markdown);
 
-  document.getElementById("news-title").innerHTML = data.attributes.Title;
-  document.getElementById("news-date").innerHTML = `Published on : ${date}`;
+  document.getElementById('news-title').innerHTML = data.attributes.Title;
+  document.getElementById('news-date').innerHTML = `Published on : ${date}`;
   document.getElementById(
-    "news-image-container"
+		'news-image-container'
   ).innerHTML = `<img src="" alt="" id="news-image" />`;
 
-  document.getElementById("news-image").src =
-    "http://35.173.61.233:1337" +
-    data.attributes.cover.data.attributes.formats.large.url;
+  document.getElementById('news-image').src =
+		'https://admin.imperium3.com' +
+		data.attributes.cover.data.attributes.formats.large.url;
 
   document.getElementById("news").innerHTML = markdown;
 };

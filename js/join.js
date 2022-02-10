@@ -55,7 +55,7 @@ const appendHtml = (data) => {
 };
 
 const fetchJobs = async () => {
-  const res = await fetch(`http://35.173.61.233:1337/api/jobs`);
+  const res = await fetch(`https://admin.imperium3.com/api/jobs`);
   const data = await res.json();
   //   console.log(data.data);
   appendHtml(data.data);

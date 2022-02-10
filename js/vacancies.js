@@ -43,7 +43,7 @@ const fetchJobs = async () => {
     <span class="visually-hidden">Loading...</span>
   </div>
 </div>`;
-  const res = await fetch(`http://35.173.61.233:1337/api/jobs/${jobId}`);
+  const res = await fetch(`https://admin.imperium3.com/api/jobs/${jobId}`);
   const data = await res.json();
   //   console.log(data.data);
   appendInHtml(data.data);
