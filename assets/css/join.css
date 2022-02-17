@@ -876,8 +876,8 @@ footer .footer-mailbox li:nth-child(2) i {
     .value-card-overlay {
         display: flex;
         flex-direction: column;
-        justify-content: flex-start;
-        padding: 2.4rem 2.4rem 0 2.4rem;
+        justify-content: center;
+        padding: 2.4rem;
     }
     .value-card-icon img {
         width: 29px;
