@@ -517,6 +517,7 @@ body {
     margin-top: 3rem;
 }
 
+
 /*=======SOLUTIONS CAROUSEL STARTS======== */
 
 .carosuel-wrapper {
@@ -681,7 +682,7 @@ body {
     margin-top: 50px;
 }
 
-.solutions .solutions-card .solutions-card-overlay .solutions-card-icon .devices-img{
+.solutions .solutions-card .solutions-card-overlay .solutions-card-icon .devices-img {
     width: 20px;
 }
 
@@ -825,7 +826,7 @@ footer .footer-mailbox li:nth-child(2) i {
     .products-content-2 .first-img {
         width: 36px;
     }
-    .solutions .solutions-card .solutions-card-overlay .solutions-card-icon .devices-img{
+    .solutions .solutions-card .solutions-card-overlay .solutions-card-icon .devices-img {
         width: 15px;
     }
     @keyframes scrolling {
@@ -898,9 +899,9 @@ footer .footer-mailbox li:nth-child(2) i {
   .navbar .navbar-nav .nav-item .nav-link {
     font-size: 1.2rem;
   } */
-  .solutions .solutions-card .solutions-card-overlay .solutions-card-icon .devices-img{
-    width: 12px;
-}
+    .solutions .solutions-card .solutions-card-overlay .solutions-card-icon .devices-img {
+        width: 12px;
+    }
     .navbar .navbar-brand img {
         width: 110px;
     }
@@ -1056,6 +1057,9 @@ footer .footer-mailbox li:nth-child(2) i {
         width: 13.75rem;
         height: 2.8rem;
     }
+    /* .magnis {
+        margin-right: 5px;
+    } */
     footer {
         padding: 3.5rem 2.8rem 3.5rem 2.8rem;
     }
