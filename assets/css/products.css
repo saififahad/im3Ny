@@ -373,7 +373,8 @@ html {
     margin-right: 1.25rem;
 }
 
-.slider-btn a:nth-child(2) {
+.slider-btn a:nth-child(2),
+.slider-btn.transparent-btn a {
     background: transparent;
     border: 0.125rem solid #ed2024;
     color: #ed2024;
@@ -598,6 +599,7 @@ td {
     border: none !important;
 }
 
+
 /* .solutions-tabs-wrapper .nav-item {
   margin-right: 30px;
 } */
@@ -814,51 +816,39 @@ footer .footer-mailbox li:nth-child(2) i {
     html {
         font-size: 13px;
     }
-
     .navbar .navbar-nav .nav-item {
         margin-right: 0.3rem;
     }
-
     .navbar .navbar-brand img {
         width: 130px;
     }
-
     .landing-section-img {
         height: unset;
     }
-
     .products-content .content h1::after {
         width: 9rem;
     }
-
     .solutions-tab-title h2 {
         font: 1.7rem gentona-book;
     }
-
     .carousel-content {
         padding: 0 1.5rem 0 2.5rem;
     }
-
     .carousel-indicators {
         bottom: -3.4rem;
     }
-
     .products {
         display: block;
     }
-
     .products-content .content {
         padding: 0 5.5rem;
     }
-
     .table-responsive {
         padding: 0 1rem;
     }
-
     .footer-icons {
         margin-left: 1.5rem;
     }
-
     footer .footer-links li a,
     footer .footer-mailbox li:nth-child(1),
     footer .footer-contact li,
@@ -874,57 +864,45 @@ footer .footer-mailbox li:nth-child(2) i {
     html {
         font-size: 10px;
     }
-
     .navbar .navbar-brand img {
         width: 110px;
     }
-
     .landing-section-img {
         height: unset;
     }
-
     .solutions-tab-title h2 {
         font: 1.8rem gentona-book;
     }
-
     .product-card-wrapper {
         height: 180px;
     }
-
     .products {
         display: block;
     }
-
     .solutions-tab-title h2 {
         font: 1.41rem gentona-book;
     }
-
     .carousel-content {
         padding: 0 0.5rem 0 1.5rem;
     }
-
     .carousel-indicators {
         bottom: -5.75rem;
     }
-
     footer .footer-logo img {
         width: 90px;
     }
-
     footer .footer-links li a,
     footer .footer-mailbox li:nth-child(1),
     footer .footer-contact li,
     footer .footer-contact li a {
         font-size: 1.1rem;
     }
-
     footer .footer-links li a,
     footer .footer-mailbox li:nth-child(1),
     footer .footer-contact li,
     footer .footer-contact li a {
         font-size: 1.3rem;
     }
-
     footer .footer-icons {
         margin-left: 2rem;
     }
@@ -937,84 +915,65 @@ footer .footer-mailbox li:nth-child(2) i {
     html {
         font-size: 11px;
     }
-
     .navbar {
         padding: 0.2rem 1rem;
     }
-
     .navbar .navbar-brand img {
         width: 100px;
     }
-
     .navbar .navbar-nav .nav-item .nav-link {
         font-family: gentona-medium;
         font-size: 1.5rem;
         display: inline-block;
     }
-
     .navbar .navbar-nav .nav-item {
         margin-top: 0.6rem;
         margin-right: 0;
     }
-
     .landing-section-img {
         height: unset;
     }
-
     .products-content h1 {
         font-size: 1.9rem;
     }
-
     .products-content .content h1::after {
         width: 9rem;
     }
-
     .products-content .content {
         padding: 0 2.5rem;
     }
-
     .products-content .content h1 span::after {
         width: 60%;
     }
-
     .products-title-wrapper {
         left: 3rem;
         bottom: .5rem;
     }
-
     .product-middle-content.middle {
         margin: 30px 0;
     }
-
     .product-card-wrapper {
         height: 380px;
     }
-
     .products-icon-cards-wrapper:not(.first-card) {
         margin-top: 3.125rem;
     }
-
     .landing-section-img {
         height: unset;
     }
-
     .solutions-tabs-wrapper {
         display: none;
     }
-
     .solutions-tab-content-img {
         margin-top: 1.4rem;
     }
-
     .carousel-content {
         padding: 0;
     }
-
     .p-series-img,
     .cell-chemistry-content {
         margin-top: 30px;
     }
-
     .carousel-wrapper,
     .prismetic-cell-section,
     .p-series-prismetic-cells-section,
@@ -1023,60 +982,47 @@ footer .footer-mailbox li:nth-child(2) i {
         padding: 0 2.3rem;
         align-items: unset;
     }
-
     .p-series-prismetic-cells-section {
         margin-top: 2rem;
     }
-
     .p-series-row,
     .n-series-row {
         flex-direction: column-reverse !important;
     }
-
     .prismetic-cells-img img,
     .p-series-img img {
         max-width: 70%;
         display: block;
         margin: 0 auto;
     }
-
     tbody th {
         width: 90px;
         background-color: #fdd1d2;
     }
-
     .carousel-container {
         display: block;
     }
-
     .carousel-buttons {
         display: flex;
     }
-
     .carousel-indicators {
         display: none;
     }
-
     .product-middle-content {
         padding: 0 5rem;
     }
-
     footer {
         padding: 3.5rem 2.8rem 3.5rem 2.8rem;
     }
-
     .footer-links-wrapper {
         margin: 2.6rem 0 1.4rem 0;
     }
-
     footer .footer-icons {
         margin-top: 1.5rem;
     }
-
     footer .footer-icons a {
         margin-right: 1rem;
     }
-
     footer .footer-content {
         margin-top: 2.375rem;
     }

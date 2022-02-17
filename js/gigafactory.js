@@ -21,7 +21,7 @@ window.addEventListener("scroll", function() {
                     boltCounter += 1;
                     bolt.innerHTML = boltCounter + "+";
                 }
-            }, 18);
+            }, 10);
             setInterval(() => {
                 if (cloudCounter == 175) {
                     clearInterval();
@@ -29,7 +29,7 @@ window.addEventListener("scroll", function() {
                     cloudCounter += 1;
                     cloud.innerHTML = cloudCounter;
                 }
-            }, 22);
+            }, 14);
             setInterval(() => {
                 if (recycleCounter == 95) {
                     clearInterval();
@@ -38,7 +38,7 @@ window.addEventListener("scroll", function() {
                     recycle.innerHTML = recycleCounter + "%";
                     ("%");
                 }
-            }, 38);
+            }, 24);
         }
     }
 });
