@@ -34,30 +34,30 @@ let counter3 = 0;
 // }, 49);
 
 const appendHtml = (data) => {
-	const desktopHtml = data.map((el) => {
-		// let desc = el.attributes.description.substring(0, 80) + "...";
-		let desc = el.attributes.description;
-		let url = '';
+  const desktopHtml = data.map((el) => {
+    // let desc = el.attributes.description.substring(0, 80) + "...";
+    let desc = el.attributes.description;
+    let url = "";
 
-		if (el?.attributes?.url) {
-			url = el?.attributes?.url;
-		} else if (el?.attributes?.attachment?.data?.attributes?.url) {
-			url =
-				'https://admin.imperium3.com' +
-				el?.attributes?.attachment?.data?.attributes?.url;
-		} else {
-			url = `/news.html?id=${el.id}`;
-		}
+    if (el?.attributes?.url) {
+      url = el?.attributes?.url;
+    } else if (el?.attributes?.attachment?.data?.attributes?.url) {
+      url =
+        "https://admin.imperium3.com" +
+        el?.attributes?.attachment?.data?.attributes?.url;
+    } else {
+      url = `/news.html?id=${el.id}`;
+    }
 
-		let imgUrl =
-			'https://admin.imperium3.com' +
-			el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
+    let imgUrl =
+      "https://admin.imperium3.com" +
+      el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
 
-		let date = new Date(el.attributes.published);
-		let y = new Date(date).toDateString().split(' ');
-		date = y[1] + ' ' + y[2] + ',' + y[3];
+    let date = new Date(el.attributes.published);
+    let y = new Date(date).toDateString().split(" ");
+    date = y[1] + " " + y[2] + "," + y[3];
 
-		return `<div class="col-sm-4 col-md-4 col-lg-3">
+    return `<div class="col-sm-4 col-md-4 col-lg-3">
   
         <div class="news-card-wrapper">
         <div class="news-card">
@@ -79,50 +79,46 @@ const appendHtml = (data) => {
         </div>
        
     </div>`;
-	});
+  });
 
-	document.getElementById('news-desktop').innerHTML = desktopHtml;
+  document.getElementById("news-desktop").innerHTML = desktopHtml;
 
-	const mobileHtml = data.map((el, i) => {
-		let html = '';
-		let desc = el.attributes.description.substring(0, 110);
-		let url = '';
-		if (el?.attributes?.url) {
-			url = el?.attributes?.url;
-		} else if (el?.attributes?.attachment?.data?.attributes?.url) {
-			url =
-				'https://admin.imperium3.com' +
-				el?.attributes?.attachment?.data?.attributes?.url;
-		} else {
-			url = `/news.html?id=${el.id}`;
-		}
+  const mobileHtml = data.map((el, i) => {
+    let html = "";
+    let url = "";
+    if (el?.attributes?.url) {
+      url = el?.attributes?.url;
+    } else if (el?.attributes?.attachment?.data?.attributes?.url) {
+      url =
+        "https://admin.imperium3.com" +
+        el?.attributes?.attachment?.data?.attributes?.url;
+    } else {
+      url = `/news.html?id=${el.id}`;
+    }
 
-		let imgUrl =
-			'https://admin.imperium3.com' +
-			el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
+    let imgUrl =
+      "https://admin.imperium3.com" +
+      el?.attributes?.cover?.data?.attributes?.formats?.medium?.url;
 
-		let date = new Date(el.attributes.published);
-		let y = new Date(date).toDateString().split(' ');
-		date = y[1] + ' ' + y[2] + ',' + y[3];
+    let date = new Date(el.attributes.published);
+    let y = new Date(date).toDateString().split(" ");
+    date = y[1] + " " + y[2] + "," + y[3];
 
-		if (i === 0) {
-			html += `<div class="carousel-item active">
+    if (i === 0) {
+      html += `<div class="carousel-item active">
             <div class="news-card">
             <a href=${url}>
                 <div class="row">
                     <div class="col-12">
-                        <img src=${imgUrl} class="d-block w-100" alt="li-ion-batteries">
+                        <img src=${imgUrl} class="d-block w-100 home-mobile-news-img" alt="li-ion-batteries">
                     </div>
                     <div class="col-12">
                         <div class="news-card-content ">
                         <h2 class="news-card-date">${date}</h2>
-                        <h2 class="news-card-heading">${el.attributes.Title.substring(
-							0,
-							20
-						)}</h2>
+                        <h2 class="news-card-heading">${el.attributes.Title}</h2>
                        
                         <p class="news-card-paragraph">
-                        ${desc}
+                        ${el.attributes.description}
                         </p>
                             <div class="arrow ">
                                 <i class="fas fa-arrow-right "></i>
@@ -133,24 +129,21 @@ const appendHtml = (data) => {
                 <a href="/news.html?id=${el.id}">
             </div>
         </div>`;
-		} else {
-			html += `<div class="carousel-item">
+    } else {
+      html += `<div class="carousel-item">
           <div class="news-card">
           <a href=${url}>
               <div class="row">
                   <div class="col-12">
-                      <img src=${imgUrl} class="d-block w-100" alt="li-ion-batteries">
+                      <img src=${imgUrl} class="d-block w-100 home-mobile-news-img" alt="li-ion-batteries">
                   </div>
                   <div class="col-12">
                       <div class="news-card-content ">
                       <h2 class="news-card-date">${date}</h2>
-                      <h2 class="news-card-heading">${el.attributes.Title.substring(
-							0,
-							30
-						)}</h2>
+                      <h2 class="news-card-heading">${el.attributes.Title}</h2>
                      
                       <p class="news-card-paragraph">
-                      ${desc}
+                      ${el.attributes.description}
                       </p>
                           <div class="arrow ">
                               <i class="fas fa-arrow-right "></i>
@@ -161,36 +154,36 @@ const appendHtml = (data) => {
               </a>
           </div>
       </div>`;
-		}
-		return html;
-	});
+    }
+    return html;
+  });
 
-	document.getElementById('news-mobile').innerHTML = mobileHtml;
+  document.getElementById("news-mobile").innerHTML = mobileHtml;
 };
 
 const fetchNews = async () => {
-	document.getElementById(
-		'news-desktop'
-	).innerHTML = `<div class="d-flex justify-content-center">
+  document.getElementById(
+    "news-desktop"
+  ).innerHTML = `<div class="d-flex justify-content-center">
   <div class="spinner-border" role="status">
     <span class="visually-hidden">Loading...</span>
   </div>
 </div>`;
-	document.getElementById(
-		'news-mobile'
-	).innerHTML = `<div class="d-flex justify-content-center">
+  document.getElementById(
+    "news-mobile"
+  ).innerHTML = `<div class="d-flex justify-content-center">
   <div class="spinner-border" role="status">
     <span class="visually-hidden">Loading...</span>
   </div>
 </div>`;
-	const res = await fetch(
-		`https://admin.imperium3.com/api/news-and-medias?sort[0]=published%3Adesc&pagination[limit]=3&populate=%2A`
-	);
+  const res = await fetch(
+    `https://admin.imperium3.com/api/news-and-medias?sort[0]=published%3Adesc&pagination[limit]=3&populate=%2A`
+  );
 
-	const data = await res.json();
-	setTimeout(() => {
-		appendHtml(data.data);
-	}, 3000);
+  const data = await res.json();
+  setTimeout(() => {
+    appendHtml(data.data);
+  }, 3000);
 };
 fetchNews();
 let flag = false;
