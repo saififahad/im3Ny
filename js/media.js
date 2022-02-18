@@ -56,7 +56,7 @@ const appendHtml = (data) => {
           <h2 class="news-card-heading">${el.attributes.Title}</h2>
          
           <p class="news-card-paragraph">
-          ${el.attributes.description.substring(0, 370) + "..."}
+          ${el.attributes.description}
           </p>
           <div class="arrow text-end">
             <i class="fas fa-arrow-right"></i>
@@ -103,19 +103,17 @@ const appendHtml = (data) => {
             <img
             src=${imgUrl}
               alt="batteries"
-              class="w-100"
+              class="w-100 home-mobile-news-img"
             />
           </div>
         </div>
         <div class="col-12">
           <div class="media-card-content">
           <h2 class="news-card-date">${date}</h2>
-          <h2 class="news-card-heading">${
-            el.attributes.Title.substring(0, 30) + "..."
-          }</h2>
+          <h2 class="news-card-mobile-heading">${el.attributes.Title}</h2>
          
           <p class="news-card-paragraph">
-          ${el.attributes.description.substring(0, 130) + "..."}
+          ${el.attributes.description}
           </p>
             <div class="arrow text-end">
               <i class="fas fa-arrow-right"></i>
@@ -134,19 +132,17 @@ const appendHtml = (data) => {
             <img
             src=${imgUrl}
               alt="batteries"
-              class="w-100"
+              class="w-100 home-mobile-news-img"
             />
           </div>
         </div>
         <div class="col-12">
           <div class="media-card-content">
           <h2 class="news-card-date">${date}</h2>
-          <h2 class="news-card-heading">${
-            el.attributes.Title.substring(0, 30) + "..."
-          }</h2>
+          <h2 class="news-card-mobile-heading">${el.attributes.Title}</h2>
          
           <p class="news-card-paragraph">
-          ${el.attributes.description.substring(0, 130) + "..."}
+          ${el.attributes.description}
           </p>
             <div class="arrow text-end">
               <i class="fas fa-arrow-right"></i>

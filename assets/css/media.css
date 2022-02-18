@@ -110,6 +110,10 @@ html {
   width: 100%;
 }
 
+.home-mobile-news-img {
+  height: 35vh !important;
+}
+
 .navbar .nav-contact {
   display: flex;
   align-items: center;
@@ -189,13 +193,49 @@ html {
 
 .news-card-heading {
   margin: 0.6rem 0;
+  color: #000 !important;
+  font: 1.3rem gentona-book;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  /* line-height: 16px;     */
+  /* max-height: 32px; */
+  -webkit-line-clamp: 1;
+  /* Write the number of 
+                            lines you want to be 
+                            displayed */
+  -webkit-box-orient: vertical;
+}
+
+.news-card-mobile-heading {
+  margin: 0.6rem 0;
   color: #000;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  /* line-height: 16px;     */
+  /* max-height: 32px; */
+  -webkit-line-clamp: 1;
+  /* Write the number of 
+                              lines you want to be 
+                              displayed */
+  -webkit-box-orient: vertical;
 }
 
 .news-card-paragraph {
   margin: 0.6rem 0;
   color: #000 !important;
   font: 1.3rem gentona-book;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  /* line-height: 16px;     */
+  /* max-height: 32px; */
+  -webkit-line-clamp: 4;
+  /* Write the number of 
+                            lines you want to be 
+                            displayed */
+  -webkit-box-orient: vertical;
 }
 
 .landing-section-content h1::after {

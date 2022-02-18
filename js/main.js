@@ -115,7 +115,7 @@ const appendHtml = (data) => {
                     <div class="col-12">
                         <div class="news-card-content ">
                         <h2 class="news-card-date">${date}</h2>
-                        <h2 class="news-card-heading">${el.attributes.Title}</h2>
+                        <h2 class="news-card-mobile-heading">${el.attributes.Title}</h2>
                        
                         <p class="news-card-paragraph">
                         ${el.attributes.description}
@@ -140,7 +140,7 @@ const appendHtml = (data) => {
                   <div class="col-12">
                       <div class="news-card-content ">
                       <h2 class="news-card-date">${date}</h2>
-                      <h2 class="news-card-heading">${el.attributes.Title}</h2>
+                      <h2 class="news-card-mobile-heading">${el.attributes.Title}</h2>
                      
                       <p class="news-card-paragraph">
                       ${el.attributes.description}
